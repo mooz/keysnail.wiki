@@ -86,7 +86,7 @@ Right click the plugin name and select **"Install this plugin"**.
     <img src="http://github.com/mooz/keysnail/raw/master/skin/classic/keysnail/script.png"/>
   </td>
   <td>
-    <a href="">Controller for Niconico Douga</a>
+    <a href="http://github.com/tkosaka/keysnail-plugin/raw/master/nicontroller.ks.js">Controller for Niconico Douga</a>
   </td>
   <td>Control Niconico Douga via KeySnail</td>
   <td>
@@ -105,6 +105,8 @@ There are plugin repositories in the github.
 ** Excite Translation client, Weather Information Client, et al.
 * "myuhe's plugin repository":http://github.com/myuhe/KeySnail_Plugin
 ** Original author of HoK.
+* "tkosaka's plugin repository":http://github.com/tkosaka/keysnail-plugin
+** nicontroller.ks.js
 
 If you wrote plugins, please inform me and I will insert the link to this page.
 
