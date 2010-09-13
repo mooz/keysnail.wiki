@@ -56,6 +56,13 @@ h2. インストール
 </table>
 <p>ダウンロードした keysnail.xpi を Firefox へドラッグアンドドロップすれば、インストールが行えます。</p>
 
+h2. News
+
+<ul>
+  <li><a href="http://keysnail.g.hatena.ne.jp/">KeySnail グループが誕生しました。ぜひご参加ください。</a></li>
+  <li><a href="http://keysnail.g.hatena.ne.jp/mooz/">各種アナウンスや Tips などはこちらにて行っていきます。</a></li>
+</ul>
+
 h2. これは何？
 
 <div style="margin:1em;font-size:140%;font-weight:bold;">
