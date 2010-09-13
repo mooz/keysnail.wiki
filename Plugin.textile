@@ -7,7 +7,7 @@ h2. Get plugins
 
 h2. Download and Installation
 
-h3. Download plugin by right clicking raw
+h3. Download plugin by right clicking "raw"
 
 !http://github.com/mooz/keysnail/raw/master/wiki/image/1-download.png(Download plugin by right clicking raw)!
 
@@ -23,7 +23,7 @@ h3. Open plugin manager from statusbar icon menu
 
 !http://github.com/mooz/keysnail/raw/master/wiki/image/4-openpluginmanager.png(Open plugin manager from statusbar icon menu)!
 
-h3. Click "select plugin" button
+h3. Click "Install plugin" button
 
 !http://github.com/mooz/keysnail/raw/master/wiki/image/5-select.png(Click select plugin buttun)!
 
