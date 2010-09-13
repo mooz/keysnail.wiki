@@ -8,7 +8,7 @@
 
 h2. Recommended plugins
 
-Right click the plugin name and select **"Install this plugin"**.
+Right click on the plugin name and select **"Install this plugin"**.
 
 !http://github.com/mooz/keysnail/raw/master/wiki/image/context-menu.png(Install from context menu)!
 
