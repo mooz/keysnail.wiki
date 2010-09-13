@@ -232,6 +232,20 @@ h3. バージョン
 
 Unload フックは KeySnail 1.1.8 から用意されています。
 
+h2. KeySnailInitialized
+
+h3. 呼ばれるタイミング
+
+KeySnail の初期化が終了した際に呼ばれます。
+
+h3. 引数
+
+特に引数を渡しません。
+
+h3. バージョン
+
+Unload フックは KeySnail 1.3.2 から用意されています。
+
 <script type="text/javascript" src="http://i.yimg.jp/images/analytics/js/ywa.js"></script>
 <script type="text/javascript">
 var YWATracker = YWA.getTracker("1000175150938");
