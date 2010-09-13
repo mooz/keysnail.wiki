@@ -32,7 +32,7 @@ Yes, this extension allows you to bind functions to the **key sequence** not jus
     KeySnail provides many functions which emulates Emacs behavior
 </div>
 
-For Emacs junkies, KeySnail provides a lot of commands and functions which emulates the Emacs behavior.
+For Emacs junkies, KeySnail provides a lot of commands and functions which emulate the Emacs behavior.
 
 Part of features are listed below.
 
