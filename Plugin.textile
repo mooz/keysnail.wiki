@@ -69,7 +69,7 @@ Right click the plugin name and select **"Install this plugin"**.
   <td>
     <a href="http://github.com/mooz/keysnail/raw/master/plugins/prefer-ldrize.ks.js">Prefer LDRize</a>
   </td>
-  <td>I prefer LDRize</td>
+  <td>Prefer LDRize keyboard shortcut</td>
   <td>
         <a href="http://github.com/mooz">mooz</a>
   </td>
