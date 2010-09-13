@@ -11,33 +11,35 @@ If you wrote some plugins, please inform me and I will insert the link to this p
 
 h2. Download and Installation
 
-h3. Download plugin by right clicking "raw"
+h3. 1. Download plugin by right clicking "raw"
 
 !http://github.com/mooz/keysnail/raw/master/wiki/image/1-download.png(Download plugin by right clicking raw)!
 
-h3. Select save link as
+h3. 2. Select save link as
 
 !http://github.com/mooz/keysnail/raw/master/wiki/image/2-savelinkas.png(Select save link as)!
 
-h3. Leave suffix as it is
+h3. 3. Leave suffix as it is
 
 !http://github.com/mooz/keysnail/raw/master/wiki/image/3-leaveextention.png(Leave extention as it is)!
 
-h3. Open plugin manager from statusbar icon menu
+h3. 4. Open plugin manager from statusbar icon menu
 
 !http://github.com/mooz/keysnail/raw/master/wiki/image/4-openpluginmanager.png(Open plugin manager from statusbar icon menu)!
 
-h3. Click "Install plugin" button
+h3. 5. Click "Install plugin" button
 
 !http://github.com/mooz/keysnail/raw/master/wiki/image/5-select.png(Click select plugin buttun)!
 
-h3. Select downloaded file
+h3. 6. Select downloaded file
 
 !http://github.com/mooz/keysnail/raw/master/wiki/image/6-selectdownloadedfile.png(Select downloaded file)!
 
-h3. Dialog will appear
+h3. 7. Dialog will appear
 
 !http://github.com/mooz/keysnail/raw/master/wiki/image/7-dialogwillappear.png(Dialog will appear)!
+
+have fan!
 
 h2. github helper
 
