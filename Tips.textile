@@ -1,0 +1,82 @@
+<ul style="border-bottom:1px solid #e6e6e6;text-align:right;margin-bottom:30px !important;">
+    <li style="font-size:125%;margin-left:15px;list-style-type:none;display:inline;"><a href="./">Home</a></li>
+    <li style="font-size:125%;margin-left:15px;list-style-type:none;display:inline;"><a href="./tips">Tips<a></li>
+    <li style="font-size:125%;margin-left:15px;list-style-type:none;display:inline;"><a href="./customizing">Customizing</a></li>
+    <li style="font-size:125%;margin-left:15px;list-style-type:none;display:inline;"><a href="./hook">About hook</a></li>
+    <li style="font-size:125%;margin-left:15px;list-style-type:none;display:inline;"><a href="./plugin">Get plugins</a></li>
+    <li style="font-size:125%;margin-left:15px;list-style-type:none;display:inline;"><a href="./writing-plugins">Writing plugins</a></li>
+</ul>
+
+users can add snippets for everyone to share?
+
+h1. Tell your tips, learn from others 
+
+We need your tips. Your code snippets prevents reinvents of the wheel. You can edit this page if you have account of GitHub.
+
+* Link to the gist
+* Link to your entries of tips
+* etc.
+
+Let us share the commands, tips and snippets for keysnail.
+
+h2. Increment / Decrement the number in URL
+
+"Increment / Decrement the number in URL":http://gist.github.com/284513
+
+h2. Toggle Autopagerize status
+
+"Toggle Autopagerize status":http://gist.github.com/256862
+
+h2. Kill access keys
+
+Death to access key!
+
+"Kill access keys":http://gist.github.com/250007
+
+h2. Toggle IME status
+
+"Toggle IME status":http://gist.github.com/207539
+
+h2. Control split browser
+
+C-x 2, C-x 3, C-x 0, ... Emacs.
+
+"Control split browser":http://gist.github.com/193286
+
+h2. Display and recover recently closed tabs
+
+"Display and recover recently closed tabs":http://d.hatena.ne.jp/mooz/20091123/p1
+
+h2. Bing search
+
+"bing search":http://gist.github.com/284582
+
+h2. Display and select session histories
+
+"Display and select session histories":http://malblue.tumblr.com/post/349001250/tips-japanese-keysnail-github
+
+h2. Tweet without Yet Another Twitter Client KeySnail
+
+"Tweet without Yet Another Twitter Client KeySnail":http://10sr.posterous.com/keysnailtweet
+
+h2. Search with suggest
+
+Search with suggest.
+
+"Search with suggest":http://gist.github.com/285701
+
+h2. completer.fetch.directory
+
+KeySnail has the potential to become the filer.
+
+"completer.fetch.directory":http://gist.github.com/286772
+
+<script type="text/javascript" src="http://i.yimg.jp/images/analytics/js/ywa.js"></script>
+<script type="text/javascript">
+var YWATracker = YWA.getTracker("1000175150938");
+YWATracker.addExcludeProtocol("file:");
+YWATracker.submit();
+</script>
+<noscript>
+<div><img src="http://by.analytics.yahoo.co.jp/p.pl?a=1000175150938&amp;js=no" width="1" height="1" alt="" /></div>
+</noscript>
