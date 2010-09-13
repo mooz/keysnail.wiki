@@ -145,10 +145,10 @@ Right click the plugin name and select **"Install this plugin"**.
     </tr>
     <tr>
         <td>
-            <img src="http://github.com/mooz/keysnail/raw/master/plugins/icon/mplus.icon.png"/>
+            <img src="http://github.com/mooz/keysnail/raw/master/plugins/icon/metaplus.icon.png"/>
         </td>
         <td>
-            <a href="http://github.com/mooz/keysnail/raw/master/plugins/mplus.ks.js">MPlus</a>
+            <a href="http://github.com/mooz/keysnail/raw/master/plugins/metaplus.ks.js">MetaPlus</a>
         </td>
         <td>Make ESC behave as Meta</td>
         <td>
