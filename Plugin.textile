@@ -31,6 +31,12 @@ h2. Plugin list
 </tr>
 
 <tr>
+<td><img src="http://github.com/mooz/keysnail/raw/master/plugins/icon/github-plugin.icon.png" /></td>
+<td><a href="http://github.com/mooz/keysnail/raw/master/plugins/github-plugin.ks.js">github plugin<a></td>
+<td>Helps you to install plugin from github</td>
+</tr>
+
+<tr>
 <td><img src="http://github.com/mooz/keysnail/raw/master/plugins/icon/yet-another-twitter-client-keysnail.icon.png" /></td>
 <td><a href="http://github.com/mooz/keysnail/raw/master/plugins/yet-another-twitter-client-keysnail.ks.js">Yet Another Twitter Client KeySnail</a></td>
 <td>Make KeySnail behave like twitter client</td>
