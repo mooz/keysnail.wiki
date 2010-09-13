@@ -3,14 +3,14 @@ h2. Rules for KeySnail Plugins
 KeySnail plugin is a javascript program which works under Chrome privileges. However, consider these points: 
 
 * File name extension should be .ks.js.
-* Multi-byte characters should be contained by L() or M() in a plugin.
+* Multi-byte characters in a plugin should be enclosed by L() or M().
 * Meta info should be described in the variable PLUGIN_INFO.
 
 Detailed infomation for these points will be described later.
 
 h2. File name extension
 
-KeySnail plugins must have .ks.js as their extension. This is as same as userscripts of userChrome.js have names like foobar.uc.js.
+KeySnail plugins must have .ks.js as their extensions. This is as same as userscripts of userChrome.js have names like foobar.uc.js.
 
 When plugins are not recognized by KeySnail,  check its name is like hogehuga.ks.js.
 
@@ -30,14 +30,14 @@ window.alert(L("こんにちは！"));
 </pre>
 
 Alternatively, using M() not only assure safe character encoding but
-give messages for each locale like for Japanese or for English.
+gives messages for each locale like for Japanese or for English.
 
 <pre>
 window.alert(M({ja: "こんにちは！",
                 en: "Hello!"}));
 </pre>
 
-Execute the above code in Japanese environment, 「こんにちは！」
+Execute the above code in Japanese environment, "こんにちは！"
 appears while "Hello!" appears in English environment.
 
 h2. PLUGIN_INFO
@@ -46,7 +46,7 @@ KeySnail controls plugin based on infomation described in the variable PLUGIN_IN
  plugin. Therefore no plugin can be installed unless PLUGIN_INFO is
  inside of the plugin because it is not recognized as a "Regular" KeySnail plugin. 
 
-Write PLUGIN_INFO when you write a plugin.
+Write PLUGIN_INFO when you make a plugin.
 
 PLUGIN_INFO contains information as XML by E4X. See the following example.
 
@@ -128,7 +128,7 @@ Write the version of the Plugin. This variable is used in checking updates of th
 <version>1.0</version>
 </pre>
 
-h3(#updateURL). updateURL
+h3(#updateurl). updateURL
 
 Write the URL for retrieving the plugin. A file indicated by this URL is used in updating.
 
@@ -136,7 +136,7 @@ Write the URL for retrieving the plugin. A file indicated by this URL is used in
 <updateURL>http://github.com/mooz/keysnail/raw/master/plugins/hello-plugin.ks.js</updateURL>
 </pre>
 
-h3(#iconURL). iconURL
+h3(#iconurl). iconURL
 
 Write the URL for the icon of the plugin. The icon indicated here is shown by the plugin manager or other functions.
 If omitted, the default icon will be used.
@@ -173,7 +173,7 @@ license may have this attribute.
 
 | lang | language environment   |
 
-h3(#minVersion). minVersion
+h3(#minversion). minVersion
 
 Write the minimum version of KeySnail that the plugin supports. 
 The plugin will be automatically disabled if the version of KeySnail is not in range that the plugin supports.
@@ -182,7 +182,7 @@ The plugin will be automatically disabled if the version of KeySnail is not in r
 <minVersion>1.0</minVersion>
 </pre>
 
-h3(#maxVersion). maxVersion
+h3(#maxversion). maxVersion
 
 Write the maximum version of KeySnail that the plugin supports.
 
@@ -190,7 +190,7 @@ Write the maximum version of KeySnail that the plugin supports.
 <maxVersion>1.0.*</maxVersion>
 </pre>
 
-==no You can add (*). E.g., 1.0.* matches from 1.0.0 to 1.0.9.==
+You can add (@*@). E.g., @1.0.*@ matches from 1.0.0 to 1.0.9. %
 
 h3(#include). include
 
