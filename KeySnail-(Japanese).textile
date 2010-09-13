@@ -7,7 +7,7 @@
 
 <div style="margin-left:1em;font-size:140%;font-weight:bold;">
     <img src="http://github.com/mooz/keysnail/raw/master/wiki/icons/download.png" title="Right click and select save as" alt="Download icon" style="vertical-align:middle;"/>
-    <a href="http://github.com/mooz/keysnail/raw/master/keysnail.xpi" style="vertical-align:middle;">最新版を DL (右クリックして「対象をファイルに保存」)</a>
+    <a href="http://github.com/mooz/keysnail/raw/master/keysnail.xpi" style="vertical-align:middle;">最新版を DL (右クリック後 @名前をつけてリンク先を保存@ を選択)</a>
 </div>
 
 <p>ダウンロードした keysnail.xpi を Firefox へドラッグアンドドロップすれば、インストールが行えます。</p>
