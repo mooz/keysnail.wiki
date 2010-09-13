@@ -95,6 +95,8 @@ h2. 使い方
 
 より詳しい設定に関しては<a href="http://wiki.github.com/mooz/keysnail/customizing-japanese">このページ</a>を参考にしてください。
 
+フックシステムの詳細は<a href="http://wiki.github.com/mooz/keysnail/hook-japanese">このページ</a>に記載されています。
+
 h2. 謝辞
 
 <a href="http://www.iconspedia.com/pack/crysigns-17-8/">素敵なアイコンを使用させていただきました</a>
