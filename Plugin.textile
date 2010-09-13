@@ -1,35 +1,45 @@
-h2. Get plugins
+h2. Get plugins now
 
 Right click the plugin name and select "Install this plugin".
 
 <table>
-<tr>
-<th>Icon</th>
-<th>Name</th>
-<th>Description</th>
-</tr>
-
-<tr>
-<td><img src="http://github.com/mooz/keysnail/raw/master/plugins/icon/github-plugin.icon.png" /></td>
-<td><a href="http://github.com/mooz/keysnail/raw/master/plugins/github-plugin.ks.js">github plugin<a></td>
-<td>Helps you to install plugin from github</td>
-</tr>
-
-<tr>
-<td><img src="http://github.com/mooz/keysnail/raw/master/plugins/icon/yet-another-twitter-client-keysnail.icon.png" /></td>
-<td><a href="http://github.com/mooz/keysnail/raw/master/plugins/yet-another-twitter-client-keysnail.ks.js">Yet Another Twitter Client KeySnail</a></td>
-<td>Make KeySnail behave like twitter client</td>
-</tr>
-<tr>
-<td><img src="http://github.com/mooz/keysnail/raw/master/plugins/icon/clipboard-observer.icon.png" /></td>
-<td><a href="http://github.com/mooz/keysnail/raw/master/plugins/clipboard-observer.ks.js">Clipboard observer</a></td>
-<td>Observe clipboard</td>
-</tr>
-<tr>
-<td><img src="http://github.com/mooz/keysnail/raw/master/skin/classic/keysnail/script.png" /></td>
-<td><a href="http://github.com/mooz/keysnail/raw/master/plugins/hateb-keysnail-collabo.ks.js">Hatebnail</a></td>
-<td>Manipulate hatena bookmark extension from KeySnail!</td>
-</tr>
+    <tr>
+        <th>Icon</th>
+        <th>Name</th>
+        <th>Description</th>
+    </tr>
+    <!-- mooz -->
+    <tr>
+        <td><img src="http://github.com/mooz/keysnail/raw/master/plugins/icon/github-plugin.icon.png" /></td>
+        <td><a href="http://github.com/mooz/keysnail/raw/master/plugins/github-plugin.ks.js">github plugin<a></td>
+        <td>Helps you to install plugin from github</td>
+    </tr>
+    <tr>
+        <td><img src="http://github.com/mooz/keysnail/raw/master/plugins/icon/yet-another-twitter-client-keysnail.icon.png" /></td>
+        <td><a href="http://github.com/mooz/keysnail/raw/master/plugins/yet-another-twitter-client-keysnail.ks.js">Yet Another Twitter Client KeySnail</a></td>
+        <td>Make KeySnail behave like twitter client</td>
+    </tr>
+    <tr>
+        <td><img src="http://github.com/mooz/keysnail/raw/master/plugins/icon/clipboard-observer.icon.png" /></td>
+        <td><a href="http://github.com/mooz/keysnail/raw/master/plugins/clipboard-observer.ks.js">Clipboard observer</a></td>
+        <td>Observe clipboard</td>
+    </tr>
+    <tr>
+        <td><img src="http://github.com/mooz/keysnail/raw/master/skin/classic/keysnail/script.png" /></td>
+        <td><a href="http://github.com/mooz/keysnail/raw/master/plugins/hateb-keysnail-collabo.ks.js">Hatebnail</a></td>
+        <td>Manipulate hatena bookmark extension from KeySnail!</td>
+    </tr>
+    <!-- gongo -->
+    <tr>
+        <td><img src="http://github.com/mooz/keysnail/raw/master/skin/classic/keysnail/script.png" /></td>
+        <td><a href="http://github.com/gongo/keysnail_plugin/blob/master/excite_translation.ks.js">Excite Translation client</a></td>
+        <td>Translation (ja, en, etc...)Manipulate hatena bookmark extension from KeySnail!</td>
+    </tr>
+    <tr>
+        <td><img src="http://github.com/mooz/keysnail/raw/master/skin/classic/keysnail/script.png" /></td>
+        <td><a href="http://github.com/gongo/keysnail_plugin/raw/master/weather_search.ks.js">Weather Information Client on KeySnail</a></td>
+        <td>Weather Infomation that search from livedoor displayed</td>
+    </tr>
 </table>
 
 h2. More plugins
