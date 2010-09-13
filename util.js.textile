@@ -1,0 +1,1334 @@
+<h2>Method Summary</h2>
+
+<table class="summaryTable" cellspacing="0" summary="A summary of the methods documented in the class _global_.">
+    <thead>
+	<tr>
+	    <th scope="col">Method Attributes</th>
+	    <th scope="col">Method Name and Description</th>
+	</tr>
+    </thead>
+    <tbody>
+	<tr>
+	    <td class="attributes">&nbsp;</td>
+	    <td class="nameDescription">
+		<div class="fixedFont"><b><a href="./#alert">alert</a></b>(aTitle, aMessage, aWindow)
+		</div>
+		<div class="description">window.alert alternative.</div>
+	    </td>
+	</tr>
+
+	<tr>
+	    <td class="attributes">&nbsp;</td>
+	    <td class="nameDescription">
+		<div class="fixedFont"><b><a href="./#confirm">confirm</a></b>(aTitle, aMessage, aWindow)
+		</div>
+		<div class="description">window.confirm alternative.</div>
+	    </td>
+	</tr>
+
+	<tr>
+	    <td class="attributes">&nbsp;</td>
+	    <td class="nameDescription">
+		<div class="fixedFont"><b><a href="./#confirmCheck">confirmCheck</a></b>(aTitle, aMessage, aCheckMessage, aId)
+		</div>
+		<div class="description">Confirm dialog with the "don't ask me again" checkbox</div>
+	    </td>
+	</tr>
+
+	<tr>
+	    <td class="attributes">&nbsp;</td>
+	    <td class="nameDescription">
+		<div class="fixedFont"><b><a href="./#getLocaleString">getLocaleString</a></b>(aStringKey, aReplacements)
+		</div>
+		<div class="description">get localized string
+                    original code from Firegestures
+                    http://www.xuldev.org/firegestures/</div>
+	    </td>
+	</tr>
+
+	<tr>
+	    <td class="attributes">&nbsp;</td>
+	    <td class="nameDescription">
+		<div class="fixedFont"><b><a href="./#getSelectionController">getSelectionController</a></b>()
+		</div>
+		<div class="description">Returns selection controller, which has lot of commands like scroll.</div>
+	    </td>
+	</tr>
+
+	<tr>
+	    <td class="attributes">&nbsp;</td>
+	    <td class="nameDescription">
+		<div class="fixedFont"><b><a href="./#getUnicharPref">getUnicharPref</a></b>(aStringKey)
+		</div>
+		<div class="description">get unicode string preference value.</div>
+	    </td>
+	</tr>
+
+	<tr>
+	    <td class="attributes">&nbsp;</td>
+	    <td class="nameDescription">
+		<div class="fixedFont"><b><a href="./#isCaretEnabled">isCaretEnabled</a></b>()
+		</div>
+		<div class="description">check if the caret is visible or not</div>
+	    </td>
+	</tr>
+
+	<tr>
+	    <td class="attributes">&nbsp;</td>
+	    <td class="nameDescription">
+		<div class="fixedFont"><b><a href="./#isCommandUsable">isCommandUsable</a></b>(aCommand)
+		</div>
+		<div class="description">check if the command is usable</div>
+	    </td>
+	</tr>
+
+	<tr>
+	    <td class="attributes">&nbsp;</td>
+	    <td class="nameDescription">
+		<div class="fixedFont"><b><a href="./#isDirHasFiles">isDirHasFiles</a></b>(aPath, aDirectoryDelimiter, aFileNames)
+		</div>
+		<div class="description">check if the directory has certain files</div>
+	    </td>
+	</tr>
+
+	<tr>
+	    <td class="attributes">&nbsp;</td>
+	    <td class="nameDescription">
+		<div class="fixedFont"><b><a href="./#isFrameSetWindow">isFrameSetWindow</a></b>(aFrameWindow)
+		</div>
+		<div class="description">check if the current document is consist of frameset or not</div>
+	    </td>
+	</tr>
+
+	<tr>
+	    <td class="attributes">&nbsp;</td>
+	    <td class="nameDescription">
+		<div class="fixedFont"><b><a href="./#isMenu">isMenu</a></b>()
+		</div>
+		<div class="description">check if cursor is in the autocomplete menu or not
+                    original code from Firemacs
+                    http://www.mew.org/~kazu/proj/firemacs/</div>
+	    </td>
+	</tr>
+
+	<tr>
+	    <td class="attributes">&nbsp;</td>
+	    <td class="nameDescription">
+		<div class="fixedFont"><b><a href="./#isWritable">isWritable</a></b>(aEvent)
+		</div>
+		<div class="description">check if user can input any text in current situation
+                    original code from Firemacs
+                    http://www.mew.org/~kazu/proj/firemacs/</div>
+	    </td>
+	</tr>
+
+	<tr>
+	    <td class="attributes">&nbsp;</td>
+	    <td class="nameDescription">
+		<div class="fixedFont"><b><a href="./#listProperty">listProperty</a></b>(aObject)
+		</div>
+		<div class="description">list all properties of the object</div>
+	    </td>
+	</tr>
+
+	<tr>
+	    <td class="attributes">&nbsp;</td>
+	    <td class="nameDescription">
+		<div class="fixedFont"><b><a href="./#openFile">openFile</a></b>(aPath)
+		</div>
+		<div class="description">Open file specified by <b>aPath</b> and returns it.</div>
+	    </td>
+	</tr>
+
+	<tr>
+	    <td class="attributes">&nbsp;</td>
+	    <td class="nameDescription">
+		<div class="fixedFont"><b><a href="./#readDirectory">readDirectory</a></b>(aDirectory, sort)
+		</div>
+		<div class="description">Original code from liberator
+                    Returns the list of files in <b>aDirectory</b>.</div>
+	    </td>
+	</tr>
+
+	<tr>
+	    <td class="attributes">&nbsp;</td>
+	    <td class="nameDescription">
+		<div class="fixedFont"><b><a href="./#readTextFile">readTextFile</a></b>(aPath, aCharset)
+		</div>
+		<div class="description">Open text file, read its content, and returns it.</div>
+	    </td>
+	</tr>
+
+	<tr>
+	    <td class="attributes">&nbsp;</td>
+	    <td class="nameDescription">
+		<div class="fixedFont"><b><a href="./#readTextFileFromPackage">readTextFileFromPackage</a></b>(aURL)
+		</div>
+		<div class="description">read file contained in the package (jar)
+                    original code by Torisugari
+                    http://forums.mozillazine.org/viewtopic.php?p=921150</div>
+	    </td>
+	</tr>
+
+	<tr>
+	    <td class="attributes">&nbsp;</td>
+	    <td class="nameDescription">
+		<div class="fixedFont"><b><a href="./#setPrefs">setPrefs</a></b>(aPrefList)
+		</div>
+		<div class="description">set preference value at a stroke</div>
+	    </td>
+	</tr>
+
+	<tr>
+	    <td class="attributes">&nbsp;</td>
+	    <td class="nameDescription">
+		<div class="fixedFont"><b><a href="./#setUnicharPref">setUnicharPref</a></b>(aStringKey, aValue)
+		</div>
+		<div class="description">set unicode string preference value</div>
+	    </td>
+	</tr>
+
+	<tr>
+	    <td class="attributes">&nbsp;</td>
+	    <td class="nameDescription">
+		<div class="fixedFont"><b><a href="./#sleep">sleep</a></b>(aWait)
+		</div>
+		<div class="description">sleep current thread for <b>aWait</b> [msec] time.</div>
+	    </td>
+	</tr>
+
+	<tr>
+	    <td class="attributes">&nbsp;</td>
+	    <td class="nameDescription">
+		<div class="fixedFont"><b><a href="./#stopEventPropagation">stopEventPropagation</a></b>(aEvent)
+		</div>
+		<div class="description">stop event propagation and prevent browser default behavior</div>
+	    </td>
+	</tr>
+
+	<tr>
+	    <td class="attributes">&nbsp;</td>
+	    <td class="nameDescription">
+		<div class="fixedFont"><b><a href="./#writeTextFile">writeTextFile</a></b>(aString, aPath, aForce, aCheckID)
+		</div>
+		<div class="description">Write <b>aString</b> to the local file specified by <b>aPath</b>.</div>
+	    </td>
+	</tr>
+
+	<tr>
+	    <td class="attributes">&nbsp;</td>
+	    <td class="nameDescription">
+		<div class="fixedFont"><b><a href="./#xmlGetLocaleString">xmlGetLocaleString</a></b>(aNodes)
+		</div>
+		<div class="description">Get locale specific string from given node.</div>
+	    </td>
+	</tr>
+
+    </tbody>
+</table>
+
+<h2>Method Detail</div>
+
+<a name="alert"> </a>
+<div class="fixedFont">
+
+
+    <b>alert</b>(aTitle, aMessage, aWindow)
+
+</div>
+<div class="description">
+    window.alert alternative.
+    This method can specify the window title while window.alert can't.
+
+    <br />
+    <i>Defined in: </i> <a href="http://github.com/mooz/keysnail/blob/master/content/modules/util.js">util.js</a>.
+
+
+</div>
+
+
+
+
+<dl class="detailList">
+    <dt class="heading">Parameters:</dt>
+
+    <dt>
+	<span class="light fixedFont">{string}</span> <b>aTitle</b>
+
+    </dt>
+    <dd></dd>
+
+    <dt>
+	<span class="light fixedFont">{string}</span> <b>aMessage</b>
+
+    </dt>
+    <dd></dd>
+
+    <dt>
+	<span class="light fixedFont">{window}</span> <b>aWindow</b>
+
+    </dt>
+    <dd></dd>
+
+</dl>
+
+
+
+
+
+
+
+
+<hr />
+
+<a name="confirm"> </a>
+<div class="fixedFont">
+
+
+    <b>confirm</b>(aTitle, aMessage, aWindow)
+
+</div>
+<div class="description">
+    window.confirm alternative.
+    This method can specify the window title while window.confirm can't.
+
+    <br />
+    <i>Defined in: </i> <a href="http://github.com/mooz/keysnail/blob/master/content/modules/util.js">util.js</a>.
+
+
+</div>
+
+
+
+
+<dl class="detailList">
+    <dt class="heading">Parameters:</dt>
+
+    <dt>
+	<b>aTitle</b>
+
+    </dt>
+    <dd></dd>
+
+    <dt>
+	<b>aMessage</b>
+
+    </dt>
+    <dd></dd>
+
+    <dt>
+	<b>aWindow</b>
+
+    </dt>
+    <dd></dd>
+
+</dl>
+
+
+
+
+
+<dl class="detailList">
+    <dt class="heading">Returns:</dt>
+
+    <dd></dd>
+
+</dl>
+
+
+
+
+<hr />
+
+<a name="confirmCheck"> </a>
+<div class="fixedFont">
+
+    <span class="light">{boolean}</span>
+    <b>confirmCheck</b>(aTitle, aMessage, aCheckMessage, aId)
+
+</div>
+<div class="description">
+    Confirm dialog with the "don't ask me again" checkbox
+
+    <br />
+    <i>Defined in: </i> <a href="http://github.com/mooz/keysnail/blob/master/content/modules/util.js">util.js</a>.
+
+
+</div>
+
+
+
+
+<dl class="detailList">
+    <dt class="heading">Parameters:</dt>
+
+    <dt>
+	<span class="light fixedFont">{string}</span> <b>aTitle</b>
+
+    </dt>
+    <dd>title of the dialog</dd>
+
+    <dt>
+	<span class="light fixedFont">{string}</span> <b>aMessage</b>
+
+    </dt>
+    <dd>message of the dialog</dd>
+
+    <dt>
+	<span class="light fixedFont">{string}</span> <b>aCheckMessage</b>
+
+    </dt>
+    <dd>message displayed near the checkbox</dd>
+
+    <dt>
+	<span class="light fixedFont">{string}</span> <b>aId</b>
+
+    </dt>
+    <dd>preference key to save the "don't ask me again" value</dd>
+
+</dl>
+
+
+
+
+
+<dl class="detailList">
+    <dt class="heading">Returns:</dt>
+
+    <dd><span class="light fixedFont">{boolean}</span> true when user pressed OK, and false when Canceled</dd>
+
+</dl>
+
+
+
+
+<hr />
+
+<a name="getLocaleString"> </a>
+<div class="fixedFont">
+
+    <span class="light">{string}</span>
+    <b>getLocaleString</b>(aStringKey, aReplacements)
+
+</div>
+<div class="description">
+    get localized string
+    original code from Firegestures
+    http://www.xuldev.org/firegestures/
+
+    <br />
+    <i>Defined in: </i> <a href="http://github.com/mooz/keysnail/blob/master/content/modules/util.js">util.js</a>.
+
+
+</div>
+
+
+
+
+<dl class="detailList">
+    <dt class="heading">Parameters:</dt>
+
+    <dt>
+	<span class="light fixedFont">{string}</span> <b>aStringKey</b>
+
+    </dt>
+    <dd>string bundle key</dd>
+
+    <dt>
+	<span class="light fixedFont">{[string]}</span> <b>aReplacements</b>
+
+    </dt>
+    <dd>arguments be to replace the %S in format</dd>
+
+</dl>
+
+
+
+
+
+<dl class="detailList">
+    <dt class="heading">Returns:</dt>
+
+    <dd><span class="light fixedFont">{string}</span> localized key on success and string key on failure</dd>
+
+</dl>
+
+
+
+
+<hr />
+
+<a name="getSelectionController"> </a>
+<div class="fixedFont">
+
+    <span class="light">{nsISelectionController}</span>
+    <b>getSelectionController</b>()
+
+</div>
+<div class="description">
+    Returns selection controller, which has lot of commands like scroll.
+
+    <br />
+    <i>Defined in: </i> <a href="http://github.com/mooz/keysnail/blob/master/content/modules/util.js">util.js</a>.
+
+
+</div>
+
+
+
+
+
+
+
+
+<dl class="detailList">
+    <dt class="heading">Returns:</dt>
+
+    <dd><span class="light fixedFont">{nsISelectionController}</span> selection controller</dd>
+
+</dl>
+
+
+
+
+<hr />
+
+<a name="getUnicharPref"> </a>
+<div class="fixedFont">
+
+    <span class="light">{string}</span>
+    <b>getUnicharPref</b>(aStringKey)
+
+</div>
+<div class="description">
+    get unicode string preference value. when localized version is available,
+    that one is used.
+
+    <br />
+    <i>Defined in: </i> <a href="http://github.com/mooz/keysnail/blob/master/content/modules/util.js">util.js</a>.
+
+
+</div>
+
+
+
+
+<dl class="detailList">
+    <dt class="heading">Parameters:</dt>
+
+    <dt>
+	<span class="light fixedFont">{string}</span> <b>aStringKey</b>
+
+    </dt>
+    <dd>key of the preference</dd>
+
+</dl>
+
+
+
+
+
+<dl class="detailList">
+    <dt class="heading">Returns:</dt>
+
+    <dd><span class="light fixedFont">{string}</span> fetched preference value specified by <b>aStringKey</b></dd>
+
+</dl>
+
+
+
+
+<hr />
+
+<a name="isCaretEnabled"> </a>
+<div class="fixedFont">
+
+    <span class="light">{boolean}</span>
+    <b>isCaretEnabled</b>()
+
+</div>
+<div class="description">
+    check if the caret is visible or not
+
+    <br />
+    <i>Defined in: </i> <a href="http://github.com/mooz/keysnail/blob/master/content/modules/util.js">util.js</a>.
+
+
+</div>
+
+
+
+
+
+
+
+
+<dl class="detailList">
+    <dt class="heading">Returns:</dt>
+
+    <dd><span class="light fixedFont">{boolean}</span> true if caret is visible</dd>
+
+</dl>
+
+
+
+
+<hr />
+
+<a name="isCommandUsable"> </a>
+<div class="fixedFont">
+
+    <span class="light">{boolean}</span>
+    <b>isCommandUsable</b>(aCommand)
+
+</div>
+<div class="description">
+    check if the command is usable
+
+    <br />
+    <i>Defined in: </i> <a href="http://github.com/mooz/keysnail/blob/master/content/modules/util.js">util.js</a>.
+
+
+</div>
+
+
+
+
+<dl class="detailList">
+    <dt class="heading">Parameters:</dt>
+
+    <dt>
+	<span class="light fixedFont">{string}</span> <b>aCommand</b>
+
+    </dt>
+    <dd>command name</dd>
+
+</dl>
+
+
+
+
+
+<dl class="detailList">
+    <dt class="heading">Returns:</dt>
+
+    <dd><span class="light fixedFont">{boolean}</span> true if aCommand is usable in current situation</dd>
+
+</dl>
+
+
+
+
+<hr />
+
+<a name="isDirHasFiles"> </a>
+<div class="fixedFont">
+
+    <span class="light">{boolean}</span>
+    <b>isDirHasFiles</b>(aPath, aDirectoryDelimiter, aFileNames)
+
+</div>
+<div class="description">
+    check if the directory has certain files
+
+    <br />
+    <i>Defined in: </i> <a href="http://github.com/mooz/keysnail/blob/master/content/modules/util.js">util.js</a>.
+
+
+</div>
+
+
+
+
+<dl class="detailList">
+    <dt class="heading">Parameters:</dt>
+
+    <dt>
+	<span class="light fixedFont">{string}</span> <b>aPath</b>
+
+    </dt>
+    <dd></dd>
+
+    <dt>
+	<span class="light fixedFont">{string}</span> <b>aDirectoryDelimiter</b>
+
+    </dt>
+    <dd></dd>
+
+    <dt>
+	<span class="light fixedFont">{[string]}</span> <b>aFileNames</b>
+
+    </dt>
+    <dd></dd>
+
+</dl>
+
+
+
+
+
+<dl class="detailList">
+    <dt class="heading">Returns:</dt>
+
+    <dd><span class="light fixedFont">{boolean}</span> true if the directory specified <b>aPath</b> has any file contained in <b>aFileNames</b>.</dd>
+
+</dl>
+
+
+
+
+<hr />
+
+<a name="isFrameSetWindow"> </a>
+<div class="fixedFont">
+
+    <span class="light">{boolean}</span>
+    <b>isFrameSetWindow</b>(aFrameWindow)
+
+</div>
+<div class="description">
+    check if the current document is consist of frameset or not
+
+    <br />
+    <i>Defined in: </i> <a href="http://github.com/mooz/keysnail/blob/master/content/modules/util.js">util.js</a>.
+
+
+</div>
+
+
+
+
+<dl class="detailList">
+    <dt class="heading">Parameters:</dt>
+
+    <dt>
+	<span class="light fixedFont">{window}</span> <b>aFrameWindow</b>
+
+    </dt>
+    <dd></dd>
+
+</dl>
+
+
+
+
+
+<dl class="detailList">
+    <dt class="heading">Returns:</dt>
+
+    <dd><span class="light fixedFont">{boolean}</span> true if current document is consist of frameset</dd>
+
+</dl>
+
+
+
+
+<hr />
+
+<a name="isMenu"> </a>
+<div class="fixedFont">
+
+    <span class="light">{boolean}</span>
+    <b>isMenu</b>()
+
+</div>
+<div class="description">
+    check if cursor is in the autocomplete menu or not
+    original code from Firemacs
+    http://www.mew.org/~kazu/proj/firemacs/
+
+    <br />
+    <i>Defined in: </i> <a href="http://github.com/mooz/keysnail/blob/master/content/modules/util.js">util.js</a>.
+
+
+</div>
+
+
+
+
+
+
+
+
+<dl class="detailList">
+    <dt class="heading">Returns:</dt>
+
+    <dd><span class="light fixedFont">{boolean}</span> true if cursor is in the autocomplete menu</dd>
+
+</dl>
+
+
+
+
+<hr />
+
+<a name="isWritable"> </a>
+<div class="fixedFont">
+
+    <span class="light">{boolean}</span>
+    <b>isWritable</b>(aEvent)
+
+</div>
+<div class="description">
+    check if user can input any text in current situation
+    original code from Firemacs
+    http://www.mew.org/~kazu/proj/firemacs/
+
+    <br />
+    <i>Defined in: </i> <a href="http://github.com/mooz/keysnail/blob/master/content/modules/util.js">util.js</a>.
+
+
+</div>
+
+
+
+
+<dl class="detailList">
+    <dt class="heading">Parameters:</dt>
+
+    <dt>
+	<span class="light fixedFont">{event}</span> <b>aEvent</b>
+
+    </dt>
+    <dd>keypress (or any) event with property originalTarget</dd>
+
+</dl>
+
+
+
+
+
+<dl class="detailList">
+    <dt class="heading">Returns:</dt>
+
+    <dd><span class="light fixedFont">{boolean}</span> true if text is insertable</dd>
+
+</dl>
+
+
+
+
+<hr />
+
+<a name="listProperty"> </a>
+<div class="fixedFont">
+
+
+    <b>listProperty</b>(aObject)
+
+</div>
+<div class="description">
+    list all properties of the object
+
+    <br />
+    <i>Defined in: </i> <a href="http://github.com/mooz/keysnail/blob/master/content/modules/util.js">util.js</a>.
+
+
+</div>
+
+
+
+
+<dl class="detailList">
+    <dt class="heading">Parameters:</dt>
+
+    <dt>
+	<span class="light fixedFont">{object}</span> <b>aObject</b>
+
+    </dt>
+    <dd>target object</dd>
+
+</dl>
+
+
+
+
+
+
+
+
+<hr />
+
+<a name="openFile"> </a>
+<div class="fixedFont">
+
+    <span class="light">{nsILocalFile}</span>
+    <b>openFile</b>(aPath)
+
+</div>
+<div class="description">
+    Open file specified by <b>aPath</b> and returns it.
+
+    <br />
+    <i>Defined in: </i> <a href="http://github.com/mooz/keysnail/blob/master/content/modules/util.js">util.js</a>.
+
+
+</div>
+
+
+
+
+<dl class="detailList">
+    <dt class="heading">Parameters:</dt>
+
+    <dt>
+	<span class="light fixedFont">{string}</span> <b>aPath</b>
+
+    </dt>
+    <dd>file path to be opened</dd>
+
+</dl>
+
+
+
+
+
+<dl class="detailList">
+    <dt class="heading">Returns:</dt>
+
+    <dd><span class="light fixedFont">{nsILocalFile}</span> opened file</dd>
+
+</dl>
+
+
+
+
+<hr />
+
+<a name="readDirectory"> </a>
+<div class="fixedFont">
+
+    <span class="light">{nsIFile[]}</span>
+    <b>readDirectory</b>(aDirectory, sort)
+
+</div>
+<div class="description">
+    Original code from liberator
+    Returns the list of files in <b>aDirectory</b>.
+
+    <br />
+    <i>Defined in: </i> <a href="http://github.com/mooz/keysnail/blob/master/content/modules/util.js">util.js</a>.
+
+
+</div>
+
+
+
+
+<dl class="detailList">
+    <dt class="heading">Parameters:</dt>
+
+    <dt>
+	<span class="light fixedFont">{nsIFile|string}</span> <b>aDirectory</b>
+
+    </dt>
+    <dd>The directory to read, either a full
+        pathname or an instance of nsIFile.</dd>
+
+    <dt>
+	<span class="light fixedFont">{boolean}</span> <b>sort</b>
+
+    </dt>
+    <dd>Whether to sort the returned directory
+        entries.</dd>
+
+</dl>
+
+
+
+
+<dl class="detailList">
+    <dt class="heading">Throws:</dt>
+
+    <dt>
+	<b></b>
+    </dt>
+    <dd>exception when no file found in aDirectory</dd>
+
+</dl>
+
+
+<dl class="detailList">
+    <dt class="heading">Returns:</dt>
+
+    <dd><span class="light fixedFont">{nsIFile[]}</span> </dd>
+
+</dl>
+
+
+
+
+<hr />
+
+<a name="readTextFile"> </a>
+<div class="fixedFont">
+
+    <span class="light">{string}</span>
+    <b>readTextFile</b>(aPath, aCharset)
+
+</div>
+<div class="description">
+    Open text file, read its content, and returns it.
+
+    <br />
+    <i>Defined in: </i> <a href="http://github.com/mooz/keysnail/blob/master/content/modules/util.js">util.js</a>.
+
+
+</div>
+
+
+
+
+<dl class="detailList">
+    <dt class="heading">Parameters:</dt>
+
+    <dt>
+	<span class="light fixedFont">{string}</span> <b>aPath</b>
+
+    </dt>
+    <dd>file path to be read</dd>
+
+    <dt>
+	<span class="light fixedFont">{string}</span> <b>aCharset</b>
+
+    </dt>
+    <dd>specify text charset</dd>
+
+</dl>
+
+
+
+
+
+<dl class="detailList">
+    <dt class="heading">Returns:</dt>
+
+    <dd><span class="light fixedFont">{string}</span> text content of the file</dd>
+
+</dl>
+
+
+
+
+<hr />
+
+<a name="readTextFileFromPackage"> </a>
+<div class="fixedFont">
+
+    <span class="light">{string}</span>
+    <b>readTextFileFromPackage</b>(aURL)
+
+</div>
+<div class="description">
+    read file contained in the package (jar)
+    original code by Torisugari
+    http://forums.mozillazine.org/viewtopic.php?p=921150
+
+    <br />
+    <i>Defined in: </i> <a href="http://github.com/mooz/keysnail/blob/master/content/modules/util.js">util.js</a>.
+
+
+</div>
+
+
+
+
+<dl class="detailList">
+    <dt class="heading">Parameters:</dt>
+
+    <dt>
+	<span class="light fixedFont">{string}</span> <b>aURL</b>
+
+    </dt>
+    <dd>location of the file</dd>
+
+</dl>
+
+
+
+
+
+<dl class="detailList">
+    <dt class="heading">Returns:</dt>
+
+    <dd><span class="light fixedFont">{string}</span> content of the file</dd>
+
+</dl>
+
+
+
+
+<hr />
+
+<a name="setPrefs"> </a>
+<div class="fixedFont">
+
+
+    <b>setPrefs</b>(aPrefList)
+
+</div>
+<div class="description">
+    set preference value at a stroke
+
+    <br />
+    <i>Defined in: </i> <a href="http://github.com/mooz/keysnail/blob/master/content/modules/util.js">util.js</a>.
+
+
+</div>
+
+
+
+
+<dl class="detailList">
+    <dt class="heading">Parameters:</dt>
+
+    <dt>
+	<span class="light fixedFont">{object}</span> <b>aPrefList</b>
+
+    </dt>
+    <dd>{key : value} pair</dd>
+
+</dl>
+
+
+
+
+
+
+
+
+<hr />
+
+<a name="setUnicharPref"> </a>
+<div class="fixedFont">
+
+
+    <b>setUnicharPref</b>(aStringKey, aValue)
+
+</div>
+<div class="description">
+    set unicode string preference value
+
+    <br />
+    <i>Defined in: </i> <a href="http://github.com/mooz/keysnail/blob/master/content/modules/util.js">util.js</a>.
+
+
+</div>
+
+
+
+
+<dl class="detailList">
+    <dt class="heading">Parameters:</dt>
+
+    <dt>
+	<span class="light fixedFont">{string}</span> <b>aStringKey</b>
+
+    </dt>
+    <dd>key of the preference</dd>
+
+    <dt>
+	<span class="light fixedFont">{string}</span> <b>aValue</b>
+
+    </dt>
+    <dd>value of the preference specified by <b>aStringKey</b></dd>
+
+</dl>
+
+
+
+
+
+
+
+
+<hr />
+
+<a name="sleep"> </a>
+<div class="fixedFont">
+
+
+    <b>sleep</b>(aWait)
+
+</div>
+<div class="description">
+    sleep current thread for <b>aWait</b> [msec] time.
+    from http://d.hatena.ne.jp/fls/20090224/p1
+
+    <br />
+    <i>Defined in: </i> <a href="http://github.com/mooz/keysnail/blob/master/content/modules/util.js">util.js</a>.
+
+
+</div>
+
+
+
+
+<dl class="detailList">
+    <dt class="heading">Parameters:</dt>
+
+    <dt>
+	<span class="light fixedFont">{Integer}</span> <b>aWait</b>
+
+    </dt>
+    <dd>sleep time in mili-second</dd>
+
+</dl>
+
+
+
+
+
+
+
+
+<hr />
+
+<a name="stopEventPropagation"> </a>
+<div class="fixedFont">
+
+
+    <b>stopEventPropagation</b>(aEvent)
+
+</div>
+<div class="description">
+    stop event propagation and prevent browser default behavior
+
+    <br />
+    <i>Defined in: </i> <a href="http://github.com/mooz/keysnail/blob/master/content/modules/util.js">util.js</a>.
+
+
+</div>
+
+
+
+
+<dl class="detailList">
+    <dt class="heading">Parameters:</dt>
+
+    <dt>
+	<span class="light fixedFont">{event}</span> <b>aEvent</b>
+
+    </dt>
+    <dd>event to stop</dd>
+
+</dl>
+
+
+
+
+
+
+
+
+<hr />
+
+<a name="writeTextFile"> </a>
+<div class="fixedFont">
+
+
+    <b>writeTextFile</b>(aString, aPath, aForce, aCheckID)
+
+</div>
+<div class="description">
+    Write <b>aString</b> to the local file specified by <b>aPath</b>.
+    Overwrite confirmation will be ommitted if <b>aForce</b> is true.
+    "Don't show me again" checkbox value managed by <b>aCheckID</b>.
+
+    <br />
+    <i>Defined in: </i> <a href="http://github.com/mooz/keysnail/blob/master/content/modules/util.js">util.js</a>.
+
+
+</div>
+
+
+
+
+<dl class="detailList">
+    <dt class="heading">Parameters:</dt>
+
+    <dt>
+	<span class="light fixedFont">{string}</span> <b>aString</b>
+
+    </dt>
+    <dd></dd>
+
+    <dt>
+	<span class="light fixedFont">{string}</span> <b>aPath</b>
+
+    </dt>
+    <dd></dd>
+
+    <dt>
+	<span class="light fixedFont">{boolean}</span> <b>aForce</b>
+
+    </dt>
+    <dd></dd>
+
+    <dt>
+	<span class="light fixedFont">{string}</span> <b>aCheckID</b>
+
+    </dt>
+    <dd></dd>
+
+</dl>
+
+
+
+
+<dl class="detailList">
+    <dt class="heading">Throws:</dt>
+
+    <dt>
+	<b></b>
+    </dt>
+    <dd></dd>
+
+</dl>
+
+
+
+
+
+<hr />
+
+<a name="xmlGetLocaleString"> </a>
+<div class="fixedFont">
+
+    <span class="light">{string}</span>
+    <b>xmlGetLocaleString</b>(aNodes)
+
+</div>
+<div class="description">
+    Get locale specific string from given node.
+
+    <br />
+    <i>Defined in: </i> <a href="http://github.com/mooz/keysnail/blob/master/content/modules/util.js">util.js</a>.
+
+
+</div>
+
+
+
+
+<dl class="detailList">
+    <dt class="heading">Parameters:</dt>
+
+    <dt>
+	<span class="light fixedFont">{XML}</span> <b>aNodes</b>
+
+    </dt>
+    <dd>E4X type XML object</dd>
+
+</dl>
+
+
+
+
+
+<dl class="detailList">
+    <dt class="heading">Returns:</dt>
+
+    <dd><span class="light fixedFont">{string}</span> locale specific string of the <b>aNodes</b></dd>
+
+</dl>
