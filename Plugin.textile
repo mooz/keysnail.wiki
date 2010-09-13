@@ -1,12 +1,11 @@
-h1. KeySnail Plugins
+h1. Get plugins
 
-h2. Get plugins
-
-"Maintainer's plugin repository":http://github.com/mooz/keysnail/tree/master/plugins/
+* "Maintainer's plugin repository":http://github.com/mooz/keysnail/tree/master/plugins/
+** github-plugin, twitter-client, clipboard-observer, et al.
 
 Download file (by clicking "raw") and install plugin from plugin manager.
 
-h2. github helper
+h1. github helper
 
 By installing github helper plugin, you can install KeySnail plugin easily from github.
 
