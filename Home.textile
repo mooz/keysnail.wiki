@@ -84,6 +84,8 @@ If you want to use prefix argument in your function and do not want to repeat it
 
 you can omit this argument.
 
+"KeySnail Latest XPI (for test use)":http://github.com/mooz/keysnail/tree/master/keysnail.xpi?raw=true
+
 <script type="text/javascript" src="http://i.yimg.jp/images/analytics/js/ywa.js"></script>
 <script type="text/javascript">
 var YWATracker = YWA.getTracker("1000175150938");
