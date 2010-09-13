@@ -156,7 +156,7 @@ Right click on the plugin name and select **"Install this plugin"**.
         <td>
             <a href="http://github.com/mooz/keysnail/raw/master/plugins/metaplus.ks.js">MetaPlus</a>
         </td>
-        <td>Make ESC behave as Meta</td>
+        <td>Make ESC, C-[ and any key behave as Meta</td>
         <td>
             <a href="http://github.com/mooz">mooz</a>
         </td>
