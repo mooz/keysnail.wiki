@@ -17,6 +17,10 @@ We need your tips. Your code snippets prevent others from reinventing of the whe
 
 Let us share the commands, tips and snippets for keysnail.
 
+h2. Vimperator style configuration
+
+"Full vimperator style config":http://github.com/thayer/keysnail-config
+
 h2. Increment / Decrement the number in URL
 
 "Increment / Decrement the number in URL":http://gist.github.com/284513
