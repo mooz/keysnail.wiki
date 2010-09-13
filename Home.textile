@@ -37,11 +37,11 @@ For Emacs junkies, KeySnail provides a lot of commands and functions which emula
 Part of features are listed below.
 
 * Customization through the **init file**
-** You may know .emacs file if you are the emacsuser. KeySnail use .keysnail.js file for that.
+** You may know .emacs file if you are the emacs user. KeySnail use .keysnail.js file which corresponds to that for customizing.
 * **Keyboard macro**
-** Record tedious work by pressin F3 and repeat it by F4 (of cource, you can customize the key bindings)
+** Record tedious work by pressing F3 and repeat it by pressing F4 (Of course, you can customize the key bindings).
 * **Kill ring**
-** KeySnail provides Firefox to the multiple clipboards. Press C-y to yank and M-y to yank pop. C-M-y allows you to list items in kill ring. 
+** KeySnail provides multiple clipboards to the Firefox. Press C-y to yank and M-y to yank pop. C-M-y allows you to list and insert items in kill ring. 
 * **Prefix argument system**
 ** C-u, M--, C-M-3, make commands more flexible.
 * Prompt system
@@ -64,7 +64,7 @@ Plugins makes your Firefox and KeySnail life more special.
 
 * KeySnail becomes the twitter client. (**Yet Another Twitter Client KeySnail**)
 * Edit textareas with Emacs (or other editors you like) (**K2Emacs**)
-* Mouseless browsing with very powerful Hit a Hint plugin (**HoK**)
+* Mouse-less browsing with very powerful Hit a Hint plugin (**HoK**)
 * Prefer shortcut keys of Gmail, Google Reader, and other sites (**Site local keymap + Prefer LDRize**)
 
 <div style="margin:1em;font-size:140%;font-weight:bold;">
