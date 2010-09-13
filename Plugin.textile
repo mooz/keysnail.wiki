@@ -1,5 +1,5 @@
 h1. KeySnail Plugins
 
-[Maintainer's plugin repository]http://github.com/mooz/keysnail/tree/master/plugins/
+"Maintainer's plugin repository":http://github.com/mooz/keysnail/tree/master/plugins/
 
 Download file (by clicking "raw") and install plugin from plugin manager.
