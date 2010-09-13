@@ -25,7 +25,7 @@ Right click the plugin name and select "Install this plugin".
         <td>Observe clipboard</td>
     </tr>
     <tr>
-        <td><img src="http://github.com/mooz/keysnail/raw/master/skin/classic/keysnail/script.png" /></td>
+        <td><img src="http://github.com/mooz/keysnail/raw/master/plugins/icon/hateb-keysnail-collabo.icon.png" /></td>
         <td><a href="http://github.com/mooz/keysnail/raw/master/plugins/hateb-keysnail-collabo.ks.js">Hatebnail</a></td>
         <td>Manipulate hatena bookmark extension from KeySnail!</td>
     </tr>
