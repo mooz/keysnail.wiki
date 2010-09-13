@@ -7,8 +7,6 @@
     <li style="font-size:125%;margin-left:15px;list-style-type:none;display:inline;"><a href="./writing-plugins">Writing plugins</a></li>
 </ul>
 
-users can add snippets for everyone to share?
-
 h1. Tell your tips, learn from others 
 
 We need your tips. Your code snippets prevents reinvents of the wheel. You can edit this page if you have account of GitHub.
