@@ -69,7 +69,7 @@ Right click the plugin name and select **"Install this plugin"**.
     </tr>
     <!-- myuhe -->
     <tr>
-        <td><img src="http://github.com/mooz/keysnail/raw/master/skin/classic/keysnail/script.png" /></td>
+        <td><img src="http://github.com/myuhe/KeySnail_Plugin/raw/master/HoK.png" /></td>
         <td><a href="http://github.com/myuhe/KeySnail_Plugin/raw/master/HoK.ks.js">HoK</a></td>
         <td>Hit a hint for KeySnail</td>
         <td><a href="http://github.com/myuhe">myuhe<a></td>
