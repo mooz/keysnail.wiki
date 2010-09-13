@@ -88,3 +88,13 @@ a keyboard macro.
 
 In this case, it is 50 ms, for example, a keyboard macro of j, j, j
 will be executed as: j, (waits 50 ms), j, (waits 50 ms), j.
+
+<script type="text/javascript" src="http://i.yimg.jp/images/analytics/js/ywa.js"></script>
+<script type="text/javascript">
+var YWATracker = YWA.getTracker("1000175150938");
+YWATracker.addExcludeProtocol("file:");
+YWATracker.submit();
+</script>
+<noscript>
+<div><img src="http://by.analytics.yahoo.co.jp/p.pl?a=1000175150938&amp;js=no" width="1" height="1" alt="" /></div>
+</noscript>
