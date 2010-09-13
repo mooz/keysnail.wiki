@@ -35,7 +35,7 @@ KeySnail loads the .keysnail.js / _keysnail.js from user home directory (or a pr
 
 Init file is the complete javascript program. You can call Javascript / Firefox API and moreover, other extensions function.
 
-
+<script src="http://gist.github.com/169146.js"></script>
 
 In this example, we bind the Ctrl + Alt + r key to the function in the Global keymap, that reload the current page.
 
