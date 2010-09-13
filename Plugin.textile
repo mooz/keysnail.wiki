@@ -1,5 +1,13 @@
 h1. KeySnail Plugins
 
+h2. Get plugins
+
 "Maintainer's plugin repository":http://github.com/mooz/keysnail/tree/master/plugins/
 
 Download file (by clicking "raw") and install plugin from plugin manager.
+
+h2. github helper
+
+By installing github helper plugin, you can install KeySnail plugin easily from github.
+
+http://github.com/mooz/keysnail/raw/master/plugins/github-plugin.ks.js
