@@ -5,11 +5,13 @@
 
 <p style="text-align:right;font-size:110%;font-weight:bold;font-style:italic;">For Vim users, there is Vimperator. For Emacs users, there is KeySnail.</p>
 
-<div style="margin-left:1em;font-size:140%;font-weight:bold;">
-    <img src="http://github.com/mooz/keysnail/raw/master/wiki/icons/download.png" title="Right click and select save as" alt="Download icon" style="vertical-align:middle;"/>
-    <a href="http://github.com/mooz/keysnail/raw/master/keysnail.xpi" style="vertical-align:middle;">最新版を DL (右クリック後 @名前をつけてリンク先を保存@ を選択)</a>
-</div>
+h2. インストール
 
+<p>以下のリンクを<b>右クリック</b>後 @名前をつけてリンク先を保存@ を選択して下さい。<b>左クリックでは DL が行えません！</b></p>
+<p>(KeySnail インストール後であれば、プラグインを使い左クリックで DL を可能とすることができます。その方法は<a href="http://d.hatena.ne.jp/mooz/20091103/p1">こちら</a>を参照してください。)</p>
+<a href="http://github.com/mooz/keysnail/raw/master/keysnail.xpi" style="vertical-align:middle;">
+<span style="-moz-border-radius:5px;padding:10px;color:white;margin-left:1em;font-size:120%;font-weight:bold;background-color:#6AB524;">keysnail.xpi</span>
+</a>
 <p>ダウンロードした keysnail.xpi を Firefox へドラッグアンドドロップすれば、インストールが行えます。</p>
 
 h2. これは何？
