@@ -118,6 +118,19 @@ Right click the plugin name and select **"Install this plugin"**.
   <td>
     <a href="http://sheephead.homelinux.or">myuhe</a>
   </td>
+</tr>
+<tr>
+  <td>
+    <img src="http://github.com/mooz/keysnail/raw/master/plugins/icon/_scrollet.icon.png"/>
+  </td>
+  <td>
+    <a href="http://github.com/mooz/keysnail/raw/master/plugins/_scrollet.ks.js">Scrollet!</a>
+  </td>
+  <td>Provides various scroll commands</td>
+  <td>
+    <a href="http://github.com/mooz">mooz</a>
+  </td>
+</tr>
 </table>
 
 h2. Want more plugins?
