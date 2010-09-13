@@ -118,4 +118,12 @@ So when user press Ctrl + Alt + r, this init file is reloaded and applied immedi
  
 In next setGlobalKey, the key is specified by array like [key.helpKey, "b"]. This means the key sequence "First press 'helpKey', and next press b". In this example, inspired from Emacs, binds the function which displays all key bindings.
 
-"latest xpi":http://github.com/mooz/keysnail/tree/master/keysnail.xpi?raw=true
+<script type="text/javascript" src="http://i.yimg.jp/images/analytics/js/ywa.js"></script>
+<script type="text/javascript">
+var YWATracker = YWA.getTracker("1000175150938");
+YWATracker.addExcludeProtocol("file:");
+YWATracker.submit();
+</script>
+<noscript>
+<div><img src="http://by.analytics.yahoo.co.jp/p.pl?a=1000175150938&amp;js=no" width="1" height="1" alt="" /></div>
+</noscript>
