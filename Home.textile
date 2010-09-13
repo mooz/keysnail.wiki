@@ -99,6 +99,19 @@ Part of features are listed below.
     KeySnail is the environment
 </div>
 
+<object width="640" height="480">
+    <param name="allowfullscreen" value="true" />
+    <param name="allowscriptaccess" value="always" />
+    <param name="movie" value="http://vimeo.com/moogaloop.swf?clip_id=8963855&amp;server=vimeo.com&amp;
+                               show_title=1&amp;show_byline=1&amp;show_portrait=0&amp;color=&amp;fullscreen=1" />
+    <embed src="http://vimeo.com/moogaloop.swf?clip_id=8963855&amp;server=vimeo.com&amp;show_title=1&amp;
+                show_byline=1&amp;show_portrait=0&amp;color=&amp;fullscreen=1"
+           type="application/x-shockwave-flash"
+           allowfullscreen="true" allowscriptaccess="always" width="640" height="480">
+    </embed>
+</object>
+<p><a href="http://vimeo.com/8963855">Demonstration of javascript evaluation Alt + : (M-:)</a></p>
+
 KeySnail has the **plugin system** which allows user to extends KeySnail with lot of features.
 
 <img src="http://github.com/mooz/keysnail/raw/master/wiki/images/plugin-manager.png" alt="Plugin system"/>
@@ -119,7 +132,31 @@ If you are the Firefox **extension developer** or familiar with the **userChrome
 
 See [[Writing Plugins]] for details.
 
-<object width="640" height="480"><param name="allowfullscreen" value="true" /><param name="allowscriptaccess" value="always" /><param name="movie" value="http://vimeo.com/moogaloop.swf?clip_id=8469559&amp;server=vimeo.com&amp;show_title=1&amp;show_byline=1&amp;show_portrait=0&amp;color=&amp;fullscreen=1" /><embed src="http://vimeo.com/moogaloop.swf?clip_id=8469559&amp;server=vimeo.com&amp;show_title=1&amp;show_byline=1&amp;show_portrait=0&amp;color=&amp;fullscreen=1" type="application/x-shockwave-flash" allowfullscreen="true" allowscriptaccess="always" width="640" height="480"></embed></object><p><a href="http://vimeo.com/8469559">KeySnail - How to install plugins</a> from <a href="http://vimeo.com/mooz">mooz</a> on <a href="http://vimeo.com">Vimeo</a>.</p>
+<object width="640" height="480">
+    <param name="allowfullscreen" value="true" />
+    <param name="allowscriptaccess" value="always" />
+    <param name="movie" value="http://vimeo.com/moogaloop.swf?clip_id=8469559&amp;server=vimeo.com&amp;
+                               show_title=1&amp;show_byline=1&amp;show_portrait=0&amp;color=&amp;fullscreen=1" />
+    <embed src="http://vimeo.com/moogaloop.swf?clip_id=8469559&amp;server=vimeo.com&amp;show_title=1&amp;
+                show_byline=1&amp;show_portrait=0&amp;color=&amp;fullscreen=1"
+           type="application/x-shockwave-flash"
+           allowfullscreen="true" allowscriptaccess="always" width="640" height="480">
+    </embed>
+</object>
+<p><a href="http://vimeo.com/8469559">KeySnail - How to install plugins</a></p>
+
+<object width="640" height="480">
+    <param name="allowfullscreen" value="true" />
+    <param name="allowscriptaccess" value="always" />
+    <param name="movie" value="http://vimeo.com/moogaloop.swf?clip_id=8984339&amp;server=vimeo.com&amp;
+                               show_title=1&amp;show_byline=1&amp;show_portrait=0&amp;color=&amp;fullscreen=1" />
+    <embed src="http://vimeo.com/moogaloop.swf?clip_id=8984339&amp;server=vimeo.com&amp;show_title=1&amp;
+                show_byline=1&amp;show_portrait=0&amp;color=&amp;fullscreen=1"
+           type="application/x-shockwave-flash"
+           allowfullscreen="true" allowscriptaccess="always" width="640" height="480">
+    </embed>
+</object>
+<p><a href="http://vimeo.com/8963855">Demonstration of the directory explorer (completer.fetch.directory)<a></p>
 
 h2. Init file format
 
