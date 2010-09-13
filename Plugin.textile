@@ -4,6 +4,8 @@ h2. Recommended plugins
 
 Right click the plugin name and select **"Install this plugin"**.
 
+!http://github.com/mooz/keysnail/raw/master/wiki/image/context-menu.png(Install from context menu)!
+
 <table>
     <tr>
         <th>Icon</th>
@@ -127,8 +129,6 @@ h2. github helper
 By installing github helper plugin, you can install KeySnail plugin **easily** from github. Right click the link below and select **'Install this plugin'**.
 
 "Right click and select 'Install this plugin'":http://github.com/mooz/keysnail/raw/master/plugins/github-plugin.ks.js
-
-!http://github.com/mooz/keysnail/raw/master/wiki/image/context-menu.png(Install from context menu)!
 
 !http://github.com/mooz/keysnail/raw/master/wiki/image/7-dialogwillappear.png(Dialog will appear)!
 
