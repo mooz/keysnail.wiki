@@ -74,4 +74,12 @@ h2. キーボードマクロの設定
 
 ここでは 50 ミリ秒が指定されているので、例えば j, j, j というキーボードマクロの再生は j, (50 ミリ秒ウェイト), j, (50 ミリ秒ウェイト), j というようなものとなります。
 
-
+<script type="text/javascript" src="http://i.yimg.jp/images/analytics/js/ywa.js"></script>
+<script type="text/javascript">
+var YWATracker = YWA.getTracker("1000175150938");
+YWATracker.addExcludeProtocol("file:");
+YWATracker.submit();
+</script>
+<noscript>
+<div><img src="http://by.analytics.yahoo.co.jp/p.pl?a=1000175150938&amp;js=no" width="1" height="1" alt="" /></div>
+</noscript>
