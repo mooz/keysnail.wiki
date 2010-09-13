@@ -7,10 +7,13 @@
 
 <p style="text-align:right;font-size:110%;font-weight:bold;font-style:italic;">For Vim users, there is Vimperator. For Emacs users, there is KeySnail.</p>
 
-<div style="margin-left:1em;font-size:140%;font-weight:bold;">
-    <img src="http://github.com/mooz/keysnail/raw/master/wiki/icons/download.png" title="Right click and select save as" alt="Download icon" style="vertical-align:middle;"/>
-    <a href="http://github.com/mooz/keysnail/raw/master/keysnail.xpi" style="vertical-align:middle;">Download Latest KeySnail (Right click and select @Save Link As...@)</a>
-</div>
+h2. Install
+
+<p><b>Right click</b> on the link below and select @Save Link As...@. Note that <b>you can't download the xpi file by the left clicking in the github.</b></p>
+<a href="http://github.com/mooz/keysnail/raw/master/keysnail.xpi" style="vertical-align:middle;">
+<span style="-moz-border-radius:5px;padding:10px;color:white;margin-left:1em;font-size:120%;font-weight:bold;background-color:#6AB524;">keysnail.xpi</span>
+</a>
+<p>After that, drag keysnail.xpi and drop it to the Firefox. Then you can install the KeySnail following instructions.</p>
 
 h2. What's this?
 
