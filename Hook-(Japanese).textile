@@ -1,0 +1,127 @@
+h2. フックについて
+
+KeySnail のフックシステムを利用すると、プログラムの様々な部分に設けられたフックポイントへ関数を割り当てておくことが可能となります。
+
+例えば KeyPress フックへ関数を登録する場合は .keysnail.js の末尾へ次のようなコードを記述します。
+
+<pre>hook.addToHook("KeyPress",
+               function (aKey) {
+                   display.prettyPrint(aKey + " pressed");
+               });</pre>
+
+このようにしておくと、ユーザがキーを入力する度に display.prettyPrint(aKey + " pressed") が実行されるようになります。ここでは入力されたキーの名前を画面へ表示しています。
+
+各フックポイントによって、関数に渡される引数は異なります。以下に記された説明を参考にしてください。
+
+h2. KeyPress
+
+h3. 呼ばれるタイミング
+
+ユーザがキーを入力する度にこのフックへ登録された関数が呼ばれます。
+
+h3. 引数
+
+このフックへ登録された関数には @入力されたキーの文字列表現 (KeySnail フォーマット)@ が渡されます。
+
+h3. 使用例
+
+<pre>hook.addToHook("KeyPress",
+               function (aKey) {
+                   display.prettyPrint(aKey + " pressed");
+               });</pre>
+
+aKey には入力されたキーの文字列表現が渡るので、ここではそれを画面へ表示しています。
+
+h2. KeyBoardQuit
+
+h3. 呼ばれるタイミング
+
+ユーザが key.quitKey (デフォルトは C-g) を入力した際に呼ばれます。
+
+h3. 引数
+
+このフックへ登録された関数には @キーイベント@ が渡されます。
+
+h3. 使用例
+
+<pre>hook.setHook('KeyBoardQuit', function (aEvent) {
+    if (key.currentKeySequence.length)
+        return;
+
+    command.closeFindBar();
+
+    if (util.isCaretEnabled())
+        command.resetMark(aEvent);
+    else             
+        goDoCommand("cmd_selectNone");
+
+    if (KeySnail.windowType == "navigator:browser")
+        key.generateKey(aEvent.originalTarget, KeyEvent.DOM_VK_ESCAPE, true);
+});</pre>
+
+これは多くのユーザの .keysnail.js へ実際に記述されているであろう設定です。通常の方法では key.quitKey にコマンドを割り当てることができないため、このようにしてフックポイントへとコマンドを登録することで、対応しています。
+
+h2. PreCommand, PostCommand
+
+h3. 呼ばれるタイミング
+
+キーに割り当てられたコマンドが呼ばれる前 (PreCommand) と呼ばれた後 (PostCommand) に、このフックポイントへ登録された関数が呼ばれます。
+
+h3. 引数
+
+このフックへ登録された関数には次のようなオブジェクトが渡されます。
+
+<pre>var hookArg = {
+            func  : aFunc,
+            event : aEvent,
+            arg   : aArg
+        };</pre>
+
+func には @コマンド本体 (関数)@ が、 event には @キーイベント@ が、 arg には @前置引数@ がそれぞれ格納されます。
+
+h3. 特別な動作
+
+PreCommand フックへ割り当てられた関数内で例外を投げると、そのコマンドの実行をキャンセルすることが可能です。
+
+h3. 使用例
+
+<pre>hook.addToHook("PostCommand",
+               function (aHookArg) {
+                   var func = aHookArg.func;
+                   display.prettyPrint(func.ksDescription + " executed");
+               });</pre>
+
+ここでは aHookArg.func として「コマンド本体」を入手し、そのコマンドの説明を func.ksDescription として得たのち、画面へと表示しています。
+
+h2. ClipboardChanged
+
+h3. 呼ばれるタイミング
+
+クリップボードの内容が変化したとき (ユーザがテキストをコピーしたとき) に呼ばれます。
+
+h3. 引数
+
+@ユーザがコピーしたテキストの内容@ が渡ります。
+
+h3. 特別な動作
+
+PreCommand フックへ割り当てられた関数内で例外を投げると、そのテキストは KeySnail のキルリングへ格納されません。
+
+h3. 使用例
+
+<pre>hook.addToHook("ClipboardChanged",
+               function (aText) {
+                   util.alert("Clipboard Changed!", aText + " copied");
+               });</pre>
+
+ここでは新しくコピーされたテキストの内容を、ダイアログ表示しています。
+
+<script type="text/javascript" src="http://i.yimg.jp/images/analytics/js/ywa.js"></script>
+<script type="text/javascript">
+var YWATracker = YWA.getTracker("1000175150938");
+YWATracker.addExcludeProtocol("file:");
+YWATracker.submit();
+</script>
+<noscript>
+<div><img src="http://by.analytics.yahoo.co.jp/p.pl?a=1000175150938&amp;js=no" width="1" height="1" alt="" /></div>
+</noscript>
