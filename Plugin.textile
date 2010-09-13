@@ -1,9 +1,11 @@
 h2. Get plugins
 
+Right click the plugin name and select "Install this plugin".
+
 <table>
 <tr>
 <th>Icon</th>
-<th>Name (Right click and select "Install this plugin")</th>
+<th>Name</th>
 <th>Description</th>
 </tr>
 
