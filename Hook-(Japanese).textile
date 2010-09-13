@@ -116,6 +116,32 @@ h3. 使用例
 
 ここでは新しくコピーされたテキストの内容を、ダイアログ表示しています。
 
+h2. LocationChange
+
+h3. 呼ばれるタイミング
+
+ロケーションバーの値が変化したとき、つまりページがロードされた際やタブが切り替わった際に呼ばれます。
+
+h3. 引数
+
+ロードされたページ、切り替わったタブのページの URI が格納されたオブジェクトが渡ります。
+
+文字列としての URL は spec プロパティに格納されています。
+
+h3. 使用例
+
+<pre>hook.setHook('LocationChange', function (aNsURI) {
+    if (aNsURI || aNsURI.spec) {
+        var url = aNsURI.spec;
+
+        display.prettyPrint(url);
+    }
+});</pre>
+
+この例では、タブが切り替わった際などにスクリーンの右上へその URL を表示しています。
+
+GreaseMonkey のように、特定のサイトに対する処理を行いたい場合に便利でしょう。
+
 <script type="text/javascript" src="http://i.yimg.jp/images/analytics/js/ywa.js"></script>
 <script type="text/javascript">
 var YWATracker = YWA.getTracker("1000175150938");
