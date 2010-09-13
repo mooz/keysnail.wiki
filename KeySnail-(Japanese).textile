@@ -61,7 +61,7 @@ KeySnail には **プラグインシステム** が用意されています。
 
 Firefox 拡張機能の開発者や、 userChrome.js に精通した方ならば、 KeySnail プラグインを書くのはとっても簡単です。
 
-プラグインの書き方は <a href="http://d.hatena.ne.jp/mooz/20091022/p1">ココ</a>を参照してみてください。
+プラグインの書き方は [[Writing Plugins (Japanese)]] を参照して下さい。
 
 h2. 使い方
 
