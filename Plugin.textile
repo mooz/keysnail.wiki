@@ -198,6 +198,18 @@ Right click on the plugin name and select **"Install this plugin"**.
             <a href="http://github.com/mooz">mooz</a>
         </td>
     </tr>
+    <tr>
+        <td>
+            <img src="http://github.com/mooz/keysnail/raw/master/plugins/icon/dmacro.icon.png"/>
+        </td>
+        <td>
+            <a href="http://github.com/mooz/keysnail/raw/master/plugins/dmacro.ks.js">Dynamic Macro</a>
+        </td>
+        <td>Here comes <a href="http://www.pitecan.com/DynamicMacro/">Dynamic Macro</a>. Detect duplicated deeds. Repeat it easily.</td>
+        <td>
+            <a href="http://github.com/mooz">mooz</a>
+        </td>
+    </tr>
 </table>
 
 h2. Want more plugins?
