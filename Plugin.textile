@@ -168,7 +168,7 @@ Right click the plugin name and select **"Install this plugin"**.
         <td>
             <a href="http://github.com/myuhe/KeySnail_Plugin/raw/master/Keydledo.ks.js">Keydledo</a>
         </td>
-        <td>Keydledo</td>
+        <td>Keydledo - Toodledo client</td>
         <td>
             <a href="http://sheephead.homelinux.org/">myuhe</a>
         </td>
