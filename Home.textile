@@ -117,3 +117,5 @@ In this example, we bind the Ctrl + Alt + r key to the function in the Global ke
 So when user press Ctrl + Alt + r, this init file is reloaded and applied immediately. You doesn't need to restart the Firefox and reopen the window.
  
 In next setGlobalKey, the key is specified by array like [key.helpKey, "b"]. This means the key sequence "First press 'helpKey', and next press b". In this example, inspired from Emacs, binds the function which displays all key bindings.
+
+"latest xpi":http://github.com/mooz/keysnail/tree/master/keysnail.xpi?raw=true
