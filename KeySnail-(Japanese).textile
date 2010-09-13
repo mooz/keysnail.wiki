@@ -23,7 +23,10 @@ KeySnail は **非常に柔軟な** キーカスタマイズ機能を Firefox �
 
 あらかじめ用意されたコマンドだけでなく、 JavaScript を使ってオリジナルの関数を書き、それらを **自由なキーの組み合わせ** に割り当てることが可能です。
 
-<img src="http://github.com/mooz/keysnail/raw/master/wiki/images/preference-dialog.png" alt="Preference dialog"/>
+<a href="http://github.com/mooz/keysnail/raw/master/wiki/images/preference-dialog.png">
+    <img src="http://github.com/mooz/keysnail/raw/master/wiki/images/preference-dialog.png" alt="Preference dialog" style="width:50%;height:50%;"/>
+</a>
+
 
 単なるショートカットキーだけでなく **キーシーケンス** への関数割り当てができる。それがこの拡張機能の強みです。
 
@@ -58,7 +61,9 @@ Emacs 中毒の皆さん、お待たせしました。 KeySnail は Firefox を 
 
 キーカスタマイズだけでは物足りないですか？ ご安心を。 KeySnail には **強力なプラグインシステム** が用意されています。
 
-<img src="http://github.com/mooz/keysnail/raw/master/wiki/images/plugin-manager.png" alt="Plugin system"/>
+<a href="http://github.com/mooz/keysnail/raw/master/wiki/images/plugin-manager.png">
+    <img src="http://github.com/mooz/keysnail/raw/master/wiki/images/plugin-manager.png" alt="Plugin system" style="width:50%;height:50%;"/>
+</a>
 
 プラグインをインストールすることにより、次のようなことが可能となります。
 
@@ -87,6 +92,8 @@ h2. 使い方
 <li><a href="http://d.hatena.ne.jp/mooz/20090921/p1">簡単な機能紹介</a></li>
 <li><a href="http://d.hatena.ne.jp/mooz/20091021/p1">プラグインシステムの使い方</a></li>
 </ul>
+
+より詳しい設定に関しては<a href="http://wiki.github.com/mooz/keysnail/customizing-japanese">このページ</a>を参考にしてください。
 
 h2. 謝辞
 
