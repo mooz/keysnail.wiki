@@ -56,7 +56,7 @@ Right click the plugin name and select **"Install this plugin"**.
     </tr>
     <tr>
         <td><img src="http://github.com/mooz/keysnail/raw/master/plugins/icon/hok.icon.png" /></td>
-        <td><a href="http://github.com/mooz/keysnail/raw/master/plugins/yah.ks.js">HoK</a></td>
+        <td><a href="http://github.com/mooz/keysnail/raw/master/plugins/hok.ks.js">HoK</a></td>
         <td>Hit a hint for KeySnail</td>
         <td><a href="http://github.com/mooz">mooz<a>, <a href="http://github.com/myuhe">myuhe<a></td>
     </tr>
