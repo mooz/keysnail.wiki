@@ -1,28 +1,5 @@
 h2. Get plugins
 
-There are some plugin repositories in the github.
-
-* "mooz's plugin repository":http://github.com/mooz/keysnail/tree/master/plugins/
-** github helper, Twitter client, Clipboard observer, et al.
-* "gongo's plugin repository":http://github.com/gongo/keysnail_plugin
-** Excite Translation client, Weather Information Client, et al.
-
-If you wrote plugins, please inform me and I will insert the link to this page.
-
-h2. github helper
-
-By installing github helper plugin, you can install KeySnail plugin easily from github. Right click the link below and select 'Install this plugin'.
-
-"Right click and select 'Install this plugin'":http://github.com/mooz/keysnail/raw/master/plugins/github-plugin.ks.js
-
-!http://github.com/mooz/keysnail/raw/master/wiki/image/context-menu.png(Install from context menu)!
-
-!http://github.com/mooz/keysnail/raw/master/wiki/image/7-dialogwillappear.png(Dialog will appear)!
-
-have fan!
-
-h2. Plugin list
-
 <table>
 <tr>
 <th>Icon</th>
@@ -52,6 +29,29 @@ h2. Plugin list
 <td>Manipulate hatena bookmark extension from KeySnail!</td>
 </tr>
 </table>
+
+h2. More plugins
+
+There are some plugin repositories in the github.
+
+* "mooz's plugin repository":http://github.com/mooz/keysnail/tree/master/plugins/
+** github helper, Twitter client, Clipboard observer, et al.
+* "gongo's plugin repository":http://github.com/gongo/keysnail_plugin
+** Excite Translation client, Weather Information Client, et al.
+
+If you wrote plugins, please inform me and I will insert the link to this page.
+
+h2. github helper
+
+By installing github helper plugin, you can install KeySnail plugin easily from github. Right click the link below and select 'Install this plugin'.
+
+"Right click and select 'Install this plugin'":http://github.com/mooz/keysnail/raw/master/plugins/github-plugin.ks.js
+
+!http://github.com/mooz/keysnail/raw/master/wiki/image/context-menu.png(Install from context menu)!
+
+!http://github.com/mooz/keysnail/raw/master/wiki/image/7-dialogwillappear.png(Dialog will appear)!
+
+have fan!
 
 <script type="text/javascript" src="http://i.yimg.jp/images/analytics/js/ywa.js"></script>
 <script type="text/javascript">
