@@ -1,35 +1,63 @@
 [[日本語|KeySnail (Japanese)]]
 
-<img src="http://github.com/mooz/keysnail/tree/master/skin/classic/keysnail/logo.png?raw=true" alt="logo" title="KeySnail"/>
+<img src="http://github.com/mooz/keysnail/raw/master/logo.png"
+     alt="KeySnail"
+     style="margin-left:1em;"
+     title="KeySnail"/>
 
-Bind function to the key sequence!
+<p style="font-size:135%;font-weight:bold;font-style:italic;">For Vim users, there is Vimperator. For Emacs users, there is KeySnail.</p>
 
-Project site: "http://wiki.github.com/mooz/keysnail":http://wiki.github.com/mooz/keysnail
+<div style="margin-left:1em;font-size:140%;font-weight:bold;">
+    <img src="http://github.com/mooz/keysnail/raw/master/wiki/icons/download.png" alt="Download icon" style="vertical-align:middle;"/>
+    <a href="https://addons.mozilla.org/en-US/firefox/addon/13118" style="vertical-align:middle;">Get it now!</a>
+</div>
 
-Download : "https://addons.mozilla.org/en-US/firefox/addon/13118":https://addons.mozilla.org/en-US/firefox/addon/13118
+h2. What's this?
 
-h2. Description
+<div style="margin:1em;font-size:140%;font-weight:bold;">
+    <img src="http://github.com/mooz/keysnail/raw/master/wiki/icons/check.png" alt="Check icon" style="vertical-align:middle;"/>
+    KeySnail allows you to bind functions to key sequences
+</div>
 
-This extension provides very flexible way of customizing the keybindings in Mozilla Firefox.
+This extension provides **very flexible** way of customizing the keybindings.
 
-You can define or choose the arbitrary function written in JavaScript, and bind it to the arbitrary key sequence through the initialization file.
+You can define or choose the **arbitrary function** written in JavaScript, and bind it to the **arbitrary key sequence** through the initialization file.
 
-If you are not familier with the programming, don't worry. Setting file that emulates Emacs / w3m behaviour is already packed into the extension. You can use and modify it.
+<img src="http://github.com/mooz/keysnail/raw/master/wiki/images/preference-dialog.png" alt="Preference dialog"/>
 
-For Emacs junkies, KeySnail also provides a lot of commands (functions) which emulates the Emacs behaviour, prefix argument system, keyboard macro and so on.
+Yes, this extension allows you to bind functions to the **key sequence** not just the shortcut key.
 
-h2. Features
+<div style="margin:1em;font-size:140%;font-weight:bold;">
+    <img src="http://github.com/mooz/keysnail/raw/master/wiki/icons/check.png" alt="Check icon" style="vertical-align:middle;"/>
+    KeySnail provides many functions which emulates Emacs behavior
+</div>
 
-KeySnail currently has the features listed below. 
+For Emacs junkies, KeySnail provides a lot of commands and functions which emulates the Emacs behavior.
 
-* Bind JavaScript function to key sequence through the setting file named .keysnail.js
-* Recognize the current Firefox state as the mode like "edit", "view" and "caret"
-* User can define the keybindings in each modes
-* Emacs-like prefix argument. You can disable / enable this feature in preference dialog
-* Keyboard macro
-* Emacs, less, w3m like configuration file
-* A lot of Emacs-like commands including string rectangle maniqulation, upcase-word, capitalize-word, and so on
-* Prompt system which is similar to minibuffer in the Emacs
+Part of features are listed below.
+
+* Customization through the **init file** named .keysnail.js which correspond to .emacs file.
+* **Keyboard macro**.
+* **Prefix argument** system.
+* Prompt system. (In elisp, this interface is called **completing-read**)
+* Selector system. (If you are the Emacs user, you may know **anything.el** and this interface provides it to the Firefox!)
+* **Minibuffer** system. Just press **M-x** and you can call a lot of functions.
+
+<div style="margin:1em;font-size:140%;font-weight:bold;">
+    <img src="http://github.com/mooz/keysnail/raw/master/wiki/icons/check.png" alt="Check icon" style="vertical-align:middle;"/>
+    KeySnail is the environment
+</div>
+
+KeySnail has the **plugin system** which allows user to extends KeySnail with lot of features.
+
+<img src="http://github.com/mooz/keysnail/raw/master/wiki/images/plugin-manager.png" alt="Plugin system"/>
+
+<div style="margin:1em;font-size:140%;font-weight:bold;">
+    <img src="http://github.com/mooz/keysnail/raw/master/wiki/icons/plugins.png" alt="Plugins icon" style="vertical-align:middle;"/>
+    <a href="http://wiki.github.com/mooz/keysnail/plugin" style="vertical-align:middle;">Find plugins</a>
+</div>
+
+If you are the Firefox **extension developer** or familiar with the **userChrome.js**, it's easy to start writing the KeySnail plugins.
 
 h2. Init file format
 
@@ -83,8 +111,6 @@ When this value is false, command (function) is executed prefix arguments times.
 If you want to use prefix argument in your function and do not want to repeat it, set this value to true.
 
 you can omit this argument.
-
-"KeySnail Latest XPI (for test use)":http://github.com/mooz/keysnail/tree/master/keysnail.xpi?raw=true
 
 <script type="text/javascript" src="http://i.yimg.jp/images/analytics/js/ywa.js"></script>
 <script type="text/javascript">
