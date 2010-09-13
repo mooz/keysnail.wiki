@@ -152,10 +152,10 @@ Right click on the plugin name and select **"Install this plugin"**.
     </tr>
     <tr>
         <td>
-            <img src="http://github.com/mooz/keysnail/raw/master/plugins/icon/kungfloo.icon.png"/>
+            <img src="http://github.com/mooz/keysnail/raw/master/plugins/icon/metaplus.icon.png"/>
         </td>
         <td>
-            <a href="http://github.com/mooz/keysnail/raw/master/plugins/kungfloo.ks.js">kungfloo</a>
+            <a href="http://github.com/mooz/keysnail/raw/master/plugins/metaplus.ks.js">Metaplus</a>
         </td>
         <td>Make ESC, C-[ and any key behave as Meta</td>
         <td>
