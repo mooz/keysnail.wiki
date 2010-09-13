@@ -87,6 +87,10 @@ pre. key.setEditKey ('C-i', function (ev, arg) {
 
 pre. plugins.options [ "K2Emacs.editor"  ] = "/usr/bin/gvim -f";
 
+h2. Select option in the HTML select element using keysnail's prompt.selector()
+
+<script src="http://gist.github.com/296588.js?file=html-select-anything.js"></script>
+
 <script type="text/javascript" src="http://i.yimg.jp/images/analytics/js/ywa.js"></script>
 <script type="text/javascript">
 var YWATracker = YWA.getTracker("1000175150938");
