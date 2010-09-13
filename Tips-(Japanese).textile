@@ -62,6 +62,10 @@ h2. prompt使って検索とか
 
 "bing検索":http://gist.github.com/284582
 
+h2. タブの履歴(sessionhistory)を一覧表示して選択
+
+"タブの履歴を一覧表示して選択":http://malblue.tumblr.com/post/349001250/tips-japanese-keysnail-github
+
 <script type="text/javascript" src="http://i.yimg.jp/images/analytics/js/ywa.js"></script>
 <script type="text/javascript">
 var YWATracker = YWA.getTracker("1000175150938");
