@@ -9,9 +9,42 @@ h2. インストール
 
 <p>以下のリンクを<b>右クリック</b>後 @名前をつけてリンク先を保存@ を選択して下さい。<b>左クリックでは DL が行えません！</b></p>
 <p>(KeySnail インストール後であれば、プラグインを使い左クリックで DL を可能とすることができます。その方法は<a href="http://d.hatena.ne.jp/mooz/20091103/p1">こちら</a>を参照してください。)</p>
-<a href="http://github.com/mooz/keysnail/raw/master/keysnail.xpi" style="vertical-align:middle;">
-<span style="-moz-border-radius:5px;padding:10px;color:white;margin-left:1em;font-size:120%;font-weight:bold;background-color:#6AB524;">keysnail.xpi</span>
-</a>
+<table>
+    <tr>
+        <td>
+<a href="http://github.com/mooz/keysnail/raw/master/keysnail.xpi"
+   title="For Firefox"
+   style="-moz-border-radius  : 5px;
+          padding             : 10px;
+          padding-left        : 46px;
+          min-height          : 34px;
+          color               : white;
+          margin-left         : 1em;
+          font-size           : 120%;
+          background-image    : url('http://github.com/mooz/keysnail/raw/master/wiki/icons/firefox.png');
+          background-repeat   : no-repeat;
+          background-position : 6px 50%;
+          font-weight         : bold;
+          background-color    : #6AB524;">KeySnail for Firefox</a>
+        </td>
+        <td>
+<a href="http://github.com/mooz/keyslug/raw/master/keysnail.xpi"
+   title="For Thunderbird"
+   style="-moz-border-radius  : 5px;
+          padding             : 10px;
+          padding-left        : 46px;
+          min-height          : 34px;
+          color               : white;
+          margin-left         : 1em;
+          font-size           : 120%;
+          background-image    : url('http://github.com/mooz/keysnail/raw/master/wiki/icons/thunderbird.png');
+          background-repeat   : no-repeat;
+          background-position : 6px 50%;
+          font-weight         : bold;
+          background-color    : #6AB524;">KeySnail for Thunderbird (beta)</a>
+        </td>
+    </tr>
+</table>
 <p>ダウンロードした keysnail.xpi を Firefox へドラッグアンドドロップすれば、インストールが行えます。</p>
 
 h2. これは何？
