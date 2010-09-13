@@ -1,15 +1,41 @@
-h1. Get plugins
+h2. Get plugins
 
 * "mooz's plugin repository":http://github.com/mooz/keysnail/tree/master/plugins/
 ** github-plugin, twitter-client, clipboard-observer, et al.
 * "gongo'z plugin repository":http://github.com/gongo/keysnail_plugin
 ** Excite Translation client, Weather Infomation Client, et al.
 
-h1. Download and Installation
+h2. Download and Installation
 
-Download file (by clicking "raw") and install plugin from plugin manager.
+h3. Download plugin by right clicking raw
 
-h1. github helper
+!http://github.com/mooz/keysnail/raw/master/wiki/image/1-download.png(Download plugin by right clicking raw)!
+
+h3. Select save link as
+
+!http://github.com/mooz/keysnail/raw/master/wiki/image/2-savelinkas.png(Select save link as)!
+
+h3. Leave extention as it is
+
+!http://github.com/mooz/keysnail/raw/master/wiki/image/3-leaveextention.png(Leave extention as it is)!
+
+h3. Open plugin manager from statusbar icon menu
+
+!http://github.com/mooz/keysnail/raw/master/wiki/image/4-openpluginmanager.png(Open plugin manager from statusbar icon menu)!
+
+h3. Click "select plugin" buttun
+
+!http://github.com/mooz/keysnail/raw/master/wiki/image/5-select.png(Click select plugin buttun)!
+
+h3. Select downloaded file
+
+!http://github.com/mooz/keysnail/raw/master/wiki/image/6-selectdownloadedfile.png(Select downloaded file)!
+
+h3. Dialog will appear
+
+!http://github.com/mooz/keysnail/raw/master/wiki/image/7-dialogwillappear.png(Dialog will appear)!
+
+h2. github helper
 
 By installing github helper plugin, you can install KeySnail plugin easily from github.
 
