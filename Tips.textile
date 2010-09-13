@@ -21,7 +21,7 @@ h2. Vimperator style configuration
 
 "Full vimperator style config":http://github.com/thayer/keysnail-config
 
-Currently a work in progress (feedback welcome)
+A work in progress (and feedback is welcome), includes bash-style readline navigation/editing for input fields.
 To view full list of keyboard shortcuts, press *C-k k*
 
 h2. Increment / Decrement the number in URL
