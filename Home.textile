@@ -31,11 +31,12 @@ KeySnail currently has the features listed below.
 
 h2. Init file format
 
-KeySnail loads the .keysnail.js / _keysnail.js from user home directory (or a profile directory in Windows) and execute it. This directory can be changed in the  
+KeySnail loads the .keysnail.js / _keysnail.js from user home directory (or a profile directory in Windows) and execute it. This directory can be changed in the  preference dialog.
 
-Init file is the complete javascript program. You can call Javascript / Firefox API and moreover, other extensions function.
+Init file is the complete JavaScript program. You can call JavaScript / Firefox API and moreover, other extensions function.
 
 <script src="http://gist.github.com/169146.js"></script>
+
 You can bind the function to the key sequence, using the functions listed below.
 
 <pre>
