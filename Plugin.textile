@@ -222,6 +222,18 @@ Right click on the plugin name and select **"Install this plugin"**.
             <a href="http://github.com/mooz">mooz</a>
         </td>
     </tr>
+    <tr>
+        <td>
+            <img src="http://github.com/mooz/keysnail/raw/master/plugins/icon/dark-theme.icon.png"/>
+        </td>
+        <td>
+            <a href="http://github.com/mooz/keysnail/raw/master/plugins/dark-theme.ks.js">Dark Theme for KeySnail</a>
+        </td>
+        <td>Dark Theme for KeySnail.</td>
+        <td>
+            <a href="http://github.com/mooz">mooz</a>
+        </td>
+    </tr>
 </table>
 
 h2. Want more plugins?
