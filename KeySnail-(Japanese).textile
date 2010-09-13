@@ -7,7 +7,12 @@
 
 <div style="margin-left:1em;font-size:140%;font-weight:bold;">
     <img src="http://github.com/mooz/keysnail/raw/master/wiki/icons/download.png" alt="Download icon" style="vertical-align:middle;"/>
-    <a href="https://addons.mozilla.org/en-US/firefox/addon/13118" style="vertical-align:middle;">今すぐ入手！</a>
+    <a href="https://addons.mozilla.org/en-US/firefox/addon/13118" style="vertical-align:middle;">Add-ons for Firefox 内の KeySnail ページへ</a>
+</div>
+
+<div style="margin-left:1em;font-size:140%;font-weight:bold;">
+    <img src="http://github.com/mooz/keysnail/raw/master/wiki/icons/download.png" title="Right click and select save as" alt="Download icon" style="vertical-align:middle;"/>
+    <a href="http://github.com/mooz/keysnail/raw/master/keysnail.xpi" style="vertical-align:middle;">最新の KeySnail xpi ファイル (ベータ版)</a>
 </div>
 
 h2. これは何？
