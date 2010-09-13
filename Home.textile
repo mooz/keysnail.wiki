@@ -1,6 +1,6 @@
 [[日本語|KeySnail (Japanese)]]
 
-!http://github.com/mooz/keysnail/tree/master/skin/classic/keysnail/logo.png?raw=true(KeySnail)!
+<img src="http://github.com/mooz/keysnail/tree/master/skin/classic/keysnail/logo.png?raw=true" alt="logo" title="KeySnail"/>
 
 Bind function to the key sequence!
 
