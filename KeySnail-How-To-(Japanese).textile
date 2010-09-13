@@ -25,13 +25,13 @@ h2(#mode). モードとは
 
 KeySnail がインストールされると、ブラウザのステータスバーに次のようなアイコンが現れます。
 
-!=http://github.com/mooz/keysnail/tree/master/wiki/image/screenshot1.png?raw=true(Keybindings)!
+!=http://github.com/mooz/keysnail/raw/master/wiki/image/screenshot1.png(Keybindings)!
 
 まずは、このアイコンの上で右クリックをしてみましょう。メニューが現れましたね。
 
 では、ここから「キーバインド一覧を表示」を選んでクリックしてみましょう。新しいタブが開いて、次のようなページが表示されるはずです。
 
-!=http://github.com/mooz/keysnail/tree/master/wiki/image/bindings.png?raw=true(Keybindings)!
+!=http://github.com/mooz/keysnail/raw/master/wiki/image/bindings.png(Keybindings)!
 
 このページは、「ある状態」において「どんなキーの組み合わせ」が「どんな機能」へ割り当てられているか、というものの一覧表示となっています。この組み合わせのことを「キーバインド」と言います。
 
@@ -117,7 +117,7 @@ h2(#bind-intro). はじめてのキーバインド定義
 
 どうですか、うまくいけば次のようなダイアログが表示されるはずです。
 
-!=http://github.com/mooz/keysnail/tree/master/wiki/image/screenshot2.png?raw=true(hello dialog)!
+!=http://github.com/mooz/keysnail/raw/master/wiki/image/screenshot2.png(hello dialog)!
 
 h2(#using-pa). 前置引数を使う
 
@@ -129,11 +129,11 @@ Emacs ユーザの方は、前置引数をご存知かと思います。通常�
 
 そして先程のようにして Ctrl + c, Ctrl + w, Ctrl + a と順に打ち込みます。すると次のようなダイアログが表示されることでしょう。
 
-!=http://github.com/mooz/keysnail/tree/master/wiki/image/screenshot3.png?raw=true(hello dialog with no prefix argument)!
+!=http://github.com/mooz/keysnail/raw/master/wiki/image/screenshot3.png(hello dialog with no prefix argument)!
 
 前置引数の入力を行わずに関数を呼び出したので、 null となっていますね。では次に C-u 3 と入力してから C-c C-w C-a と続けてみてください。ダイアログの表記が次のように変わるはずです。
 
-!=http://github.com/mooz/keysnail/tree/master/wiki/image/screenshot4.png?raw=true(hello dialog with prefix argument 3)!
+!=http://github.com/mooz/keysnail/raw/master/wiki/image/screenshot4.png(hello dialog with prefix argument 3)!
 
 前置引数として 3 を指定したので、その値がしっかり表示されていますね。
 
