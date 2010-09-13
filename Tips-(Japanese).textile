@@ -72,6 +72,18 @@ h2. プラグインを使わずにpromptからツイートするエクステ(twe
 
 "keysnailでtweetするエクステ":http://10sr.posterous.com/keysnailtweet
 
+h2. Google Suggest, Wikipedia などをつかってサジェスト付き検索
+
+TAB でサジェスト
+
+"サジェスト付き検索":http://gist.github.com/285701
+
+h2. completer.fetch.directory のデモ
+
+Mac OS X なら open, Windows なら fiber, Linux なら xdg-open に渡す、などすると面白いかもしれません。
+
+"ディレクトリをたどるデモ":http://gist.github.com/286772
+
 <script type="text/javascript" src="http://i.yimg.jp/images/analytics/js/ywa.js"></script>
 <script type="text/javascript">
 var YWATracker = YWA.getTracker("1000175150938");
