@@ -56,7 +56,7 @@ h2. インストール
 </table>
 <p>ダウンロードした keysnail.xpi を Firefox へドラッグアンドドロップすれば、インストールが行えます。</p>
 
-<p>コマンドラインからインストールを行いたい場合は、次のようにすれば良いでしょう。 (<a href="http://d.hatena.ne.jp/kitokitoki/20100317/p1">参考ページ</a>)</p>
+<p>コマンドラインからインストールを行いたい場合は、次のようにすれば良いでしょう。
 
 <pre>
 $ wget http://github.com/mooz/keysnail/raw/master/keysnail.xpi
