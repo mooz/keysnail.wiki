@@ -66,7 +66,7 @@ h2. タブの履歴(sessionhistory)を一覧表示して選択
 
 "タブの履歴を一覧表示して選択":http://malblue.tumblr.com/post/349001250/tips-japanese-keysnail-github
 
-h2. プラグインを使わずにpromptからツイートするエクステ
+h2. プラグインを使わずにpromptからツイートするエクステ(tweet,tweet this page)
 
 プロンプトの使い方その2
 
