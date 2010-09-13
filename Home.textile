@@ -1,8 +1,12 @@
-[[日本語|home_ja]]
+[[日本語|KeySnail (Japanese)]]
 
-h1. KeySnail
+!http://github.com/mooz/keysnail/tree/master/skin/classic/keysnail/logo.png?raw=true(KeySnail)!
 
-!http://github.com/mooz/keysnail/tree/master/skin/classic/keysnail/logo.png?raw=true!
+Bind function to the key sequence!
+
+Project site: "http://wiki.github.com/mooz/keysnail":http://wiki.github.com/mooz/keysnail
+
+Download : "https://addons.mozilla.org/ja/firefox/addon/13118":https://addons.mozilla.org/ja/firefox/addon/13118
 
 h2. Description
 
