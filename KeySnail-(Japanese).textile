@@ -6,11 +6,6 @@
 <p style="font-size:135%;font-weight:bold;font-style:italic;">For Vim users, there is Vimperator. For Emacs users, there is KeySnail.</p>
 
 <div style="margin-left:1em;font-size:140%;font-weight:bold;">
-    <img src="http://github.com/mooz/keysnail/raw/master/wiki/icons/download.png" alt="Download icon" style="vertical-align:middle;"/>
-    <a href="https://addons.mozilla.org/en-US/firefox/addon/13118" style="vertical-align:middle;">Add-ons for Firefox 内の KeySnail ページへ</a>
-</div>
-
-<div style="margin-left:1em;font-size:140%;font-weight:bold;">
     <img src="http://github.com/mooz/keysnail/raw/master/wiki/icons/download.png" title="Right click and select save as" alt="Download icon" style="vertical-align:middle;"/>
     <a href="http://github.com/mooz/keysnail/raw/master/keysnail.xpi" style="vertical-align:middle;">最新版を DL (右クリックして「対象をファイルに保存」)</a>
 </div>
@@ -23,6 +18,8 @@ h2. これは何？
 </div>
 
 KeySnail は **非常に柔軟な** キーカスタマイズ機能を Firefox へ追加します。
+
+<a href="https://addons.mozilla.org/en-US/firefox/addon/13118" style="vertical-align:middle;">Add-ons for Firefox 内の KeySnail ページへ</a>
 
 あらかじめ用意されたコマンドだけでなく、 JavaScript を使ってオリジナルの関数を書き、それらを **自由なキーの組み合わせ** に割り当てることが可能です。
 
