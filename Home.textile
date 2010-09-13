@@ -61,6 +61,8 @@ KeySnail has the **plugin system** which allows user to extends KeySnail with lo
 
 If you are the Firefox **extension developer** or familiar with the **userChrome.js**, it's easy to start writing the KeySnail plugins.
 
+See [[Writing Plugins]] for details.
+
 h2. Init file format
 
 KeySnail loads the .keysnail.js / _keysnail.js from user home directory (or a profile directory in Windows) and execute it. This directory can be changed in the  preference dialog.
