@@ -9,6 +9,12 @@ There are some plugin repository in the github.
 
 If you wrote some plugins, please inform me and I will insert the link to this page.
 
+h2. github helper
+
+By installing github helper plugin, you can install KeySnail plugin easily from github.
+
+"Download github helper (Right click and select save as ...)":http://github.com/mooz/keysnail/raw/master/plugins/github-plugin.ks.js
+
 h2. Download and Installation
 
 h3. 1. Download plugin by right clicking "raw"
@@ -40,12 +46,6 @@ h3. 7. Dialog will appear
 !http://github.com/mooz/keysnail/raw/master/wiki/image/7-dialogwillappear.png(Dialog will appear)!
 
 have fan!
-
-h2. github helper
-
-By installing github helper plugin, you can install KeySnail plugin easily from github.
-
-"Download github helper (Right click and select save as ...)":http://github.com/mooz/keysnail/raw/master/plugins/github-plugin.ks.js
 
 <script type="text/javascript" src="http://i.yimg.jp/images/analytics/js/ywa.js"></script>
 <script type="text/javascript">
