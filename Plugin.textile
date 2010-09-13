@@ -73,6 +73,13 @@ Right click the plugin name and select **"Install this plugin"**.
         <td>Weather Infomation that search from livedoor displayed</td>
         <td><a href="http://github.com/gongo">gongo</a></td>
     </tr>
+    <!-- myuhe -->
+    <tr>
+        <td><img src="http://github.com/myuhe/KeySnail_Plugin/raw/master/K2editor.png" /></td>
+        <td><a href="http://github.com/myuhe/KeySnail_Plugin/raw/master/K2editor.ks.js">K2editor</a></td>
+        <td>Edit textareas using an external editor</td>
+        <td><a href="http://github.com/myuhe">myuhe</a></td>
+    </tr>
 </table>
 
 h2. Want more plugins?
