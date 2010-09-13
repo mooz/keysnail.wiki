@@ -51,7 +51,7 @@ Right click the plugin name and select **"Install this plugin"**.
     <tr>
         <td><img src="http://github.com/mooz/keysnail/raw/master/plugins/icon/unfuck-your-enemies.icon.png" /></td>
         <td><a href="http://github.com/mooz/keysnail/raw/master/plugins/unfuck-your-enemies.ks.js">Unfu*k your enemies</a></td>
-        <td>Override the content type<td>
+        <td>Override the content type</td>
         <td><a href="http://github.com/mooz">mooz<a></td>
     </tr>
     <!-- gongo -->
