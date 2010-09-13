@@ -1,1 +1,358 @@
-Test
+h2. Rules for KeySnail Plugins
+
+KeySnail plugin is a javascript program which works under Chrome privileges. However, consider these points: 
+
+* File name extension should be .ks.js.
+* Multi-byte characters should be contained by L() or M() in a plugin.
+* Meta info should be described in the variable PLUGIN_INFO.
+
+Detailed infomation for these points will be described later.
+
+h2. File name extension
+
+KeySnail plugins must have .ks.js as their extension. This is as same as userscripts of userChrome.js have names like foobar.uc.js.
+
+When plugins are not recognized by KeySnail,  check its name is like hogehuga.ks.js.
+
+h2. L() and M()
+
+Character encoding fails at run time if a KeySnail plugin contains code like this: 
+
+<pre>
+window.alert("こんにちは！");
+</pre>
+
+In order to assure safe character encoding, enclose multi-byte characters
+by L(). The previous code should be written like this:
+
+<pre>
+window.alert(L("こんにちは！"));
+</pre>
+
+Alternatively, using M() not only assure safe character encoding but
+give messages for each locale like for Japanese or for English.
+
+<pre>
+window.alert(M({ja: "こんにちは！",
+                en: "Hello!"}));
+</pre>
+
+Execute the above code in Japanese environment, 「こんにちは！」
+appears while "Hello!" appears in English environment.
+
+h2. PLUGIN_INFO
+
+KeySnail controls plugin based on infomation described in the variable PLUGIN_INFO in the
+ plugin. Therefore no plugin can be installed unless PLUGIN_INFO is
+ inside of the plugin because it is not recognized as a "Regular" KeySnail plugin. 
+
+Write PLUGIN_INFO when you write a plugin.
+
+PLUGIN_INFO contains information as XML by E4X. See the following example.
+
+<pre>
+var PLUGIN_INFO =
+<KeySnailPlugin>
+    <name>KeySnail Plugin</name>
+    <name lang="ja">KeySnail プラグイン</name>
+    <description>Hello KeySnail Plugin!</description>
+    <description lang="ja">はじめての KeySnail プラグインです</description>
+    <version>0.1</version>
+    <updateURL>http://github.com/mooz/keysnail/raw/master/plugins/hello-plugin.ks.js</updateURL>
+    <iconURL>http://github.com/mooz/keysnail/raw/master/plugins/icon/hello-plugin.icon.png</iconURL>
+    <author mail="stillpedant@gmail.com" homepage="http://d.hatena.ne.jp/mooz/">mooz</author>
+    <license>The MIT License</license>
+    <license lang="ja">MIT ライセンス</license>
+    <minVersion>1.0</minVersion>
+    <include>main</include>
+    <detail><![CDATA[
+=== Usage ===
+Nothing.
+    ]]></detail>
+    <detail lang="ja"><![CDATA[
+=== 使い方 ===
+なし。
+    ]]></detail>
+</KeySnailPlugin>;
+</pre>
+
+PLUGIN_INFO is necessary to be enclosed by the KeySnailPlugin tag. The tags are explained here.
+
+* "name":#name
+* "description":#description
+* "version":#version
+* "updateURL":#updateURL
+* "iconURL":#iconURL
+* "author":#author
+* "license":#license
+* "minVersion":#minVersion
+* "maxVersion":#maxVersion
+* "include":#include
+* "exclude":#exclude
+* "provides":#provides
+* "require":#require
+* "options":#options
+* "detail":#detail
+
+h3(#name). name
+
+Write the name of the plugin.
+
+<pre>
+<name>Plugin name</name>
+<name lang="ja">プラグイン名</name>
+</pre>
+
+name may have this attribute.
+
+| lang | language environment   |
+
+h3(#description). description
+
+Write the description of the plugin.
+
+<pre>
+<description>Plugin description</description>
+<description lang="ja">プラグインの説明</description>
+</pre>
+
+description may have this attribute.
+
+| lang | language environment   |
+
+h3(#version). version
+
+Write the version of the Plugin. This variable is used in checking updates of the plugin. 
+
+<pre>
+<version>1.0</version>
+</pre>
+
+h3(#updateURL). updateURL
+
+Write the URL for retrieving the plugin. A file indicated by this URL is used in updating.
+
+<pre>
+<updateURL>http://github.com/mooz/keysnail/raw/master/plugins/hello-plugin.ks.js</updateURL>
+</pre>
+
+h3(#iconURL). iconURL
+
+Write the URL for the icon of the plugin. The icon indicated here is shown by the plugin manager or other functions.
+If omitted, the default icon will be used.
+
+<pre>
+<iconURL>http://github.com/mooz/keysnail/raw/master/plugins/icon/hello-plugin.icon.png</iconURL>
+</pre>
+
+h3(#author). author
+
+Write the author name of the plugin.
+
+<pre>
+<author mail="stillpedant@gmail.com" homepage="http://d.hatena.ne.jp/mooz/">mooz</author>
+</pre>
+
+author may have these attributes.
+
+| mail     | mail address of the author   |
+| homepage | URL of the author's web site |
+
+When these attributes are given, links will appear in the plugin manager.
+
+h3(#license). license
+
+Write the license name.
+
+<pre>
+<license>The MIT License</license>
+<license lang="ja">MIT ライセンス</license>
+</pre>
+
+license may have this attribute.
+
+| lang | language environment   |
+
+h3(#minVersion). minVersion
+
+Write the minimum version of KeySnail that the plugin supports. 
+The plugin will be automatically disabled if the version of KeySnail is not in range that the plugin supports.
+
+<pre>
+<minVersion>1.0</minVersion>
+</pre>
+
+h3(#maxVersion). maxVersion
+
+Write the maximum version of KeySnail that the plugin supports.
+
+<pre>
+<maxVersion>1.0.*</maxVersion>
+</pre>
+
+==no You can add (*). E.g., 1.0.* matches from 1.0.0 to 1.0.9.==
+
+h3(#include). include
+
+Write the Chrome URI of the document in which the plugin is loaded. When you write just "main", the plugin will be loaded only in the main document of Firefox.
+This is as same as indicating chrome://browser/content/browser.xul.
+
+<pre>
+<include>main</include>
+</pre>
+
+h3(#exclude). exclude
+
+Write Chrome URI in which the plugin is NOT loaded.
+
+h3(#provides). provides
+
+Write exts (commands) that are provided by the plugin. This is equivalent to M-x (execute-extended-command).
+
+<pre>
+<provides>
+    <ext>yet-another-twitter-client-keysnail</ext>
+</provides>
+</pre>
+
+This value is used in help by the plugin-manager.
+
+To add an ext, use ext.add().
+
+<pre>
+ext.add("command name", command body, "command description");
+</pre>
+
+E.g., 
+
+<pre>
+ext.add("display-hello-message",
+        function (aEvent, aArg) {
+            window.alert("Hello!");
+        },
+        M({ja: 'Hello メッセージを表示',
+           en: "Display hello message"}));
+</pre>
+
+Registered exts can be called by ext.select(). And you can bind any key sequence to an ext.
+
+<pre>
+key.setViewKey("h", function (ev, arg) {
+            ext.exec("display-hello-message", arg);
+            }, "Display hello message");
+</pre>
+
+Plugins are expected to provide basic features as exts, and enable users to bind any key sequences to features by user's preferences.
+
+You should avoid to change key binds inside of the plugin by key.setGlobalKey() or other functions as far as possible.
+
+h3(#require). require
+
+Write external files that are required for the plugin. As external files, you can indicate only scripts so far.
+
+<pre>
+<require>
+    <script>http://github.com/mooz/keysnail/raw/master/plugins/lib/oauth.js</script>
+</require>
+</pre>
+
+The file(s) given here is/are downloaded in installing the plugin.
+
+To load a script inside of the plugin, use userscript.require().
+
+<pre>
+var context = {};
+userscript.require("oauth.js", context);
+</pre>
+
+For example, the above code evaluates the content of oauth.js in context.
+
+h3(#options). options
+
+Write options of the plugin.
+
+<pre>
+<options>
+    <option>
+        <name>twitter_client.use_popup_notification</name>
+        <type>boolean</type>
+        <description>Whether display pop up notification when statuses are updated or not</description>
+        <description lang="ja">ステータス更新時にポップアップ通知を行うかどうか</description>
+    </option>
+    <option>
+        <name>twitter_client.main_column_width</name>
+        <type>[integer]</type>
+        <description>Each column width of [User name, Message, Info] in percentage</description>
+        <description lang="ja">[ユーザ名, つぶやき, 情報] 各カラムの幅をパーセンテージ指定</description>
+    </option>
+</options>
+</pre>
+
+Options should be enclosed by option tags. You can describe options by these tags.
+
+| name        | option's name        |
+| type        | option's type        |
+| description | option's description |
+
+The information given here is used in help by the plugin manager.
+
+To access the value of an option inside of the plugin, write like the following:
+
+<pre>
+var optionValue = plugins.options["twitter_client.use_popup_notification"];
+</pre>
+
+The name space of plugins are common to all plugins, so you have to avoid collision by adding suitable prefix or other means.
+
+h3(#detail). detail
+
+Write help of the plugin in CDATA section. This part is borrowed from the code of <a href="http://coderepos.org/share/browser/lang/javascript/vimperator-plugins/trunk/pluginManager.js">pluginManager.js</a>.
+
+This is an information cited from the help of pluginManager.js.
+
+<pre>
+Header:
+    - == heading1 == first heading(h1)
+    - === heading2 === second heading(h2)
+    - ==== heading3 ==== third heading(h3)
+
+Lists:
+    - Add "- " at first to make an unordered list (ul).
+      - Linefeeds
+        >||
+            - Lines
+              separated
+        ||<
+        the above code will show:
+
+        - Lines
+          separated
+
+        Line feeds can be written like the above.
+      - Nests
+
+    - Add "+ " at first to make an ordered list (ol).
+      You can write like the way of unordered list
+
+Definition lists:
+    - Lines which end with ":" are a defintion list (dl,dt).
+    - To start the next line with a nest, the line is a dd element.
+    - These is also nestable.
+
+Preformatted texts:
+    Texts enclosed by >|| and ||< are preformatted texts (pre).
+    You may want to use it for writing codes.
+
+Inlines:
+    - URL of mailto, http and https scheme will be a link.
+</pre>
+
+<script type="text/javascript" src="http://i.yimg.jp/images/analytics/js/ywa.js"></script>
+<script type="text/javascript">
+var YWATracker = YWA.getTracker("1000175150938");
+YWATracker.addExcludeProtocol("file:");
+YWATracker.submit();
+</script>
+<noscript>
+<div><img src="http://by.analytics.yahoo.co.jp/p.pl?a=1000175150938&amp;js=no" width="1" height="1" alt="" /></div>
+</noscript>
