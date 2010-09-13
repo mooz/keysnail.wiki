@@ -88,6 +88,10 @@ h2. HTML の select 要素選択を anything.el ライクに行う
 
 "HTML の select 要素選択を anything.el ライクに行う":http://d.hatena.ne.jp/mooz/20100206/p1
 
+h2. 現在のタブの URL をクリップボードにコピーする
+
+"http://gist.github.com/463159":http://gist.github.com/463159
+
 <script type="text/javascript" src="http://i.yimg.jp/images/analytics/js/ywa.js"></script>
 <script type="text/javascript">
 var YWATracker = YWA.getTracker("1000175150938");
