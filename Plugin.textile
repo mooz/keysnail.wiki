@@ -131,6 +131,18 @@ Right click the plugin name and select **"Install this plugin"**.
     <a href="http://github.com/mooz">mooz</a>
   </td>
 </tr>
+<tr>
+  <td>
+    <img src="http://github.com/mooz/keysnail/raw/master/plugins/icon/bmany.icon.png"/>
+  </td>
+  <td>
+    <a href="http://github.com/mooz/keysnail/raw/master/plugins/bmany.ks.js">bmany</a>
+  </td>
+  <td>Search bookmarks incrementally and go!</td>
+  <td>
+    <a href="http://github.com/mooz">mooz</a>
+  </td>
+</tr>
 </table>
 
 h2. Want more plugins?
