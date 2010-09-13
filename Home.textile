@@ -10,28 +10,24 @@ Download : "https://addons.mozilla.org/en-US/firefox/addon/13118":https://addons
 
 h2. Description
 
-KeySnail is the extension for Mozilla Firefox, which enables you to bind arbitrary function to the arbitrary key sequence.
+This extension provides very flexible way of customizing the keybindings in Mozilla Firefox.
 
-If you are the Emacs user, imagine .emacs file (i.e. init file). KeySnail uses .keysnail.js file (which corresponds to the .emacs file) to bind function to the key sequence.
+You can define or choose the arbitrary function written in JavaScript, and bind it to the arbitrary key sequence through the initialization file.
 
-Init file that emulates the Emacs / w3m keybindings is packed into the extension. You can view the list of keybindings and customize them.
+If you are not familier with the programming, don't worry. Setting file that emulates Emacs / w3m behaviour is already packed into the extension. You can use and modify it.
 
-Download from "KeySnail AMO Page":https://addons.mozilla.org/en-US/firefox/addon/13118.
+For Emacs junkies, KeySnail also provides a lot of commands (functions) which emulates the Emacs behaviour, prefix argument system, keyboard macro and so on.
 
 h2. Features
 
-KeySnail currently has the features below. 
+KeySnail currently has the features listed below. 
 
- * Bind function to the key sequence in global, view, edit mode
- * Emacs-like prefix argument
-
-And,
-
- * Init file that emulates Emacs / w3m keybindings
- * Generate all keybindings from the init file
- * Key Macroe
-
-are also available.
+* Bind JavaScript function to key sequence through the setting file named .keysnail.js
+* Recognize the current Firefox state as the mode like "edit", "view" and "caret"
+* User can define the keybindings in each modes
+* Emacs-like prefix argument. You can disable / enable this feature in preference dialog
+* Keyboard macro
+* Emacs, less, w3m like configuration file
 
 h2. Init file format
 
@@ -39,78 +35,7 @@ KeySnail loads the .keysnail.js / _keysnail.js from user home directory (or a pr
 
 Init file is the complete javascript program. You can call Javascript / Firefox API and moreover, other extensions function.
 
-This also means the.
 
-<pre>
-key.helpKey = "<f1>";
-
-// ==================== set global keys ==================== //
-
-key.setGlobalKey("C-M-r",
-                 function () {
-                     userscript.load();
-                 },
-                 "Reload the initialization file");
-
-// -------------------- help command -------------------- //
-
-key.setGlobalKey([key.helpKey, "b"], function () {
-                     key.listKeyBindings();
-                 }, "List all keybindings");
-
-key.setGlobalKey([key.helpKey, "F"], function (aEvent) {
-                     openHelpLink('firefox-help');
-                 }, "Display Firefox help");
-
-// -------------------- search -------------------- //
-
-key.setGlobalKey("C-s", function () {
-                     command.iSearchForward();
-                 },
-                 "isearch forward");
-
-key.setGlobalKey("C-r", function () {
-                     command.iSearchBackward();
-                 }, "isearch backward");
-
-// -------------------- window --------------------
-key.setGlobalKey(["C-x", "k"],
-                 function () { BrowserCloseTabOrWindow(); },
-                 "Close tab / window");
-
-key.setGlobalKey(["C-x", "K"],
-                 function () { closeWindow(true); },
-                 "Close the window");
-
-// ==================== set edit mode key ==================== //
-
-key.setEditKey("C-SPC",
-               function (aEvent) {
-                   command.setMark(aEvent);
-               },
-               "Set mark");
-
-key.setEditKey("C-@",
-               function (aEvent) {
-                   command.setMark(aEvent);
-               },
-               "Set mark");
-
-key.setEditKey("C-o",
-               function (aEvent) {
-                   command.openLine(aEvent);
-               },
-               "Open line");
-
-// -------------------- undo --------------------
-
-key.setEditKey(["C-x", "u"],
-               function () { goDoCommand('cmd_undo'); },
-               "Undo");
-key.setEditKey("C-_",
-               function () { goDoCommand('cmd_undo'); },
-               "Undo");
-</pre>
 
 In this example, we bind the Ctrl + Alt + r key to the function in the Global keymap, that reload the current page.
 
