@@ -101,6 +101,12 @@ Right click the plugin name and select **"Install this plugin"**.
             <a href="http://github.com/tkosaka">Tomohiko KOSAKA</a>
         </td>
     </tr>
+    <tr>
+        <td><img src="http://github.com/mooz/keysnail/raw/master/plugins/icon/caret-hint.icon.png" /></td>
+        <td><a href="http://github.com/mooz/keysnail/raw/master/plugins/caret-hint.ks.js">Caret hint</a></td>
+        <td>Move caret by hitting hints</td>
+        <td><a href="http://github.com/mooz">mooz</a></td>
+    </tr>
 </table>
 
 h2. Want more plugins?
