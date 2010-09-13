@@ -14,7 +14,7 @@ h2. これは何？
 
 <div style="margin:1em;font-size:140%;font-weight:bold;">
     <img src="http://github.com/mooz/keysnail/raw/master/wiki/icons/check.png" alt="Check icon" style="vertical-align:middle;"/>
-    KeySnail をインストールすることで「任意の機能」を「任意のキーシーケンス」へ割り当てることが可能となります
+    「任意の機能」を「任意のキーシーケンス」へ割り当て
 </div>
 
 KeySnail は **非常に柔軟な** キーカスタマイズ機能を Firefox へ追加します。
@@ -27,7 +27,7 @@ KeySnail は **非常に柔軟な** キーカスタマイズ機能を Firefox �
 
 <div style="margin:1em;font-size:140%;font-weight:bold;">
     <img src="http://github.com/mooz/keysnail/raw/master/wiki/icons/check.png" alt="Check icon" style="vertical-align:middle;"/>
-    KeySanil は Firefox を Emacs っぽくするための機能を提供します
+    Firefox を Emacs っぽく
 </div>
 
 Emacs 中毒の皆さん、お待たせしました。 KeySnail は Firefox を **適度に** Emacs っぽくするための機能をたくさん提供します。
