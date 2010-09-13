@@ -32,7 +32,7 @@ Right click the plugin name and select "Install this plugin".
     <!-- gongo -->
     <tr>
         <td><img src="http://github.com/mooz/keysnail/raw/master/skin/classic/keysnail/script.png" /></td>
-        <td><a href="http://github.com/gongo/keysnail_plugin/blob/master/excite_translation.ks.js">Excite Translation client</a></td>
+        <td><a href="http://github.com/gongo/keysnail_plugin/raw/master/excite_translation.ks.js">Excite Translation client</a></td>
         <td>Translation (ja, en, etc...)</td>
     </tr>
     <tr>
