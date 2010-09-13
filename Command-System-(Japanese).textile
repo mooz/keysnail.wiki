@@ -185,3 +185,13 @@ XUL/Migemo がインストールされていない場合は completer.matcher.su
 <h2>replace</h2>
 
 既にそのコマンドが存在しているときに上書きするか否かの真偽値. 通常は特に必要ない.
+
+<script type="text/javascript" src="http://i.yimg.jp/images/analytics/js/ywa.js"></script>
+<script type="text/javascript">
+var YWATracker = YWA.getTracker("1000175150938");
+YWATracker.addExcludeProtocol("file:");
+YWATracker.submit();
+</script>
+<noscript>
+<div><img src="http://by.analytics.yahoo.co.jp/p.pl?a=1000175150938&amp;js=no" width="1" height="1" alt="" /></div>
+</noscript>
