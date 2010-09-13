@@ -1,4 +1,6 @@
-h2. Install plugins now!
+<a style="font-weight:bold;font-size:130%;" href="http://wiki.github.com/mooz/keysnail">Do you have KeySnail yet? Get it now!</a>
+
+h2. Recommended plugins
 
 Right click the plugin name and select **"Install this plugin"**.
 
