@@ -67,7 +67,7 @@ h2. News
 
 <ul>
   <li><a href="http://keysnail.g.hatena.ne.jp/">KeySnail グループが誕生しました。ぜひご参加ください。</a></li>
-  <li><a href="http://keysnail.g.hatena.ne.jp/mooz/">各種アナウンスや Tips の掲載などはこちらにて行っていきます。</a></li>
+  <li><a href="http://keysnail.g.hatena.ne.jp/mooz/">各種アナウンスや Tips の紹介などはこちらにて行っていきます。</a></li>
 </ul>
 
 h2. これは何？
