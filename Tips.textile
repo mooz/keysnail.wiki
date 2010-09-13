@@ -21,6 +21,9 @@ h2. Vimperator style configuration
 
 "Full vimperator style config":http://github.com/thayer/keysnail-config
 
+Currently a work in progress (feedback welcome)
+To view full list of keyboard shortcuts, press *C-k k*
+
 h2. Increment / Decrement the number in URL
 
 "Increment / Decrement the number in URL":http://gist.github.com/284513
