@@ -1,18 +1,16 @@
-<img src="http://github.com/mooz/keysnail/raw/master/logo.png"
-     alt="KeySnail"
-     style="margin-left:1em;"
-     title="KeySnail"/>
+<div style="margin-left:1em;font-size:135%;font-weight:bold;">
+    <img src="http://github.com/mooz/keysnail/raw/master/wiki/icons/keysnail32.png" alt="KeySnail" title="KeySnail" style="vertical-align:middle;"/>
+    <span style="margin-left:5px;font-size:150%;">KeySnail</span>
+</div>
 
-<p style="font-size:135%;font-weight:bold;font-style:italic;">For Vim users, there is Vimperator. For Emacs users, there is KeySnail.</p>
+<p style="text-align:right;font-size:110%;font-weight:bold;font-style:italic;">For Vim users, there is Vimperator. For Emacs users, there is KeySnail.</p>
 
 <div style="margin-left:1em;font-size:140%;font-weight:bold;">
     <img src="http://github.com/mooz/keysnail/raw/master/wiki/icons/download.png" title="Right click and select save as" alt="Download icon" style="vertical-align:middle;"/>
     <a href="http://github.com/mooz/keysnail/raw/master/keysnail.xpi" style="vertical-align:middle;">最新版を DL (右クリックして「対象をファイルに保存」)</a>
 </div>
 
-ダウンロードした keysnail.xpi を Firefox へドラッグアンドドロップで、インストールは完了です。
-
-<a href="https://addons.mozilla.org/en-US/firefox/addon/13118" style="vertical-align:middle;">Add-ons for Firefox にぜひレビューを！</a>
+<p>ダウンロードした keysnail.xpi を Firefox へドラッグアンドドロップすれば、インストールが行えます。</p>
 
 h2. これは何？
 
@@ -38,21 +36,39 @@ Emacs 中毒の皆さん、お待たせしました。 KeySnail は Firefox を 
 
 その内の一部をお見せしましょう。
 
-* **初期化ファイル** によるカスタマイズ。 .emacs ファイルをご存知ですよね。 KeySnail では .keysnail.js を使って動作をカスタマイズすることが可能です
+* **初期化ファイル** によるカスタマイズ.
+** Emacs ユーザなら .emacs ファイルをご存知ですよね. KeySnail では .keysnail.js を使って動作をカスタマイズすることが可能です.
 * **キーボードマクロ**
-* **前置引数システム** 。 C-u や M-- を使ってコマンドをもっとフレキシブルに
-* プロンプトシステム。(elisp で言う所の **completing-read** が備わっています)
-* セレクタシステム。(Emacs ユーザならおそらくご存知の **anything.el** ライクなインタフェースも提供されます)
-* **M-x** 。 M-x を入力して色々な関数を呼び出すことができちゃいます
+** 面倒な作業は F3 で記録して、後は F4 何度も押すだけ (もちろんキーバインドは変更が可能です)
+* **キルリング**
+** Firefox に複数クリップボードを提供します.  C-y の後に M-y で繰り返しヤンク.  C-M-y で一覧表示. 
+* **前置引数システム**
+** C-u や M-- を使ってコマンドをもっとフレキシブルに.
+* プロンプトシステム
+** elisp で言う所の **completing-read** が KeySnail には備わっています
+* セレクタシステム
+** Emacs ユーザならおそらくご存知の **anything.el** ライクなインタフェースも提供されます
+* **M-x**
+** M-x (やお好みのキー) を入力して色々な関数を呼び出すことができちゃいます
 
 <div style="margin:1em;font-size:140%;font-weight:bold;">
     <img src="http://github.com/mooz/keysnail/raw/master/wiki/icons/check.png" alt="Check icon" style="vertical-align:middle;"/>
     KeySnail は環境です
 </div>
 
-KeySnail には **プラグインシステム** が用意されています。
+キーカスタマイズだけでは物足りないですか？ ご安心を。 KeySnail には **強力なプラグインシステム** が用意されています。
 
 <img src="http://github.com/mooz/keysnail/raw/master/wiki/images/plugin-manager.png" alt="Plugin system"/>
+
+プラグインをインストールすることにより、次のようなことが可能となります。
+
+* KeySnail が Twitter クライアントに (**Yet Another Twitter Client KeySnail**)
+* テキストエリアを本当に Emacs で編集 (**K2Emacs**)
+* 強力な Hit a Hint プラグインを使って快適キーボードブラウジング (**HoK**)
+* Gmail や Google Reader, LDRize などのショートカットキーを優先 (**Site local keymap + Prefer LDRize**)
+* どうせならニコニコ動画もキーボードで操作 (**Controller for Niconico Douga**)
+
+この他にも便利なプラグインがたくさん用意されています。興味のある方は以下のリンクからプラグインを探してみましょう。
 
 <div style="margin:1em;font-size:140%;font-weight:bold;">
     <img src="http://github.com/mooz/keysnail/raw/master/wiki/icons/plugins.png" alt="Plugins icon" style="vertical-align:middle;"/>
@@ -61,7 +77,7 @@ KeySnail には **プラグインシステム** が用意されています。
 
 Firefox 拡張機能の開発者や、 userChrome.js に精通した方ならば、 KeySnail プラグインを書くのはとっても簡単です。
 
-プラグインの書き方は [[Writing Plugins (Japanese)]] を参照して下さい。
+プラグインの書き方は [[Writing Plugins (Japanese)]] を参照して下さい。 KeySnail の用意する豊富な API を使って、プラグインを書いてみましょう。
 
 h2. 使い方
 
@@ -72,7 +88,9 @@ h2. 使い方
 <li><a href="http://d.hatena.ne.jp/mooz/20091021/p1">プラグインシステムの使い方</a></li>
 </ul>
 
-<a href="http://www.iconspedia.com/pack/crysigns-17-8/">Thanks for the nice icons! </a>
+h2. 謝辞
+
+<a href="http://www.iconspedia.com/pack/crysigns-17-8/">素敵なアイコンを使用させていただきました</a>
 
 <script type="text/javascript" src="http://i.yimg.jp/images/analytics/js/ywa.js"></script>
 <script type="text/javascript">
