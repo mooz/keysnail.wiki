@@ -11,9 +11,11 @@ If you wrote some plugins, please inform me and I will insert the link to this p
 
 h2. github helper
 
-By installing github helper plugin, you can install KeySnail plugin easily from github.
+By installing github helper plugin, you can install KeySnail plugin easily from github. Right click the link below and select 'Install this plugin'.
 
-"Download github helper (Right click and select save as ...)":http://github.com/mooz/keysnail/raw/master/plugins/github-plugin.ks.js
+"Download github helper (Right click and select 'Install this plugin')":http://github.com/mooz/keysnail/raw/master/plugins/github-plugin.ks.js
+
+!http://github.com/mooz/keysnail/raw/master/wiki/image/context-menu.png(Install from context menu)!
 
 h2. Download and Installation
 
