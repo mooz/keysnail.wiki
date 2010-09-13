@@ -174,7 +174,7 @@ If you want to use prefix argument in your function and do not want to repeat it
 
 you can omit this argument.
 
-<a href="http://www.iconspedia.com/pack/crysigns-17-8/">Thanks for the nice icons! </a>
+<a href="http://taytel.deviantart.com/">Icons by taytel</a>
 
 <script type="text/javascript" src="http://i.yimg.jp/images/analytics/js/ywa.js"></script>
 <script type="text/javascript">
