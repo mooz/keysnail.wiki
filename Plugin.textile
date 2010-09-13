@@ -180,7 +180,7 @@ Right click the plugin name and select **"Install this plugin"**.
         <td>
             <a href="http://github.com/myuhe/KeySnail_Plugin/raw/master/Xbookmark.ks.js">Xbookmark</a>
         </td>
-        <td>Xbookmark - integrate SBM tool</td>
+        <td> integrate SBM tool. Google bookmarks delicious and more!!</td>
         <td>
             <a href="http://sheephead.homelinux.org/">myuhe</a>
         </td>
