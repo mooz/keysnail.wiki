@@ -123,7 +123,7 @@ h3(#version). version
 <version>1.0</version>
 </pre>
 
-h3(#updateURL). updateURL
+h3(#updateurl). updateURL
 
 プラグインの取得元を URL で指定する。アップデートの際にはここで指定したファイルが用いられる。
 
@@ -131,7 +131,7 @@ h3(#updateURL). updateURL
 <updateURL>http://github.com/mooz/keysnail/raw/master/plugins/hello-plugin.ks.js</updateURL>
 </pre>
 
-h3(#iconURL). iconURL
+h3(#iconurl). iconURL
 
 プラグインのアイコンを URL で指定する。ここで指定したアイコンはプラグインマネージャなどで表示される。省略された場合はデフォルトのアイコンが用いられる。
 
@@ -167,7 +167,7 @@ license は次の属性を取ることができる。
 
 | lang | 言語環境を指定   |
 
-h3(#minVersion). minVersion
+h3(#minversion). minVersion
 
 そのプラグインがサポートする KeySnail のバージョン下限を指定する。ユーザの KeySnail がサポート外のバージョンである場合、プラグインは自動的に無効化される。
 
@@ -175,7 +175,7 @@ h3(#minVersion). minVersion
 <minVersion>1.0</minVersion>
 </pre>
 
-h3(#maxVersion). maxVersion
+h3(#maxversion). maxVersion
 
 そのプラグインがサポートする KeySnail のバージョン上限を指定する。
 
@@ -183,7 +183,7 @@ h3(#maxVersion). maxVersion
 <maxVersion>1.0.*</maxVersion>
 </pre>
 
-==no アスタリスク (*)を用いることもできる。例えば 1.0.* とした場合は 1.0.0 から 1.0.9 までがマッチする。==
+アスタリスク (@*@)を用いることもできる。例えば @1.0.*@ とした場合は 1.0.0 から 1.0.9 までがマッチする。
 
 h3(#include). include
 
