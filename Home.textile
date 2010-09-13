@@ -36,12 +36,50 @@ KeySnail loads the .keysnail.js / _keysnail.js from user home directory (or a pr
 Init file is the complete javascript program. You can call Javascript / Firefox API and moreover, other extensions function.
 
 <script src="http://gist.github.com/169146.js"></script>
+You can bind the function to the key sequence, using the functions listed below.
 
-In this example, we bind the Ctrl + Alt + r key to the function in the Global keymap, that reload the current page.
+<pre>
+key.setGlobalKey(keys, func, ksDescription, ksNoRepeat);
+key.setEditKey(keys, func, ksDescription, ksNoRepeat);
+key.setViewKey(keys, func, ksDescription, ksNoRepeat);
+key.setCaretKey(keys, func, ksDescription, ksNoRepeat);
+</pre>
 
-So when user press Ctrl + Alt + r, this init file is reloaded and applied immediately. You doesn't need to restart the Firefox and reopen the window.
- 
-In next setGlobalKey, the key is specified by array like [key.helpKey, "b"]. This means the key sequence "First press 'helpKey', and next press b". In this example, inspired from Emacs, binds the function which displays all key bindings.
+Here are the descriptions of the each argument.
+
+h3. keys
+
+Specify key (string) or key sequence (array). if you want to bind a function to mutliple key sequence use 'array of array'. The expression of the key follows the Emacs like below example.
+
+|Ctrl + Alt + t | C-M-t                        |
+|Arrow Key      | &lt;up&gt;, &lt;down&gt;, &lt;left&gt;, &lt;right&gt;|
+|PgUp, PgDn     | &lt;prior&gt;, &lt;next&gt;	       |
+|F1, F2, F3     | &lt;f1&gt;, &lt;f2&gt;, &lt;f3&gt;             |
+
+h3. func
+
+Specify anonymous function. This function can take two arguments.
+
+* argument 1 => key event
+* argument 2 => prefix argument (or null)
+
+You can use these arguments through declaring the following expression.
+
+<pre>
+function (aEvent, aArg)
+</pre>
+
+h3. ksDescription
+
+Specify description of the function. You can omit this argument.
+
+h3. ksNoRepeat
+
+When this value is false, command (function) is executed prefix arguments times.
+
+If you want to use prefix argument in your function and do not want to repeat it, set this value to true.
+
+you can omit this argument.
 
 <script type="text/javascript" src="http://i.yimg.jp/images/analytics/js/ywa.js"></script>
 <script type="text/javascript">
