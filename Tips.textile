@@ -9,7 +9,7 @@
 
 h1. Tell your tips, learn from others 
 
-We need your tips. Your code snippets prevents reinvents of the wheel. You can edit this page if you have account of GitHub.
+We need your tips. Your code snippets prevent others from reinventing of the wheel. You can edit this page if you have account of GitHub.
 
 * Link to the gist
 * Link to your entries of tips
