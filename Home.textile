@@ -12,6 +12,11 @@
     <a href="https://addons.mozilla.org/en-US/firefox/addon/13118" style="vertical-align:middle;">Get it now!</a>
 </div>
 
+<div style="margin-left:1em;font-size:140%;font-weight:bold;">
+    <img src="http://github.com/mooz/keysnail/raw/master/wiki/icons/download.png" title="Right click and select save as" alt="Download icon" style="vertical-align:middle;"/>
+    <a href="http://github.com/mooz/keysnail/raw/master/keysnail.xpi" style="vertical-align:middle;">KeySnail latest xpi (beta version)</a>
+</div>
+
 h2. What's this?
 
 <div style="margin:1em;font-size:140%;font-weight:bold;">
