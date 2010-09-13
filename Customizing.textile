@@ -1,3 +1,11 @@
+<ul style="border-bottom:1px solid #e6e6e6;text-align:right;margin-bottom:30px !important;">
+    <li style="font-size:125%;margin-left:15px;list-style-type:none;display:inline;"><a href="./">Home</a></li>
+    <li style="font-size:125%;margin-left:15px;list-style-type:none;display:inline;"><a href="customizing">Customizing</a></li>
+    <li style="font-size:125%;margin-left:15px;list-style-type:none;display:inline;"><a href="hook">About hook</a></li>
+    <li style="font-size:125%;margin-left:15px;list-style-type:none;display:inline;"><a href="plugin">Get plugins</a></li>
+    <li style="font-size:125%;margin-left:15px;list-style-type:none;display:inline;"><a href="writing-plugins">Writing plugins</a></li>
+</ul>
+
 h2. PRESERVE Area
 
 The area that is enclosed by @//{{%PRESERVE%@ and @//}}%PRESERVE%@ is called the @PRESERVE Area@.
