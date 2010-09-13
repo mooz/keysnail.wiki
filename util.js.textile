@@ -1,4 +1,4 @@
-<h2>Method Summary</h2>
+h2. Method Summary
 
 <table class="summaryTable" cellspacing="0" summary="A summary of the methods documented in the class _global_.">
     <thead>
@@ -13,7 +13,7 @@
 	    <td class="nameDescription">
 		<div class="fixedFont"><b><a href="#alert">alert</a></b>(aTitle, aMessage, aWindow)
 		</div>
-		<div class="description">window.alert alternative.</div>
+		<div class="description" style="padding: 5px; margin: 4px;-moz-border-radius:5px;border:1px #BBB solid;background-color:#eadaef;">window.alert alternative.</div>
 	    </td>
 	</tr>
 
@@ -22,7 +22,7 @@
 	    <td class="nameDescription">
 		<div class="fixedFont"><b><a href="#confirm">confirm</a></b>(aTitle, aMessage, aWindow)
 		</div>
-		<div class="description">window.confirm alternative.</div>
+		<div class="description" style="padding: 5px; margin: 4px;-moz-border-radius:5px;border:1px #BBB solid;background-color:#eadaef;">window.confirm alternative.</div>
 	    </td>
 	</tr>
 
@@ -31,7 +31,7 @@
 	    <td class="nameDescription">
 		<div class="fixedFont"><b><a href="#confirmCheck">confirmCheck</a></b>(aTitle, aMessage, aCheckMessage, aId)
 		</div>
-		<div class="description">Confirm dialog with the "don't ask me again" checkbox</div>
+		<div class="description" style="padding: 5px; margin: 4px;-moz-border-radius:5px;border:1px #BBB solid;background-color:#eadaef;">Confirm dialog with the "don't ask me again" checkbox</div>
 	    </td>
 	</tr>
 
@@ -40,7 +40,7 @@
 	    <td class="nameDescription">
 		<div class="fixedFont"><b><a href="#getLocaleString">getLocaleString</a></b>(aStringKey, aReplacements)
 		</div>
-		<div class="description">get localized string
+		<div class="description" style="padding: 5px; margin: 4px;-moz-border-radius:5px;border:1px #BBB solid;background-color:#eadaef;">get localized string
                     original code from Firegestures
                     http://www.xuldev.org/firegestures/</div>
 	    </td>
@@ -51,7 +51,7 @@
 	    <td class="nameDescription">
 		<div class="fixedFont"><b><a href="#getSelectionController">getSelectionController</a></b>()
 		</div>
-		<div class="description">Returns selection controller, which has lot of commands like scroll.</div>
+		<div class="description" style="padding: 5px; margin: 4px;-moz-border-radius:5px;border:1px #BBB solid;background-color:#eadaef;">Returns selection controller, which has lot of commands like scroll.</div>
 	    </td>
 	</tr>
 
@@ -60,7 +60,7 @@
 	    <td class="nameDescription">
 		<div class="fixedFont"><b><a href="#getUnicharPref">getUnicharPref</a></b>(aStringKey)
 		</div>
-		<div class="description">get unicode string preference value.</div>
+		<div class="description" style="padding: 5px; margin: 4px;-moz-border-radius:5px;border:1px #BBB solid;background-color:#eadaef;">get unicode string preference value.</div>
 	    </td>
 	</tr>
 
@@ -69,7 +69,7 @@
 	    <td class="nameDescription">
 		<div class="fixedFont"><b><a href="#isCaretEnabled">isCaretEnabled</a></b>()
 		</div>
-		<div class="description">check if the caret is visible or not</div>
+		<div class="description" style="padding: 5px; margin: 4px;-moz-border-radius:5px;border:1px #BBB solid;background-color:#eadaef;">check if the caret is visible or not</div>
 	    </td>
 	</tr>
 
@@ -78,7 +78,7 @@
 	    <td class="nameDescription">
 		<div class="fixedFont"><b><a href="#isCommandUsable">isCommandUsable</a></b>(aCommand)
 		</div>
-		<div class="description">check if the command is usable</div>
+		<div class="description" style="padding: 5px; margin: 4px;-moz-border-radius:5px;border:1px #BBB solid;background-color:#eadaef;">check if the command is usable</div>
 	    </td>
 	</tr>
 
@@ -87,7 +87,7 @@
 	    <td class="nameDescription">
 		<div class="fixedFont"><b><a href="#isDirHasFiles">isDirHasFiles</a></b>(aPath, aDirectoryDelimiter, aFileNames)
 		</div>
-		<div class="description">check if the directory has certain files</div>
+		<div class="description" style="padding: 5px; margin: 4px;-moz-border-radius:5px;border:1px #BBB solid;background-color:#eadaef;">check if the directory has certain files</div>
 	    </td>
 	</tr>
 
@@ -96,7 +96,7 @@
 	    <td class="nameDescription">
 		<div class="fixedFont"><b><a href="#isFrameSetWindow">isFrameSetWindow</a></b>(aFrameWindow)
 		</div>
-		<div class="description">check if the current document is consist of frameset or not</div>
+		<div class="description" style="padding: 5px; margin: 4px;-moz-border-radius:5px;border:1px #BBB solid;background-color:#eadaef;">check if the current document is consist of frameset or not</div>
 	    </td>
 	</tr>
 
@@ -105,7 +105,7 @@
 	    <td class="nameDescription">
 		<div class="fixedFont"><b><a href="#isMenu">isMenu</a></b>()
 		</div>
-		<div class="description">check if cursor is in the autocomplete menu or not
+		<div class="description" style="padding: 5px; margin: 4px;-moz-border-radius:5px;border:1px #BBB solid;background-color:#eadaef;">check if cursor is in the autocomplete menu or not
                     original code from Firemacs
                     http://www.mew.org/~kazu/proj/firemacs/</div>
 	    </td>
@@ -116,7 +116,7 @@
 	    <td class="nameDescription">
 		<div class="fixedFont"><b><a href="#isWritable">isWritable</a></b>(aEvent)
 		</div>
-		<div class="description">check if user can input any text in current situation
+		<div class="description" style="padding: 5px; margin: 4px;-moz-border-radius:5px;border:1px #BBB solid;background-color:#eadaef;">check if user can input any text in current situation
                     original code from Firemacs
                     http://www.mew.org/~kazu/proj/firemacs/</div>
 	    </td>
@@ -127,7 +127,7 @@
 	    <td class="nameDescription">
 		<div class="fixedFont"><b><a href="#listProperty">listProperty</a></b>(aObject)
 		</div>
-		<div class="description">list all properties of the object</div>
+		<div class="description" style="padding: 5px; margin: 4px;-moz-border-radius:5px;border:1px #BBB solid;background-color:#eadaef;">list all properties of the object</div>
 	    </td>
 	</tr>
 
@@ -136,7 +136,7 @@
 	    <td class="nameDescription">
 		<div class="fixedFont"><b><a href="#openFile">openFile</a></b>(aPath)
 		</div>
-		<div class="description">Open file specified by <b>aPath</b> and returns it.</div>
+		<div class="description" style="padding: 5px; margin: 4px;-moz-border-radius:5px;border:1px #BBB solid;background-color:#eadaef;">Open file specified by <b>aPath</b> and returns it.</div>
 	    </td>
 	</tr>
 
@@ -145,7 +145,7 @@
 	    <td class="nameDescription">
 		<div class="fixedFont"><b><a href="#readDirectory">readDirectory</a></b>(aDirectory, sort)
 		</div>
-		<div class="description">Original code from liberator
+		<div class="description" style="padding: 5px; margin: 4px;-moz-border-radius:5px;border:1px #BBB solid;background-color:#eadaef;">Original code from liberator
                     Returns the list of files in <b>aDirectory</b>.</div>
 	    </td>
 	</tr>
@@ -155,7 +155,7 @@
 	    <td class="nameDescription">
 		<div class="fixedFont"><b><a href="#readTextFile">readTextFile</a></b>(aPath, aCharset)
 		</div>
-		<div class="description">Open text file, read its content, and returns it.</div>
+		<div class="description" style="padding: 5px; margin: 4px;-moz-border-radius:5px;border:1px #BBB solid;background-color:#eadaef;">Open text file, read its content, and returns it.</div>
 	    </td>
 	</tr>
 
@@ -164,7 +164,7 @@
 	    <td class="nameDescription">
 		<div class="fixedFont"><b><a href="#readTextFileFromPackage">readTextFileFromPackage</a></b>(aURL)
 		</div>
-		<div class="description">read file contained in the package (jar)
+		<div class="description" style="padding: 5px; margin: 4px;-moz-border-radius:5px;border:1px #BBB solid;background-color:#eadaef;">read file contained in the package (jar)
                     original code by Torisugari
                     http://forums.mozillazine.org/viewtopic.php?p=921150</div>
 	    </td>
@@ -175,7 +175,7 @@
 	    <td class="nameDescription">
 		<div class="fixedFont"><b><a href="#setPrefs">setPrefs</a></b>(aPrefList)
 		</div>
-		<div class="description">set preference value at a stroke</div>
+		<div class="description" style="padding: 5px; margin: 4px;-moz-border-radius:5px;border:1px #BBB solid;background-color:#eadaef;">set preference value at a stroke</div>
 	    </td>
 	</tr>
 
@@ -184,7 +184,7 @@
 	    <td class="nameDescription">
 		<div class="fixedFont"><b><a href="#setUnicharPref">setUnicharPref</a></b>(aStringKey, aValue)
 		</div>
-		<div class="description">set unicode string preference value</div>
+		<div class="description" style="padding: 5px; margin: 4px;-moz-border-radius:5px;border:1px #BBB solid;background-color:#eadaef;">set unicode string preference value</div>
 	    </td>
 	</tr>
 
@@ -193,7 +193,7 @@
 	    <td class="nameDescription">
 		<div class="fixedFont"><b><a href="#sleep">sleep</a></b>(aWait)
 		</div>
-		<div class="description">sleep current thread for <b>aWait</b> [msec] time.</div>
+		<div class="description" style="padding: 5px; margin: 4px;-moz-border-radius:5px;border:1px #BBB solid;background-color:#eadaef;">sleep current thread for <b>aWait</b> [msec] time.</div>
 	    </td>
 	</tr>
 
@@ -202,7 +202,7 @@
 	    <td class="nameDescription">
 		<div class="fixedFont"><b><a href="#stopEventPropagation">stopEventPropagation</a></b>(aEvent)
 		</div>
-		<div class="description">stop event propagation and prevent browser default behavior</div>
+		<div class="description" style="padding: 5px; margin: 4px;-moz-border-radius:5px;border:1px #BBB solid;background-color:#eadaef;">stop event propagation and prevent browser default behavior</div>
 	    </td>
 	</tr>
 
@@ -211,7 +211,7 @@
 	    <td class="nameDescription">
 		<div class="fixedFont"><b><a href="#writeTextFile">writeTextFile</a></b>(aString, aPath, aForce, aCheckID)
 		</div>
-		<div class="description">Write <b>aString</b> to the local file specified by <b>aPath</b>.</div>
+		<div class="description" style="padding: 5px; margin: 4px;-moz-border-radius:5px;border:1px #BBB solid;background-color:#eadaef;">Write <b>aString</b> to the local file specified by <b>aPath</b>.</div>
 	    </td>
 	</tr>
 
@@ -220,7 +220,7 @@
 	    <td class="nameDescription">
 		<div class="fixedFont"><b><a href="#xmlGetLocaleString">xmlGetLocaleString</a></b>(aNodes)
 		</div>
-		<div class="description">Get locale specific string from given node.</div>
+		<div class="description" style="padding: 5px; margin: 4px;-moz-border-radius:5px;border:1px #BBB solid;background-color:#eadaef;">Get locale specific string from given node.</div>
 	    </td>
 	</tr>
 
@@ -238,7 +238,7 @@
     <b>alert</b>(aTitle, aMessage, aWindow)
 
 </div>
-<div class="description">
+<div class="description" style="padding: 5px; margin: 4px;-moz-border-radius:5px;border:1px #BBB solid;background-color:#eadaef;">
     window.alert alternative.
     This method can specify the window title while window.alert can't.
 
@@ -252,7 +252,7 @@
 
 
 <dl class="detailList">
-    <dt class="heading">Parameters:</dt>
+    <dt class="heading" style="font-weight:bold; margin:2px;">Parameters:</dt>
 
     <dt>
 	<span class="light fixedFont">{string}</span> <b>aTitle</b>
@@ -290,7 +290,7 @@
     <b>confirm</b>(aTitle, aMessage, aWindow)
 
 </div>
-<div class="description">
+<div class="description" style="padding: 5px; margin: 4px;-moz-border-radius:5px;border:1px #BBB solid;background-color:#eadaef;">
     window.confirm alternative.
     This method can specify the window title while window.confirm can't.
 
@@ -304,7 +304,7 @@
 
 
 <dl class="detailList">
-    <dt class="heading">Parameters:</dt>
+    <dt class="heading" style="font-weight:bold; margin:2px;">Parameters:</dt>
 
     <dt>
 	<b>aTitle</b>
@@ -331,7 +331,7 @@
 
 
 <dl class="detailList">
-    <dt class="heading">Returns:</dt>
+    <dt class="heading" style="font-weight:bold; margin:2px;">Returns:</dt>
 
     <dd></dd>
 
@@ -349,7 +349,7 @@
     <b>confirmCheck</b>(aTitle, aMessage, aCheckMessage, aId)
 
 </div>
-<div class="description">
+<div class="description" style="padding: 5px; margin: 4px;-moz-border-radius:5px;border:1px #BBB solid;background-color:#eadaef;">
     Confirm dialog with the "don't ask me again" checkbox
 
     <br />
@@ -362,7 +362,7 @@
 
 
 <dl class="detailList">
-    <dt class="heading">Parameters:</dt>
+    <dt class="heading" style="font-weight:bold; margin:2px;">Parameters:</dt>
 
     <dt>
 	<span class="light fixedFont">{string}</span> <b>aTitle</b>
@@ -395,7 +395,7 @@
 
 
 <dl class="detailList">
-    <dt class="heading">Returns:</dt>
+    <dt class="heading" style="font-weight:bold; margin:2px;">Returns:</dt>
 
     <dd><span class="light fixedFont">{boolean}</span> true when user pressed OK, and false when Canceled</dd>
 
@@ -413,7 +413,7 @@
     <b>getLocaleString</b>(aStringKey, aReplacements)
 
 </div>
-<div class="description">
+<div class="description" style="padding: 5px; margin: 4px;-moz-border-radius:5px;border:1px #BBB solid;background-color:#eadaef;">
     get localized string
     original code from Firegestures
     http://www.xuldev.org/firegestures/
@@ -428,7 +428,7 @@
 
 
 <dl class="detailList">
-    <dt class="heading">Parameters:</dt>
+    <dt class="heading" style="font-weight:bold; margin:2px;">Parameters:</dt>
 
     <dt>
 	<span class="light fixedFont">{string}</span> <b>aStringKey</b>
@@ -449,7 +449,7 @@
 
 
 <dl class="detailList">
-    <dt class="heading">Returns:</dt>
+    <dt class="heading" style="font-weight:bold; margin:2px;">Returns:</dt>
 
     <dd><span class="light fixedFont">{string}</span> localized key on success and string key on failure</dd>
 
@@ -467,7 +467,7 @@
     <b>getSelectionController</b>()
 
 </div>
-<div class="description">
+<div class="description" style="padding: 5px; margin: 4px;-moz-border-radius:5px;border:1px #BBB solid;background-color:#eadaef;">
     Returns selection controller, which has lot of commands like scroll.
 
     <br />
@@ -484,7 +484,7 @@
 
 
 <dl class="detailList">
-    <dt class="heading">Returns:</dt>
+    <dt class="heading" style="font-weight:bold; margin:2px;">Returns:</dt>
 
     <dd><span class="light fixedFont">{nsISelectionController}</span> selection controller</dd>
 
@@ -502,7 +502,7 @@
     <b>getUnicharPref</b>(aStringKey)
 
 </div>
-<div class="description">
+<div class="description" style="padding: 5px; margin: 4px;-moz-border-radius:5px;border:1px #BBB solid;background-color:#eadaef;">
     get unicode string preference value. when localized version is available,
     that one is used.
 
@@ -516,7 +516,7 @@
 
 
 <dl class="detailList">
-    <dt class="heading">Parameters:</dt>
+    <dt class="heading" style="font-weight:bold; margin:2px;">Parameters:</dt>
 
     <dt>
 	<span class="light fixedFont">{string}</span> <b>aStringKey</b>
@@ -531,7 +531,7 @@
 
 
 <dl class="detailList">
-    <dt class="heading">Returns:</dt>
+    <dt class="heading" style="font-weight:bold; margin:2px;">Returns:</dt>
 
     <dd><span class="light fixedFont">{string}</span> fetched preference value specified by <b>aStringKey</b></dd>
 
@@ -549,7 +549,7 @@
     <b>isCaretEnabled</b>()
 
 </div>
-<div class="description">
+<div class="description" style="padding: 5px; margin: 4px;-moz-border-radius:5px;border:1px #BBB solid;background-color:#eadaef;">
     check if the caret is visible or not
 
     <br />
@@ -566,7 +566,7 @@
 
 
 <dl class="detailList">
-    <dt class="heading">Returns:</dt>
+    <dt class="heading" style="font-weight:bold; margin:2px;">Returns:</dt>
 
     <dd><span class="light fixedFont">{boolean}</span> true if caret is visible</dd>
 
@@ -584,7 +584,7 @@
     <b>isCommandUsable</b>(aCommand)
 
 </div>
-<div class="description">
+<div class="description" style="padding: 5px; margin: 4px;-moz-border-radius:5px;border:1px #BBB solid;background-color:#eadaef;">
     check if the command is usable
 
     <br />
@@ -597,7 +597,7 @@
 
 
 <dl class="detailList">
-    <dt class="heading">Parameters:</dt>
+    <dt class="heading" style="font-weight:bold; margin:2px;">Parameters:</dt>
 
     <dt>
 	<span class="light fixedFont">{string}</span> <b>aCommand</b>
@@ -612,7 +612,7 @@
 
 
 <dl class="detailList">
-    <dt class="heading">Returns:</dt>
+    <dt class="heading" style="font-weight:bold; margin:2px;">Returns:</dt>
 
     <dd><span class="light fixedFont">{boolean}</span> true if aCommand is usable in current situation</dd>
 
@@ -630,7 +630,7 @@
     <b>isDirHasFiles</b>(aPath, aDirectoryDelimiter, aFileNames)
 
 </div>
-<div class="description">
+<div class="description" style="padding: 5px; margin: 4px;-moz-border-radius:5px;border:1px #BBB solid;background-color:#eadaef;">
     check if the directory has certain files
 
     <br />
@@ -643,7 +643,7 @@
 
 
 <dl class="detailList">
-    <dt class="heading">Parameters:</dt>
+    <dt class="heading" style="font-weight:bold; margin:2px;">Parameters:</dt>
 
     <dt>
 	<span class="light fixedFont">{string}</span> <b>aPath</b>
@@ -670,7 +670,7 @@
 
 
 <dl class="detailList">
-    <dt class="heading">Returns:</dt>
+    <dt class="heading" style="font-weight:bold; margin:2px;">Returns:</dt>
 
     <dd><span class="light fixedFont">{boolean}</span> true if the directory specified <b>aPath</b> has any file contained in <b>aFileNames</b>.</dd>
 
@@ -688,7 +688,7 @@
     <b>isFrameSetWindow</b>(aFrameWindow)
 
 </div>
-<div class="description">
+<div class="description" style="padding: 5px; margin: 4px;-moz-border-radius:5px;border:1px #BBB solid;background-color:#eadaef;">
     check if the current document is consist of frameset or not
 
     <br />
@@ -701,7 +701,7 @@
 
 
 <dl class="detailList">
-    <dt class="heading">Parameters:</dt>
+    <dt class="heading" style="font-weight:bold; margin:2px;">Parameters:</dt>
 
     <dt>
 	<span class="light fixedFont">{window}</span> <b>aFrameWindow</b>
@@ -716,7 +716,7 @@
 
 
 <dl class="detailList">
-    <dt class="heading">Returns:</dt>
+    <dt class="heading" style="font-weight:bold; margin:2px;">Returns:</dt>
 
     <dd><span class="light fixedFont">{boolean}</span> true if current document is consist of frameset</dd>
 
@@ -734,7 +734,7 @@
     <b>isMenu</b>()
 
 </div>
-<div class="description">
+<div class="description" style="padding: 5px; margin: 4px;-moz-border-radius:5px;border:1px #BBB solid;background-color:#eadaef;">
     check if cursor is in the autocomplete menu or not
     original code from Firemacs
     http://www.mew.org/~kazu/proj/firemacs/
@@ -753,7 +753,7 @@
 
 
 <dl class="detailList">
-    <dt class="heading">Returns:</dt>
+    <dt class="heading" style="font-weight:bold; margin:2px;">Returns:</dt>
 
     <dd><span class="light fixedFont">{boolean}</span> true if cursor is in the autocomplete menu</dd>
 
@@ -771,7 +771,7 @@
     <b>isWritable</b>(aEvent)
 
 </div>
-<div class="description">
+<div class="description" style="padding: 5px; margin: 4px;-moz-border-radius:5px;border:1px #BBB solid;background-color:#eadaef;">
     check if user can input any text in current situation
     original code from Firemacs
     http://www.mew.org/~kazu/proj/firemacs/
@@ -786,7 +786,7 @@
 
 
 <dl class="detailList">
-    <dt class="heading">Parameters:</dt>
+    <dt class="heading" style="font-weight:bold; margin:2px;">Parameters:</dt>
 
     <dt>
 	<span class="light fixedFont">{event}</span> <b>aEvent</b>
@@ -801,7 +801,7 @@
 
 
 <dl class="detailList">
-    <dt class="heading">Returns:</dt>
+    <dt class="heading" style="font-weight:bold; margin:2px;">Returns:</dt>
 
     <dd><span class="light fixedFont">{boolean}</span> true if text is insertable</dd>
 
@@ -819,7 +819,7 @@
     <b>listProperty</b>(aObject)
 
 </div>
-<div class="description">
+<div class="description" style="padding: 5px; margin: 4px;-moz-border-radius:5px;border:1px #BBB solid;background-color:#eadaef;">
     list all properties of the object
 
     <br />
@@ -832,7 +832,7 @@
 
 
 <dl class="detailList">
-    <dt class="heading">Parameters:</dt>
+    <dt class="heading" style="font-weight:bold; margin:2px;">Parameters:</dt>
 
     <dt>
 	<span class="light fixedFont">{object}</span> <b>aObject</b>
@@ -858,7 +858,7 @@
     <b>openFile</b>(aPath)
 
 </div>
-<div class="description">
+<div class="description" style="padding: 5px; margin: 4px;-moz-border-radius:5px;border:1px #BBB solid;background-color:#eadaef;">
     Open file specified by <b>aPath</b> and returns it.
 
     <br />
@@ -871,7 +871,7 @@
 
 
 <dl class="detailList">
-    <dt class="heading">Parameters:</dt>
+    <dt class="heading" style="font-weight:bold; margin:2px;">Parameters:</dt>
 
     <dt>
 	<span class="light fixedFont">{string}</span> <b>aPath</b>
@@ -886,7 +886,7 @@
 
 
 <dl class="detailList">
-    <dt class="heading">Returns:</dt>
+    <dt class="heading" style="font-weight:bold; margin:2px;">Returns:</dt>
 
     <dd><span class="light fixedFont">{nsILocalFile}</span> opened file</dd>
 
@@ -904,7 +904,7 @@
     <b>readDirectory</b>(aDirectory, sort)
 
 </div>
-<div class="description">
+<div class="description" style="padding: 5px; margin: 4px;-moz-border-radius:5px;border:1px #BBB solid;background-color:#eadaef;">
     Original code from liberator
     Returns the list of files in <b>aDirectory</b>.
 
@@ -918,7 +918,7 @@
 
 
 <dl class="detailList">
-    <dt class="heading">Parameters:</dt>
+    <dt class="heading" style="font-weight:bold; margin:2px;">Parameters:</dt>
 
     <dt>
 	<span class="light fixedFont">{nsIFile|string}</span> <b>aDirectory</b>
@@ -940,7 +940,7 @@
 
 
 <dl class="detailList">
-    <dt class="heading">Throws:</dt>
+    <dt class="heading" style="font-weight:bold; margin:2px;">Throws:</dt>
 
     <dt>
 	<b></b>
@@ -951,7 +951,7 @@
 
 
 <dl class="detailList">
-    <dt class="heading">Returns:</dt>
+    <dt class="heading" style="font-weight:bold; margin:2px;">Returns:</dt>
 
     <dd><span class="light fixedFont">{nsIFile[]}</span> </dd>
 
@@ -969,7 +969,7 @@
     <b>readTextFile</b>(aPath, aCharset)
 
 </div>
-<div class="description">
+<div class="description" style="padding: 5px; margin: 4px;-moz-border-radius:5px;border:1px #BBB solid;background-color:#eadaef;">
     Open text file, read its content, and returns it.
 
     <br />
@@ -982,7 +982,7 @@
 
 
 <dl class="detailList">
-    <dt class="heading">Parameters:</dt>
+    <dt class="heading" style="font-weight:bold; margin:2px;">Parameters:</dt>
 
     <dt>
 	<span class="light fixedFont">{string}</span> <b>aPath</b>
@@ -1003,7 +1003,7 @@
 
 
 <dl class="detailList">
-    <dt class="heading">Returns:</dt>
+    <dt class="heading" style="font-weight:bold; margin:2px;">Returns:</dt>
 
     <dd><span class="light fixedFont">{string}</span> text content of the file</dd>
 
@@ -1021,7 +1021,7 @@
     <b>readTextFileFromPackage</b>(aURL)
 
 </div>
-<div class="description">
+<div class="description" style="padding: 5px; margin: 4px;-moz-border-radius:5px;border:1px #BBB solid;background-color:#eadaef;">
     read file contained in the package (jar)
     original code by Torisugari
     http://forums.mozillazine.org/viewtopic.php?p=921150
@@ -1036,7 +1036,7 @@
 
 
 <dl class="detailList">
-    <dt class="heading">Parameters:</dt>
+    <dt class="heading" style="font-weight:bold; margin:2px;">Parameters:</dt>
 
     <dt>
 	<span class="light fixedFont">{string}</span> <b>aURL</b>
@@ -1051,7 +1051,7 @@
 
 
 <dl class="detailList">
-    <dt class="heading">Returns:</dt>
+    <dt class="heading" style="font-weight:bold; margin:2px;">Returns:</dt>
 
     <dd><span class="light fixedFont">{string}</span> content of the file</dd>
 
@@ -1069,7 +1069,7 @@
     <b>setPrefs</b>(aPrefList)
 
 </div>
-<div class="description">
+<div class="description" style="padding: 5px; margin: 4px;-moz-border-radius:5px;border:1px #BBB solid;background-color:#eadaef;">
     set preference value at a stroke
 
     <br />
@@ -1082,7 +1082,7 @@
 
 
 <dl class="detailList">
-    <dt class="heading">Parameters:</dt>
+    <dt class="heading" style="font-weight:bold; margin:2px;">Parameters:</dt>
 
     <dt>
 	<span class="light fixedFont">{object}</span> <b>aPrefList</b>
@@ -1108,7 +1108,7 @@
     <b>setUnicharPref</b>(aStringKey, aValue)
 
 </div>
-<div class="description">
+<div class="description" style="padding: 5px; margin: 4px;-moz-border-radius:5px;border:1px #BBB solid;background-color:#eadaef;">
     set unicode string preference value
 
     <br />
@@ -1121,7 +1121,7 @@
 
 
 <dl class="detailList">
-    <dt class="heading">Parameters:</dt>
+    <dt class="heading" style="font-weight:bold; margin:2px;">Parameters:</dt>
 
     <dt>
 	<span class="light fixedFont">{string}</span> <b>aStringKey</b>
@@ -1153,7 +1153,7 @@
     <b>sleep</b>(aWait)
 
 </div>
-<div class="description">
+<div class="description" style="padding: 5px; margin: 4px;-moz-border-radius:5px;border:1px #BBB solid;background-color:#eadaef;">
     sleep current thread for <b>aWait</b> [msec] time.
     from http://d.hatena.ne.jp/fls/20090224/p1
 
@@ -1167,7 +1167,7 @@
 
 
 <dl class="detailList">
-    <dt class="heading">Parameters:</dt>
+    <dt class="heading" style="font-weight:bold; margin:2px;">Parameters:</dt>
 
     <dt>
 	<span class="light fixedFont">{Integer}</span> <b>aWait</b>
@@ -1193,7 +1193,7 @@
     <b>stopEventPropagation</b>(aEvent)
 
 </div>
-<div class="description">
+<div class="description" style="padding: 5px; margin: 4px;-moz-border-radius:5px;border:1px #BBB solid;background-color:#eadaef;">
     stop event propagation and prevent browser default behavior
 
     <br />
@@ -1206,7 +1206,7 @@
 
 
 <dl class="detailList">
-    <dt class="heading">Parameters:</dt>
+    <dt class="heading" style="font-weight:bold; margin:2px;">Parameters:</dt>
 
     <dt>
 	<span class="light fixedFont">{event}</span> <b>aEvent</b>
@@ -1232,7 +1232,7 @@
     <b>writeTextFile</b>(aString, aPath, aForce, aCheckID)
 
 </div>
-<div class="description">
+<div class="description" style="padding: 5px; margin: 4px;-moz-border-radius:5px;border:1px #BBB solid;background-color:#eadaef;">
     Write <b>aString</b> to the local file specified by <b>aPath</b>.
     Overwrite confirmation will be ommitted if <b>aForce</b> is true.
     "Don't show me again" checkbox value managed by <b>aCheckID</b>.
@@ -1247,7 +1247,7 @@
 
 
 <dl class="detailList">
-    <dt class="heading">Parameters:</dt>
+    <dt class="heading" style="font-weight:bold; margin:2px;">Parameters:</dt>
 
     <dt>
 	<span class="light fixedFont">{string}</span> <b>aString</b>
@@ -1279,7 +1279,7 @@
 
 
 <dl class="detailList">
-    <dt class="heading">Throws:</dt>
+    <dt class="heading" style="font-weight:bold; margin:2px;">Throws:</dt>
 
     <dt>
 	<b></b>
@@ -1301,7 +1301,7 @@
     <b>xmlGetLocaleString</b>(aNodes)
 
 </div>
-<div class="description">
+<div class="description" style="padding: 5px; margin: 4px;-moz-border-radius:5px;border:1px #BBB solid;background-color:#eadaef;">
     Get locale specific string from given node.
 
     <br />
@@ -1314,7 +1314,7 @@
 
 
 <dl class="detailList">
-    <dt class="heading">Parameters:</dt>
+    <dt class="heading" style="font-weight:bold; margin:2px;">Parameters:</dt>
 
     <dt>
 	<span class="light fixedFont">{XML}</span> <b>aNodes</b>
@@ -1329,7 +1329,7 @@
 
 
 <dl class="detailList">
-    <dt class="heading">Returns:</dt>
+    <dt class="heading" style="font-weight:bold; margin:2px;">Returns:</dt>
 
     <dd><span class="light fixedFont">{string}</span> locale specific string of the <b>aNodes</b></dd>
 
