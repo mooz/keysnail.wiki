@@ -84,6 +84,22 @@ h2. キーボードマクロの設定
 
 ここでは 50 ミリ秒が指定されているので、例えば j, j, j というキーボードマクロの再生は j, (50 ミリ秒ウェイト), j, (50 ミリ秒ウェイト), j というようなものとなります。
 
+h2(#key-cm). コントロール / メタキーの変更
+
+KeySnail がコントロールキー、メタキーと解釈するキーはデフォルトで次のようになっています。
+
+* コントロールキー
+** Ctrl
+* メタキー
+** Alt
+** Command
+
+この割り当てを変更したい場合は、初期化ファイル内で key.isControlKey(), key.isMetaKey() という関数を上書きして下さい。
+
+これらの関数は元々次のような定義となっています。
+
+<script src="http://gist.github.com/160290.js"></script>
+
 <script type="text/javascript" src="http://i.yimg.jp/images/analytics/js/ywa.js"></script>
 <script type="text/javascript">
 var YWATracker = YWA.getTracker("1000175150938");
