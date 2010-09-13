@@ -9,7 +9,7 @@
 
 <div style="margin-left:1em;font-size:140%;font-weight:bold;">
     <img src="http://github.com/mooz/keysnail/raw/master/wiki/icons/download.png" title="Right click and select save as" alt="Download icon" style="vertical-align:middle;"/>
-    <a href="http://github.com/mooz/keysnail/raw/master/keysnail.xpi" style="vertical-align:middle;">Latest KeySnail (Right click and select "save target as ...")</a>
+    <a href="http://github.com/mooz/keysnail/raw/master/keysnail.xpi" style="vertical-align:middle;">Download Latest KeySnail (Right click and select @Save Link As...@)</a>
 </div>
 
 h2. What's this?
