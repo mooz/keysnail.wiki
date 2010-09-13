@@ -227,7 +227,7 @@ Right click on the plugin name and select **"Install this plugin"**.
             <img src="http://github.com/mooz/keysnail/raw/master/plugins/icon/dark-theme.icon.png"/>
         </td>
         <td>
-            <a href="http://github.com/mooz/keysnail/raw/master/plugins/dark-theme.ks.js">Dark Theme for KeySnail</a>
+            <a href="http://github.com/mooz/keysnail/raw/master/plugins/_dark-theme.ks.js">Dark Theme for KeySnail</a>
         </td>
         <td>Dark Theme for KeySnail.</td>
         <td>
