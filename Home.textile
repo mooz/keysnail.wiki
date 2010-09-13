@@ -1,4 +1,4 @@
-[[For japanese user|KeySnail (Japanese)]]
+[[Japanese version|KeySnail (Japanese)]]
 
 <div style="margin-left:1em;font-size:135%;font-weight:bold;">
     <img src="http://github.com/mooz/keysnail/raw/master/wiki/icons/keysnail32.png" alt="KeySnail" title="KeySnail" style="vertical-align:middle;"/>
@@ -36,12 +36,20 @@ For Emacs junkies, KeySnail provides a lot of commands and functions which emula
 
 Part of features are listed below.
 
-* Customization through the **init file** named .keysnail.js which correspond to .emacs file.
-* **Keyboard macro**.
-* **Prefix argument** system.
-* Prompt system. (In elisp, this interface is called **completing-read**)
-* Selector system. (If you are the Emacs user, you may know **anything.el** and this interface provides it to the Firefox!)
-* **Minibuffer** system. Just press **M-x** and you can call a lot of functions.
+* Customization through the **init file**
+** You may know .emacs file if you are the emacsuser. KeySnail use .keysnail.js file for that.
+* **Keyboard macro**
+** Record tedious work by pressin F3 and repeat it by F4 (of cource, you can customize the key bindings)
+* **Kill ring**
+** KeySnail provides Firefox to the multiple clipboards. Press C-y to yank and M-y to yank pop. C-M-y allows you to list items in kill ring. 
+* **Prefix argument system**
+** C-u, M--, C-M-3, make commands more flexible.
+* Prompt system
+** You know completing-read in emacs lisp. KeySnail's prompt.read() and prompt.reader() correspond to that.
+* Selector system
+** Do you know **anything.el** the awesome package which makes emacs more powerful? KeySnail's prompt.selector() is very inspired from anything.el and allows you to select bookmarks, tabs and **anything** given.
+* **M-x**
+** By pressing M-x (Or other keys you like), you can call various commands which you registered in your .keysnail.js file or provided by plugins.
 
 <div style="margin:1em;font-size:140%;font-weight:bold;">
     <img src="http://github.com/mooz/keysnail/raw/master/wiki/icons/check.png" alt="Check icon" style="vertical-align:middle;"/>
@@ -56,6 +64,13 @@ KeySnail has the **plugin system** which allows user to extends KeySnail with lo
     <img src="http://github.com/mooz/keysnail/raw/master/wiki/icons/plugins.png" alt="Plugins icon" style="vertical-align:middle;"/>
     <a href="http://wiki.github.com/mooz/keysnail/plugin" style="vertical-align:middle;">Find plugins</a>
 </div>
+
+Plugins makes your Firefox and KeySnail life more special.
+
+* KeySnail becomes the twitter client. (**Yet Another Twitter Client KeySnail**)
+* Edit textareas with Emacs (or other editors you like) (**K2Emacs**)
+* Mouseless browsing with very powerful Hit a Hint plugin (**HoK**)
+* Prefer shortcut keys of Gmail, Google Reader, and other sites (**Site local keymap + Prefer LDRize**)
 
 If you are the Firefox **extension developer** or familiar with the **userChrome.js**, it's easy to start writing the KeySnail plugins.
 
