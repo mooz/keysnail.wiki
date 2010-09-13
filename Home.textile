@@ -157,7 +157,7 @@ See [[Writing Plugins]] for details.
            allowfullscreen="true" allowscriptaccess="always" width="640" height="480">
     </embed>
 </object>
-<p><a href="http://vimeo.com/8963855">Demonstration of the directory explorer (completer.fetch.directory)<a></p>
+<p><a href="http://vimeo.com/8963855">Demonstration of the directory explorer (completer.fetch.directory)</a></p>
 
 h2. Init file format
 
