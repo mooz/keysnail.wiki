@@ -72,9 +72,9 @@ h2. プラグインを使わずにpromptからツイートするエクステ(twe
 
 "keysnailでtweetするエクステ":http://10sr.posterous.com/keysnailtweet
 
-h2. Google Suggest, Wikipedia などをつかってサジェスト付き検索
+h2. 検索エンジンプラグインを元にサジェスト付き検索
 
-TAB でサジェスト
+検索エンジンプラグイン (サーチツールバーのアレ) を元に、サジェスト付き検索を行います。プラグインのインストールで対応サイトはどんどん増やすことが可能です。
 
 "サジェスト付き検索":http://gist.github.com/285701
 
