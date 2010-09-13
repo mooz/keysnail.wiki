@@ -122,7 +122,7 @@ Right click the plugin name and select **"Install this plugin"**.
         </td>
         <td>Manipulate tabs using anything.el like interface</td>
         <td>
-            <a href="http://sheephead.homelinux.or">myuhe</a>
+            <a href="http://sheephead.homelinux.org/">myuhe</a>
         </td>
     </tr>
     <tr>
@@ -159,6 +159,18 @@ Right click the plugin name and select **"Install this plugin"**.
         <td>Make ESC behave as Meta</td>
         <td>
             <a href="http://github.com/mooz">mooz</a>
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <img src="http://github.com/myuhe/KeySnail_Plugin/raw/master/Keydledo.png"/>
+        </td>
+        <td>
+            <a href="http://github.com/myuhe/KeySnail_Plugin/raw/master/Keydledo.ks.js">Keydledo</a>
+        </td>
+        <td>Keydledo</td>
+        <td>
+            <a href="http://sheephead.homelinux.org/">myuhe</a>
         </td>
     </tr>
 </table>
