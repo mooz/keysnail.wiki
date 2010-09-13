@@ -1,18 +1,16 @@
-[[For japanese users : 日本語版|KeySnail (Japanese)]]
+[[For japanese user|KeySnail (Japanese)]]
 
-<img src="http://github.com/mooz/keysnail/raw/master/logo.png"
-     alt="KeySnail"
-     style="margin-left:1em;"
-     title="KeySnail"/>
+<div style="margin-left:1em;font-size:135%;font-weight:bold;">
+    <img src="http://github.com/mooz/keysnail/raw/master/wiki/icons/keysnail32.png" alt="KeySnail" title="KeySnail" style="vertical-align:middle;"/>
+    <span style="margin-left:5px;font-size:150%;">KeySnail</span>
+</div>
 
-<p style="font-size:135%;font-weight:bold;font-style:italic;">For Vim users, there is Vimperator. For Emacs users, there is KeySnail.</p>
+<p style="text-align:right;font-size:110%;font-weight:bold;font-style:italic;">For Vim users, there is Vimperator. For Emacs users, there is KeySnail.</p>
 
 <div style="margin-left:1em;font-size:140%;font-weight:bold;">
     <img src="http://github.com/mooz/keysnail/raw/master/wiki/icons/download.png" title="Right click and select save as" alt="Download icon" style="vertical-align:middle;"/>
     <a href="http://github.com/mooz/keysnail/raw/master/keysnail.xpi" style="vertical-align:middle;">Latest KeySnail (Right click and select "save target as ...")</a>
 </div>
-
-<a href="https://addons.mozilla.org/en-US/firefox/addon/13118" style="vertical-align:middle;">Go KeySail page in Add-ons for Firefox</a>
 
 h2. What's this?
 
