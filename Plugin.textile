@@ -1,7 +1,11 @@
 h1. Get plugins
 
-* "Maintainer's plugin repository":http://github.com/mooz/keysnail/tree/master/plugins/
+* "mooz's plugin repository":http://github.com/mooz/keysnail/tree/master/plugins/
 ** github-plugin, twitter-client, clipboard-observer, et al.
+* "gongo'z plugin repository":http://github.com/gongo/keysnail_plugin
+** Excite Translation client, Weather Infomation Client, et al.
+
+h1. Download and Installation
 
 Download file (by clicking "raw") and install plugin from plugin manager.
 
