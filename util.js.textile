@@ -1,3 +1,11 @@
+h2. About this module
+
+You can use methods in util.js from your .keysnail.js or plugins by adding the prefix **util** like
+
+<pre>
+util.alert("Foo!", "Bar!");
+</pre>
+
 h2. Method Summary
 
 <table class="summaryTable" cellspacing="0" summary="A summary of the methods documented in the class _global_.">
