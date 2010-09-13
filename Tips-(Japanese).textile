@@ -52,6 +52,12 @@ h2. 最近閉じたタブを一覧表示して復元
 
 "最近閉じたタブを一覧表示して復元":http://d.hatena.ne.jp/mooz/20091123/p1
 
+h2. prompt使って検索とか
+
+プロンプトの書き方その1
+
+"bing検索":http://gist.github.com/284582
+
 <script type="text/javascript" src="http://i.yimg.jp/images/analytics/js/ywa.js"></script>
 <script type="text/javascript">
 var YWATracker = YWA.getTracker("1000175150938");
