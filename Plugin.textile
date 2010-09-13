@@ -107,6 +107,17 @@ Right click the plugin name and select **"Install this plugin"**.
         <td>Move caret by hitting hints</td>
         <td><a href="http://github.com/mooz">mooz</a></td>
     </tr>
+<tr>
+  <td>
+    <img src="http://github.com/myuhe/KeySnail_Plugin/raw/master/Tanything.png"/>
+  </td>
+  <td>
+    <a href="http://github.com/myuhe/KeySnail_Plugin/raw/master/Tanything.ks.js">Tanything</a>
+  </td>
+  <td>Manipulate tabs using anything.el like interface</td>
+  <td>
+    <a href="http://sheephead.homelinux.or">myuhe</a>
+  </td>
 </table>
 
 h2. Want more plugins?
