@@ -126,7 +126,7 @@ Right click the plugin name and select **"Install this plugin"**.
   <td>
     <a href="http://github.com/mooz/keysnail/raw/master/plugins/_scrollet.ks.js">Scrollet!</a>
   </td>
-  <td>Provides various scroll commands</td>
+  <td>Provides various scroll commands and mark system (similar to register in Emacs)</td>
   <td>
     <a href="http://github.com/mooz">mooz</a>
   </td>
