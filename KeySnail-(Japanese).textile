@@ -10,7 +10,9 @@
     <a href="http://github.com/mooz/keysnail/raw/master/keysnail.xpi" style="vertical-align:middle;">最新版を DL (右クリックして「対象をファイルに保存」)</a>
 </div>
 
-<a href="https://addons.mozilla.org/en-US/firefox/addon/13118" style="vertical-align:middle;">Add-ons for Firefox 内の KeySnail ページへ</a>
+ダウンロードした keysnail.xpi を Firefox へドラッグアンドドロップで、インストールは完了です。
+
+<a href="https://addons.mozilla.org/en-US/firefox/addon/13118" style="vertical-align:middle;">Add-ons for Firefox にぜひレビューを！</a>
 
 h2. これは何？
 
