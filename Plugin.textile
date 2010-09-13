@@ -173,6 +173,18 @@ Right click the plugin name and select **"Install this plugin"**.
             <a href="http://sheephead.homelinux.org/">myuhe</a>
         </td>
     </tr>
+<tr>
+        <td>
+            <img src="http://github.com/myuhe/KeySnail_Plugin/raw/master/Xbookmark.png"/>
+        </td>
+        <td>
+            <a href="http://github.com/myuhe/KeySnail_Plugin/raw/master/Xbookmark.ks.js">Xbookmark</a>
+        </td>
+        <td>Xbookmark - integrate SBM tool</td>
+        <td>
+            <a href="http://sheephead.homelinux.org/">myuhe</a>
+        </td>
+    </tr>
 </table>
 
 h2. Want more plugins?
