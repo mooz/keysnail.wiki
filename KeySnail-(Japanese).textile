@@ -59,6 +59,8 @@ Firefox 拡張機能の開発者や、 userChrome.js に精通した方ならば
 
 プラグインの書き方は <a href="http://d.hatena.ne.jp/mooz/20091022/p1">ココ</a>を参照してみてください。
 
+<a href="http://www.iconspedia.com/pack/crysigns-17-8/">Thanks for the nice icons! </a>
+
 <script type="text/javascript" src="http://i.yimg.jp/images/analytics/js/ywa.js"></script>
 <script type="text/javascript">
 var YWATracker = YWA.getTracker("1000175150938");
