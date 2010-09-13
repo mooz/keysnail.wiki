@@ -10,9 +10,44 @@
 h2. Install
 
 <p><b>Right click</b> on the link below and select @Save Link As...@. Note that <b>you can't download the xpi file by the left clicking in the github.</b></p>
-<a href="http://github.com/mooz/keysnail/raw/master/keysnail.xpi" style="vertical-align:middle;">
-<span style="-moz-border-radius:5px;padding:10px;color:white;margin-left:1em;font-size:120%;font-weight:bold;background-color:#6AB524;">keysnail.xpi</span>
-</a>
+
+<table>
+    <tr>
+        <td>
+<a href="http://github.com/mooz/keysnail/raw/master/keysnail.xpi"
+   title="For Firefox"
+   style="-moz-border-radius  : 5px;
+          padding             : 10px;
+          padding-left        : 46px;
+          min-height          : 34px;
+          color               : white;
+          margin-left         : 1em;
+          font-size           : 120%;
+          background-image    : url('http://github.com/mooz/keysnail/raw/master/wiki/icons/firefox.png');
+          background-repeat   : no-repeat;
+          background-position : 6px 50%;
+          font-weight         : bold;
+          background-color    : #6AB524;">KeySnail for Firefox</a>
+        </td>
+        <td>
+<a href="http://github.com/mooz/keyslug/raw/master/keysnail.xpi"
+   title="For Thunderbird"
+   style="-moz-border-radius  : 5px;
+          padding             : 10px;
+          padding-left        : 46px;
+          min-height          : 34px;
+          color               : white;
+          margin-left         : 1em;
+          font-size           : 120%;
+          background-image    : url('http://github.com/mooz/keysnail/raw/master/wiki/icons/thunderbird.png');
+          background-repeat   : no-repeat;
+          background-position : 6px 50%;
+          font-weight         : bold;
+          background-color    : #6AB524;">KeySnail for Thunderbird (beta)</a>
+        </td>
+    </tr>
+</table>
+
 <p>After that, drag keysnail.xpi and drop it to the Firefox. Then you can install the KeySnail following instructions.</p>
 
 h2. What's this?
