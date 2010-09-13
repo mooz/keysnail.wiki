@@ -210,6 +210,18 @@ Right click on the plugin name and select **"Install this plugin"**.
             <a href="http://github.com/mooz">mooz</a>
         </td>
     </tr>
+    <tr>
+        <td>
+            <img src="http://github.com/mooz/keysnail/raw/master/plugins/icon/kkk.icon.png"/>
+        </td>
+        <td>
+            <a href="http://github.com/mooz/keysnail/raw/master/plugins/kkk.ks.js">KKK</a>
+        </td>
+        <td>Kill keydown and keyup event on certain sites.</td>
+        <td>
+            <a href="http://github.com/mooz">mooz</a>
+        </td>
+    </tr>
 </table>
 
 h2. Want more plugins?
