@@ -59,16 +59,16 @@ h3. 呼ばれるタイミング
 
 h3. 引数
 
-このフックへ登録された関数には @入力されたキーの文字列表現 (KeySnail フォーマット)@ が渡されます。
+このフックへ登録された関数には @キーイベント@ が渡されます。
 
 h3. 使用例
 
 <pre>hook.addToHook("KeyPress",
                function (aKey) {
-                   display.prettyPrint(aKey + " pressed");
+                   display.prettyPrint(key.keyEventToString(aKey) + " pressed");
                });</pre>
 
-aKey には入力されたキーの文字列表現が渡るので、ここではそれを画面へ表示しています。
+aKey には入力されたキーのキーイベントが渡るので、ここではそれを文字列形式へ変換し、画面へと表示しています。
 
 h2. KeyBoardQuit
 
