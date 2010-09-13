@@ -1,6 +1,6 @@
 h2. Get plugins
 
-There are some plugin repository in the github.
+There are some plugin repositories in the github.
 
 * "mooz's plugin repository":http://github.com/mooz/keysnail/tree/master/plugins/
 ** github helper, Twitter client, Clipboard observer, et al.
