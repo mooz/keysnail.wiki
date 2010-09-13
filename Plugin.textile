@@ -16,7 +16,7 @@ Right click the plugin name and select **"Install this plugin"**.
     <!-- mooz -->
     <tr>
         <td><img src="http://github.com/mooz/keysnail/raw/master/plugins/icon/github-plugin.icon.png" /></td>
-        <td><a href="http://github.com/mooz/keysnail/raw/master/plugins/github-plugin.ks.js">github plugin</a></td>
+        <td><a href="http://github.com/mooz/keysnail/raw/master/plugins/github-plugin.ks.js">Github helper</a></td>
         <td>Helps you to install plugin from github</td>
         <td><a href="http://github.com/mooz">mooz</a></td>
     </tr>
@@ -29,7 +29,7 @@ Right click the plugin name and select **"Install this plugin"**.
     <tr>
         <td><img src="http://github.com/mooz/keysnail/raw/master/plugins/icon/clipboard-observer.icon.png" /></td>
         <td><a href="http://github.com/mooz/keysnail/raw/master/plugins/clipboard-observer.ks.js">Clipboard observer</a></td>
-        <td>Observe clipboard</td>
+        <td>Observe clipboard, automatically open urls</td>
         <td><a href="http://github.com/mooz">mooz</a></td>
     </tr>
     <tr>
@@ -41,19 +41,19 @@ Right click the plugin name and select **"Install this plugin"**.
     <tr>
         <td><img src="http://github.com/mooz/keysnail/raw/master/plugins/icon/builtin-commands-ext.icon.png" /></td>
         <td><a href="http://github.com/mooz/keysnail/raw/master/plugins/builtin-commands-ext.ks.js">Builtin command as Ext</a></td>
-        <td>Make builtin commands to ext</td>
+        <td>Use builtin commands from M-x!</td>
         <td><a href="http://github.com/mooz">mooz</a></td>
     </tr>
     <tr>
         <td><img src="http://github.com/mooz/keysnail/raw/master/plugins/icon/site-local-keymap.icon.png" /></td>
         <td><a href="http://github.com/mooz/keysnail/raw/master/plugins/site-local-keymap.ks.js">Site local keymap</a></td>
-        <td>Define keybindings by each site</td>
+        <td>Define keybindings by each site, prefer certain sites shortcut keys</td>
         <td><a href="http://github.com/mooz">mooz</a></td>
     </tr>
     <tr>
         <td><img src="http://github.com/mooz/keysnail/raw/master/plugins/icon/unfuck-your-enemies.icon.png" /></td>
         <td><a href="http://github.com/mooz/keysnail/raw/master/plugins/unfuck-your-enemies.ks.js">Unfu*k your enemies</a></td>
-        <td>Override the content type</td>
+        <td>Override the content type. Death to false text/plain!</td>
         <td><a href="http://github.com/mooz">mooz</a></td>
     </tr>
     <tr>
@@ -62,18 +62,12 @@ Right click the plugin name and select **"Install this plugin"**.
         <td>Hit a hint for KeySnail</td>
         <td><a href="http://github.com/mooz">mooz</a>, <a href="http://github.com/myuhe">myuhe</a></td>
     </tr>
-<tr>
-  <td>
-    <img src="http://github.com/mooz/keysnail/raw/master/plugins/icon/prefer-ldrize.icon.png"/>
-  </td>
-  <td>
-    <a href="http://github.com/mooz/keysnail/raw/master/plugins/prefer-ldrize.ks.js">Prefer LDRize</a>
-  </td>
-  <td>Prefer LDRize keyboard shortcut</td>
-  <td>
-        <a href="http://github.com/mooz">mooz</a>
-  </td>
-</tr>
+    <tr>
+        <td><img src="http://github.com/mooz/keysnail/raw/master/plugins/icon/prefer-ldrize.icon.png"/></td>
+        <td><a href="http://github.com/mooz/keysnail/raw/master/plugins/prefer-ldrize.ks.js">Prefer LDRize</a></td>
+        <td>Prefer LDRize keyboard shortcut</td>
+        <td><a href="http://github.com/mooz">mooz</a></td>
+    </tr>
     <!-- gongo -->
     <tr>
         <td><img src="http://github.com/mooz/keysnail/raw/master/skin/classic/keysnail/script.png" /></td>
@@ -84,7 +78,7 @@ Right click the plugin name and select **"Install this plugin"**.
     <tr>
         <td><img src="http://github.com/mooz/keysnail/raw/master/skin/classic/keysnail/script.png" /></td>
         <td><a href="http://github.com/gongo/keysnail_plugin/raw/master/weather_search.ks.js">Weather Information Client on KeySnail</a></td>
-        <td>Weather Infomation that search from livedoor displayed</td>
+        <td>Display weather infomation of Japan</td>
         <td><a href="http://github.com/gongo">gongo</a></td>
     </tr>
     <!-- myuhe -->
@@ -95,18 +89,18 @@ Right click the plugin name and select **"Install this plugin"**.
         <td><a href="http://github.com/myuhe">myuhe</a></td>
     </tr>
     <!-- tkosaka -->
-<tr>
-  <td>
-    <img src="http://github.com/mooz/keysnail/raw/master/skin/classic/keysnail/script.png"/>
-  </td>
-  <td>
-    <a href="http://github.com/tkosaka/keysnail-plugin/raw/master/nicontroller.ks.js">Controller for Niconico Douga</a>
-  </td>
-  <td>Control Niconico Douga via KeySnail</td>
-  <td>
-    <a href="http://github.com/tkosaka">Tomohiko KOSAKA</a>
-  </td>
-</tr>
+    <tr>
+        <td>
+            <img src="http://github.com/mooz/keysnail/raw/master/skin/classic/keysnail/script.png"/>
+        </td>
+        <td>
+            <a href="http://github.com/tkosaka/keysnail-plugin/raw/master/nicontroller.ks.js">Controller for Niconico Douga</a>
+        </td>
+        <td>Control Niconico Douga via KeySnail</td>
+        <td>
+            <a href="http://github.com/tkosaka">Tomohiko KOSAKA</a>
+        </td>
+    </tr>
 </table>
 
 h2. Want more plugins?
