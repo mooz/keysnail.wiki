@@ -75,8 +75,8 @@ Right click the plugin name and select **"Install this plugin"**.
     </tr>
     <!-- myuhe -->
     <tr>
-        <td><img src="http://github.com/myuhe/KeySnail_Plugin/raw/master/K2editor.png" /></td>
-        <td><a href="http://github.com/myuhe/KeySnail_Plugin/raw/master/K2editor.ks.js">K2editor</a></td>
+        <td><img src="http://github.com/myuhe/KeySnail_Plugin/raw/master/K2Emacs.png" /></td>
+        <td><a href="http://github.com/myuhe/KeySnail_Plugin/raw/master/K2Emacs.ks.js">K2Emacs</a></td>
         <td>Edit textareas using an external editor</td>
         <td><a href="http://github.com/myuhe">myuhe</a></td>
     </tr>
