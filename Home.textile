@@ -56,6 +56,13 @@ h2. Install
 
 <p>After that, drag keysnail.xpi and drop it to the Firefox. Then you can install the KeySnail following instructions.</p>
 
+<p>Or from the command line,</p>
+
+<pre>
+$ wget http://github.com/mooz/keysnail/raw/master/keysnail.xpi
+$ firefox keysnail.xpi
+</pre>
+
 h2. What's this?
 
 <div style="margin:1em;font-size:140%;font-weight:bold;">
