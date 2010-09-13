@@ -197,6 +197,24 @@ hook.addToHook('PluginLoaded', function () {
 // 以下省略
 </pre>
 
+h2. Unload
+
+h3. 呼ばれるタイミング
+
+Firefox のメインウィンドウが閉じられる際に呼ばれます。
+
+h3. 引数
+
+このフックは特に引数を渡しません。
+
+h3. 使用例
+
+このフックに登録された関数はデストラクタのように振る舞ってくれます。プラグインの後処理などを行いたい場合に便利でしょう。
+
+h3. バージョン
+
+Unload フックは KeySnail 1.1.8 から用意されています。
+
 <script type="text/javascript" src="http://i.yimg.jp/images/analytics/js/ywa.js"></script>
 <script type="text/javascript">
 var YWATracker = YWA.getTracker("1000175150938");
