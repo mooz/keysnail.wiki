@@ -8,7 +8,7 @@
     <li style="font-size:125%;margin-left:15px;list-style-type:none;display:inline;"><a href="writing-plugins-japanese">プラグインを書く</a></li>
 </ul>
 
-h1. ユーザ
+h1. ちょっとしたコマンド / Tips を共有しましょう
 
 このページではちょっとしたコマンド / Tips などを紹介していきます。ユーザの方も自由に編集してくださって構いません。
 
