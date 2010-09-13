@@ -27,6 +27,7 @@ h2. Install
           background-repeat   : no-repeat;
           background-position : 6px 50%;
           font-weight         : bold;
+          -moz-box-shadow     : 0 0 0.6em #74b13b;
           background-color    : #6AB524;">KeySnail for Firefox</a>
         </td>
         <td>
@@ -43,6 +44,7 @@ h2. Install
           background-repeat   : no-repeat;
           background-position : 6px 50%;
           font-weight         : bold;
+          -moz-box-shadow     : 0 0 0.6em #74b13b;
           background-color    : #6AB524;">KeySnail for Thunderbird (beta)</a>
         </td>
     </tr>
