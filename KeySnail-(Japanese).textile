@@ -65,12 +65,12 @@ Firefox 拡張機能の開発者や、 userChrome.js に精通した方ならば
 
 h2. 使い方
 
+以下に参考となりそうなページへのリンクを掲載します。
+
 <ul>
 <li><a href="http://d.hatena.ne.jp/mooz/20090921/p1">簡単な機能紹介</a></li>
 <li><a href="http://d.hatena.ne.jp/mooz/20091021/p1">プラグインシステムの使い方</a></li>
 </ul>
-
-説明ページ
 
 <a href="http://www.iconspedia.com/pack/crysigns-17-8/">Thanks for the nice icons! </a>
 
