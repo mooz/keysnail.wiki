@@ -60,17 +60,17 @@ KeySnail has the **plugin system** which allows user to extends KeySnail with lo
 
 <img src="http://github.com/mooz/keysnail/raw/master/wiki/images/plugin-manager.png" alt="Plugin system"/>
 
-<div style="margin:1em;font-size:140%;font-weight:bold;">
-    <img src="http://github.com/mooz/keysnail/raw/master/wiki/icons/plugins.png" alt="Plugins icon" style="vertical-align:middle;"/>
-    <a href="http://wiki.github.com/mooz/keysnail/plugin" style="vertical-align:middle;">Find plugins</a>
-</div>
-
 Plugins makes your Firefox and KeySnail life more special.
 
 * KeySnail becomes the twitter client. (**Yet Another Twitter Client KeySnail**)
 * Edit textareas with Emacs (or other editors you like) (**K2Emacs**)
 * Mouseless browsing with very powerful Hit a Hint plugin (**HoK**)
 * Prefer shortcut keys of Gmail, Google Reader, and other sites (**Site local keymap + Prefer LDRize**)
+
+<div style="margin:1em;font-size:140%;font-weight:bold;">
+    <img src="http://github.com/mooz/keysnail/raw/master/wiki/icons/plugins.png" alt="Plugins icon" style="vertical-align:middle;"/>
+    <a href="http://wiki.github.com/mooz/keysnail/plugin" style="vertical-align:middle;">Find plugins</a>
+</div>
 
 If you are the Firefox **extension developer** or familiar with the **userChrome.js**, it's easy to start writing the KeySnail plugins.
 
