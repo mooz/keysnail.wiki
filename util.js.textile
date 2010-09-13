@@ -11,7 +11,7 @@
 	<tr>
 	    <td class="attributes">&nbsp;</td>
 	    <td class="nameDescription">
-		<div class="fixedFont"><b><a href="./#alert">alert</a></b>(aTitle, aMessage, aWindow)
+		<div class="fixedFont"><b><a href="#alert">alert</a></b>(aTitle, aMessage, aWindow)
 		</div>
 		<div class="description">window.alert alternative.</div>
 	    </td>
@@ -20,7 +20,7 @@
 	<tr>
 	    <td class="attributes">&nbsp;</td>
 	    <td class="nameDescription">
-		<div class="fixedFont"><b><a href="./#confirm">confirm</a></b>(aTitle, aMessage, aWindow)
+		<div class="fixedFont"><b><a href="#confirm">confirm</a></b>(aTitle, aMessage, aWindow)
 		</div>
 		<div class="description">window.confirm alternative.</div>
 	    </td>
@@ -29,7 +29,7 @@
 	<tr>
 	    <td class="attributes">&nbsp;</td>
 	    <td class="nameDescription">
-		<div class="fixedFont"><b><a href="./#confirmCheck">confirmCheck</a></b>(aTitle, aMessage, aCheckMessage, aId)
+		<div class="fixedFont"><b><a href="#confirmCheck">confirmCheck</a></b>(aTitle, aMessage, aCheckMessage, aId)
 		</div>
 		<div class="description">Confirm dialog with the "don't ask me again" checkbox</div>
 	    </td>
@@ -38,7 +38,7 @@
 	<tr>
 	    <td class="attributes">&nbsp;</td>
 	    <td class="nameDescription">
-		<div class="fixedFont"><b><a href="./#getLocaleString">getLocaleString</a></b>(aStringKey, aReplacements)
+		<div class="fixedFont"><b><a href="#getLocaleString">getLocaleString</a></b>(aStringKey, aReplacements)
 		</div>
 		<div class="description">get localized string
                     original code from Firegestures
@@ -49,7 +49,7 @@
 	<tr>
 	    <td class="attributes">&nbsp;</td>
 	    <td class="nameDescription">
-		<div class="fixedFont"><b><a href="./#getSelectionController">getSelectionController</a></b>()
+		<div class="fixedFont"><b><a href="#getSelectionController">getSelectionController</a></b>()
 		</div>
 		<div class="description">Returns selection controller, which has lot of commands like scroll.</div>
 	    </td>
@@ -58,7 +58,7 @@
 	<tr>
 	    <td class="attributes">&nbsp;</td>
 	    <td class="nameDescription">
-		<div class="fixedFont"><b><a href="./#getUnicharPref">getUnicharPref</a></b>(aStringKey)
+		<div class="fixedFont"><b><a href="#getUnicharPref">getUnicharPref</a></b>(aStringKey)
 		</div>
 		<div class="description">get unicode string preference value.</div>
 	    </td>
@@ -67,7 +67,7 @@
 	<tr>
 	    <td class="attributes">&nbsp;</td>
 	    <td class="nameDescription">
-		<div class="fixedFont"><b><a href="./#isCaretEnabled">isCaretEnabled</a></b>()
+		<div class="fixedFont"><b><a href="#isCaretEnabled">isCaretEnabled</a></b>()
 		</div>
 		<div class="description">check if the caret is visible or not</div>
 	    </td>
@@ -76,7 +76,7 @@
 	<tr>
 	    <td class="attributes">&nbsp;</td>
 	    <td class="nameDescription">
-		<div class="fixedFont"><b><a href="./#isCommandUsable">isCommandUsable</a></b>(aCommand)
+		<div class="fixedFont"><b><a href="#isCommandUsable">isCommandUsable</a></b>(aCommand)
 		</div>
 		<div class="description">check if the command is usable</div>
 	    </td>
@@ -85,7 +85,7 @@
 	<tr>
 	    <td class="attributes">&nbsp;</td>
 	    <td class="nameDescription">
-		<div class="fixedFont"><b><a href="./#isDirHasFiles">isDirHasFiles</a></b>(aPath, aDirectoryDelimiter, aFileNames)
+		<div class="fixedFont"><b><a href="#isDirHasFiles">isDirHasFiles</a></b>(aPath, aDirectoryDelimiter, aFileNames)
 		</div>
 		<div class="description">check if the directory has certain files</div>
 	    </td>
@@ -94,7 +94,7 @@
 	<tr>
 	    <td class="attributes">&nbsp;</td>
 	    <td class="nameDescription">
-		<div class="fixedFont"><b><a href="./#isFrameSetWindow">isFrameSetWindow</a></b>(aFrameWindow)
+		<div class="fixedFont"><b><a href="#isFrameSetWindow">isFrameSetWindow</a></b>(aFrameWindow)
 		</div>
 		<div class="description">check if the current document is consist of frameset or not</div>
 	    </td>
@@ -103,7 +103,7 @@
 	<tr>
 	    <td class="attributes">&nbsp;</td>
 	    <td class="nameDescription">
-		<div class="fixedFont"><b><a href="./#isMenu">isMenu</a></b>()
+		<div class="fixedFont"><b><a href="#isMenu">isMenu</a></b>()
 		</div>
 		<div class="description">check if cursor is in the autocomplete menu or not
                     original code from Firemacs
@@ -114,7 +114,7 @@
 	<tr>
 	    <td class="attributes">&nbsp;</td>
 	    <td class="nameDescription">
-		<div class="fixedFont"><b><a href="./#isWritable">isWritable</a></b>(aEvent)
+		<div class="fixedFont"><b><a href="#isWritable">isWritable</a></b>(aEvent)
 		</div>
 		<div class="description">check if user can input any text in current situation
                     original code from Firemacs
@@ -125,7 +125,7 @@
 	<tr>
 	    <td class="attributes">&nbsp;</td>
 	    <td class="nameDescription">
-		<div class="fixedFont"><b><a href="./#listProperty">listProperty</a></b>(aObject)
+		<div class="fixedFont"><b><a href="#listProperty">listProperty</a></b>(aObject)
 		</div>
 		<div class="description">list all properties of the object</div>
 	    </td>
@@ -134,7 +134,7 @@
 	<tr>
 	    <td class="attributes">&nbsp;</td>
 	    <td class="nameDescription">
-		<div class="fixedFont"><b><a href="./#openFile">openFile</a></b>(aPath)
+		<div class="fixedFont"><b><a href="#openFile">openFile</a></b>(aPath)
 		</div>
 		<div class="description">Open file specified by <b>aPath</b> and returns it.</div>
 	    </td>
@@ -143,7 +143,7 @@
 	<tr>
 	    <td class="attributes">&nbsp;</td>
 	    <td class="nameDescription">
-		<div class="fixedFont"><b><a href="./#readDirectory">readDirectory</a></b>(aDirectory, sort)
+		<div class="fixedFont"><b><a href="#readDirectory">readDirectory</a></b>(aDirectory, sort)
 		</div>
 		<div class="description">Original code from liberator
                     Returns the list of files in <b>aDirectory</b>.</div>
@@ -153,7 +153,7 @@
 	<tr>
 	    <td class="attributes">&nbsp;</td>
 	    <td class="nameDescription">
-		<div class="fixedFont"><b><a href="./#readTextFile">readTextFile</a></b>(aPath, aCharset)
+		<div class="fixedFont"><b><a href="#readTextFile">readTextFile</a></b>(aPath, aCharset)
 		</div>
 		<div class="description">Open text file, read its content, and returns it.</div>
 	    </td>
@@ -162,7 +162,7 @@
 	<tr>
 	    <td class="attributes">&nbsp;</td>
 	    <td class="nameDescription">
-		<div class="fixedFont"><b><a href="./#readTextFileFromPackage">readTextFileFromPackage</a></b>(aURL)
+		<div class="fixedFont"><b><a href="#readTextFileFromPackage">readTextFileFromPackage</a></b>(aURL)
 		</div>
 		<div class="description">read file contained in the package (jar)
                     original code by Torisugari
@@ -173,7 +173,7 @@
 	<tr>
 	    <td class="attributes">&nbsp;</td>
 	    <td class="nameDescription">
-		<div class="fixedFont"><b><a href="./#setPrefs">setPrefs</a></b>(aPrefList)
+		<div class="fixedFont"><b><a href="#setPrefs">setPrefs</a></b>(aPrefList)
 		</div>
 		<div class="description">set preference value at a stroke</div>
 	    </td>
@@ -182,7 +182,7 @@
 	<tr>
 	    <td class="attributes">&nbsp;</td>
 	    <td class="nameDescription">
-		<div class="fixedFont"><b><a href="./#setUnicharPref">setUnicharPref</a></b>(aStringKey, aValue)
+		<div class="fixedFont"><b><a href="#setUnicharPref">setUnicharPref</a></b>(aStringKey, aValue)
 		</div>
 		<div class="description">set unicode string preference value</div>
 	    </td>
@@ -191,7 +191,7 @@
 	<tr>
 	    <td class="attributes">&nbsp;</td>
 	    <td class="nameDescription">
-		<div class="fixedFont"><b><a href="./#sleep">sleep</a></b>(aWait)
+		<div class="fixedFont"><b><a href="#sleep">sleep</a></b>(aWait)
 		</div>
 		<div class="description">sleep current thread for <b>aWait</b> [msec] time.</div>
 	    </td>
@@ -200,7 +200,7 @@
 	<tr>
 	    <td class="attributes">&nbsp;</td>
 	    <td class="nameDescription">
-		<div class="fixedFont"><b><a href="./#stopEventPropagation">stopEventPropagation</a></b>(aEvent)
+		<div class="fixedFont"><b><a href="#stopEventPropagation">stopEventPropagation</a></b>(aEvent)
 		</div>
 		<div class="description">stop event propagation and prevent browser default behavior</div>
 	    </td>
@@ -209,7 +209,7 @@
 	<tr>
 	    <td class="attributes">&nbsp;</td>
 	    <td class="nameDescription">
-		<div class="fixedFont"><b><a href="./#writeTextFile">writeTextFile</a></b>(aString, aPath, aForce, aCheckID)
+		<div class="fixedFont"><b><a href="#writeTextFile">writeTextFile</a></b>(aString, aPath, aForce, aCheckID)
 		</div>
 		<div class="description">Write <b>aString</b> to the local file specified by <b>aPath</b>.</div>
 	    </td>
@@ -218,7 +218,7 @@
 	<tr>
 	    <td class="attributes">&nbsp;</td>
 	    <td class="nameDescription">
-		<div class="fixedFont"><b><a href="./#xmlGetLocaleString">xmlGetLocaleString</a></b>(aNodes)
+		<div class="fixedFont"><b><a href="#xmlGetLocaleString">xmlGetLocaleString</a></b>(aNodes)
 		</div>
 		<div class="description">Get locale specific string from given node.</div>
 	    </td>
@@ -226,6 +226,8 @@
 
     </tbody>
 </table>
+
+<!-- ================================================================================ -->
 
 <h2>Method Detail</div>
 
