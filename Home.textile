@@ -1,9 +1,9 @@
 <ul style="border-bottom:1px solid #e6e6e6;text-align:right;margin-bottom:30px !important;">
-    <li style="font-size:125%;margin-left:15px;list-style-type:none;display:inline;"><a href="./">Home</a></li>
-    <li style="font-size:125%;margin-left:15px;list-style-type:none;display:inline;"><a href="customizing">Customizing</a></li>
-    <li style="font-size:125%;margin-left:15px;list-style-type:none;display:inline;"><a href="hook">About hook</a></li>
-    <li style="font-size:125%;margin-left:15px;list-style-type:none;display:inline;"><a href="plugin">Get plugins</a></li>
-    <li style="font-size:125%;margin-left:15px;list-style-type:none;display:inline;"><a href="writing-plugins">Writing plugins</a></li>
+    <li style="font-size:125%;margin-left:15px;list-style-type:none;display:inline;"><a href="keysnail">Home</a></li>
+    <li style="font-size:125%;margin-left:15px;list-style-type:none;display:inline;"><a href="keysnail/customizing">Customizing</a></li>
+    <li style="font-size:125%;margin-left:15px;list-style-type:none;display:inline;"><a href="keysnail/hook">About hook</a></li>
+    <li style="font-size:125%;margin-left:15px;list-style-type:none;display:inline;"><a href="keysnail/plugin">Get plugins</a></li>
+    <li style="font-size:125%;margin-left:15px;list-style-type:none;display:inline;"><a href="keysnail/writing-plugins">Writing plugins</a></li>
 </ul>
 
 <img src="http://github.com/mooz/keysnail/raw/master/logo.png" alt="KeySnail" title="KeySnail" style="vertical-align:middle;"/>
