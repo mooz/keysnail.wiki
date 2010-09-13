@@ -1,4 +1,4 @@
-ul style="border-bottom:1px solid #e6e6e6;text-align:right;margin-bottom:30px !important;">
+<ul style="border-bottom:1px solid #e6e6e6;text-align:right;margin-bottom:30px !important;">
     <li style="font-size:125%;margin-left:15px;list-style-type:none;display:inline;"><a href="keysnail-japanese">トップ</a></li>
     <li style="font-size:125%;margin-left:15px;list-style-type:none;display:inline;"><a href="keysnail-how-to-japanese">使い方</a></li>
     <li style="font-size:125%;margin-left:15px;list-style-type:none;display:inline;"><a href="customizing-tips">Tips</a></li>
