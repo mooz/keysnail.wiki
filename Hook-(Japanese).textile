@@ -11,6 +11,10 @@ KeySnail のフックシステムを利用すると、プログラムの様々�
 
 このようにしておくと、ユーザがキーを入力する度に display.prettyPrint(aKey + " pressed") が実行されるようになります。ここでは入力されたキーの名前を画面へ表示しています。
 
+フックポイントへの関数割り当ては @addToHook@ か @setHook@ を用います。両者とも取る引数は共通ですが、 @addToHook@ フックポイントの末尾へ関数を追加するのに対し、 @setHook@ はそれまでにフックポイントへ登録された関数全てを消去したのちに関数登録を行います。
+
+プラグイン内でフック登録を行う場合は<b>必ず addToHook を使う</b>ようにしてください。
+
 各フックポイントによって、関数に渡される引数は異なります。以下に記された説明を参考にしてください。
 
 h2. KeyPress
@@ -130,7 +134,7 @@ h3. 引数
 
 h3. 使用例
 
-<pre>hook.setHook('LocationChange', function (aNsURI) {
+<pre>hook.addToHook('LocationChange', function (aNsURI) {
     if (aNsURI || aNsURI.spec) {
         var url = aNsURI.spec;
 
