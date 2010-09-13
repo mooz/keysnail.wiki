@@ -55,10 +55,10 @@ Right click the plugin name and select **"Install this plugin"**.
         <td><a href="http://github.com/mooz">mooz<a></td>
     </tr>
     <tr>
-        <td><img src="http://github.com/mooz/keysnail/raw/master/skin/classic/keysnail/script.png" /></td>
-        <td><a href="http://github.com/mooz/keysnail/raw/master/plugins/yah.ks.js">YaH!</a></td>
-        <td>Yet another HaH plugin for KeySnail</td>
-        <td><a href="http://github.com/mooz">mooz<a></td>
+        <td><img src="http://github.com/mooz/keysnail/raw/master/plugins/icon/hok.icon.png" /></td>
+        <td><a href="http://github.com/mooz/keysnail/raw/master/plugins/yah.ks.js">HoK</a></td>
+        <td>Hit a hint for KeySnail</td>
+        <td><a href="http://github.com/mooz">mooz<a>, <a href="http://github.com/myuhe">myuhe<a></td>
     </tr>
     <!-- gongo -->
     <tr>
@@ -73,13 +73,6 @@ Right click the plugin name and select **"Install this plugin"**.
         <td>Weather Infomation that search from livedoor displayed</td>
         <td><a href="http://github.com/gongo">gongo<a></td>
     </tr>
-    <!-- myuhe -->
-    <tr>
-        <td><img src="http://github.com/myuhe/KeySnail_Plugin/raw/master/HoK.png" /></td>
-        <td><a href="http://github.com/myuhe/KeySnail_Plugin/raw/master/HoK.ks.js">HoK</a></td>
-        <td>Hit a hint for KeySnail</td>
-        <td><a href="http://github.com/myuhe">myuhe<a></td>
-    </tr>
 </table>
 
 h2. Want more plugins?
@@ -91,7 +84,7 @@ There are plugin repositories in the github.
 * "gongo's plugin repository":http://github.com/gongo/keysnail_plugin
 ** Excite Translation client, Weather Information Client, et al.
 * "myuhe's plugin repository":http://github.com/myuhe/KeySnail_Plugin
-** HoK (Hit a Hint for KeySnail)
+** Original author of HoK.
 
 If you wrote plugins, please inform me and I will insert the link to this page.
 
