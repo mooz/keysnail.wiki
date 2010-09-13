@@ -69,6 +69,17 @@ KeySnail has the potential to become the filer.
 
 "completer.fetch.directory":http://gist.github.com/286772
 
+h2. Edit text areas with Gvim (Linux)
+
+Install the K2Emacs plugin from the [[plugin]] page
+Add the following to the %PRESERVE% area in ~/.keysnail.js :
+
+pre. key.setEditKey ('C-i', function (ev, arg) {
+    ext.exec ( "edit_text", arg);
+}, "Edit in external editor", true);
+
+pre. plugins.options [ "K2Emacs.editor"  ] = "/usr/bin/gvim -f";
+
 <script type="text/javascript" src="http://i.yimg.jp/images/analytics/js/ywa.js"></script>
 <script type="text/javascript">
 var YWATracker = YWA.getTracker("1000175150938");
