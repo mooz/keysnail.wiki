@@ -21,6 +21,32 @@ By installing github helper plugin, you can install KeySnail plugin easily from 
 
 have fan!
 
+h2. Plugin list
+
+<table>
+<tr>
+<th>Icon</th>
+<th>Name (Right click and select "Install this plugin")</th>
+<th>Description</th>
+</tr>
+
+<tr>
+<td><img src="http://github.com/mooz/keysnail/raw/master/plugins/icon/yet-another-twitter-client-keysnail.icon.png" /></td>
+<td><a href="http://github.com/mooz/keysnail/raw/master/plugins/yet-another-twitter-client-keysnail.ks.js">Yet Another Twitter Client KeySnail</a></td>
+<td>Make KeySnail behave like twitter client</td>
+</tr>
+<tr>
+<td><img src="http://github.com/mooz/keysnail/raw/master/plugins/icon/clipboard-observer.icon.png" /></td>
+<td><a href="http://github.com/mooz/keysnail/raw/master/plugins/clipboard-observer.ks.js">Clipboard observer</a></td>
+<td>Observe clipboard</td>
+</tr>
+<tr>
+<td><img src="http://github.com/mooz/keysnail/raw/master/skin/classic/keysnail/script.png" /></td>
+<td><a href="http://github.com/mooz/keysnail/raw/master/plugins/hateb-keysnail-collabo.ks.js">Hatebnail</a></td>
+<td>Manipulate hatena bookmark extension from KeySnail!</td>
+</tr>
+</table>
+
 <script type="text/javascript" src="http://i.yimg.jp/images/analytics/js/ywa.js"></script>
 <script type="text/javascript">
 var YWATracker = YWA.getTracker("1000175150938");
