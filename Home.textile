@@ -1,4 +1,9 @@
-[[Japanese version|KeySnail (Japanese)]]
+<ul style="border-bottom:1px solid #e6e6e6;text-align:right;margin-bottom:30px !important;">
+    <li style="font-size:130%;margin-left:10px;list-style-type:none;display:inline;"><a href="./">Top</a></li>
+    <li style="font-size:130%;margin-left:10px;list-style-type:none;display:inline;"><a href="hook">About hook</a></li>
+    <li style="font-size:130%;margin-left:10px;list-style-type:none;display:inline;"><a href="customizing">Customizing</a></li>
+    <li style="font-size:130%;margin-left:10px;list-style-type:none;display:inline;"><a href="writing-plugins">Writing plugins</a></li>
+</ul>
 
 <div style="margin-left:1em;font-size:135%;font-weight:bold;">
     <img src="http://github.com/mooz/keysnail/raw/master/wiki/icons/keysnail32.png" alt="KeySnail" title="KeySnail" style="vertical-align:middle;"/>
