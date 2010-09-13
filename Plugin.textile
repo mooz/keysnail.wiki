@@ -152,10 +152,10 @@ Right click on the plugin name and select **"Install this plugin"**.
     </tr>
     <tr>
         <td>
-            <img src="http://github.com/mooz/keysnail/raw/master/plugins/icon/metaplus.icon.png"/>
+            <img src="http://github.com/mooz/keysnail/raw/master/plugins/icon/kungfloo.icon.png"/>
         </td>
         <td>
-            <a href="http://github.com/mooz/keysnail/raw/master/plugins/metaplus.ks.js">MetaPlus</a>
+            <a href="http://github.com/mooz/keysnail/raw/master/plugins/kungfloo.ks.js">kungfloo</a>
         </td>
         <td>Make ESC, C-[ and any key behave as Meta</td>
         <td>
@@ -174,7 +174,7 @@ Right click on the plugin name and select **"Install this plugin"**.
             <a href="http://sheephead.homelinux.org/">myuhe</a>
         </td>
     </tr>
-<tr>
+    <tr>
         <td>
             <img src="http://github.com/myuhe/KeySnail_Plugin/raw/master/Xbookmark.png"/>
         </td>
@@ -184,6 +184,18 @@ Right click on the plugin name and select **"Install this plugin"**.
         <td> integrate SBM tool. Google bookmarks delicious and more!!</td>
         <td>
             <a href="http://sheephead.homelinux.org/">myuhe</a>
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <img src="http://github.com/mooz/keysnail/raw/master/plugins/icon/kungfloo.icon.png"/>
+        </td>
+        <td>
+            <a href="http://github.com/mooz/keysnail/raw/master/plugins/kungfloo.ks.js">kungfloo</a>
+        </td>
+        <td>Manipulate <a href="http://wiki.github.com/to/tombloo/home_en">Tombloo</a> with keyboard. Reblog it quickly.</td>
+        <td>
+            <a href="http://github.com/mooz">mooz</a>
         </td>
     </tr>
 </table>
