@@ -28,6 +28,8 @@ KeySnail currently has the features listed below.
 * Emacs-like prefix argument. You can disable / enable this feature in preference dialog
 * Keyboard macro
 * Emacs, less, w3m like configuration file
+* A lot of Emacs-like commands including string rectangle maniqulation, upcase-word, capitalize-word, and so on
+* Prompt system which is similar to minibuffer in the Emacs
 
 h2. Init file format
 
