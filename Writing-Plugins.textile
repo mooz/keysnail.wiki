@@ -337,7 +337,7 @@ Lists:
 Definition lists:
     - Lines which end with ":" are a defintion list (dl,dt).
     - To start the next line with a nest, the line is a dd element.
-    - These is also nestable.
+    - These are also nestable.
 
 Preformatted texts:
     Texts enclosed by >|| and ||< are preformatted texts (pre).
