@@ -160,8 +160,7 @@ XUL/Migemo がインストールされていない場合は completer.matcher.su
 
 以上を踏まえ, オプション例を以下に示す.
 
->||
-[
+<pre>[
     [["-fullscreen", "-f"], shell.option.BOOL, null, ["true", "false"]],
     [["-language"], shell.option.STRING, null, ["perl", "ruby"]],
     [["-speed"], shell.option.INT],
