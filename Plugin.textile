@@ -10,4 +10,4 @@ h2. github helper
 
 By installing github helper plugin, you can install KeySnail plugin easily from github.
 
-http://github.com/mooz/keysnail/raw/master/plugins/github-plugin.ks.js
+"Download github helper (Right click and select save as ...)":http://github.com/mooz/keysnail/raw/master/plugins/github-plugin.ks.js
