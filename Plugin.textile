@@ -41,6 +41,11 @@ Right click the plugin name and select **"Install this plugin"**.
         <td><a href="http://github.com/mooz/keysnail/raw/master/plugins/site-local-keymap.ks.js">Site local keymap</a></td>
         <td>Define keybindings by each site</td>
     </tr>
+    <tr>
+        <td><img src="http://github.com/mooz/keysnail/raw/master/plugins/icon/unfuck-your-enemies.icon.png" /></td>
+        <td><a href="http://github.com/mooz/keysnail/raw/master/plugins/unfuck-your-enemies.ks.js">Unfu*k your enemies</a></td>
+        <td>Override the content type<td>
+    </tr>
     <!-- gongo -->
     <tr>
         <td><img src="http://github.com/mooz/keysnail/raw/master/skin/classic/keysnail/script.png" /></td>
