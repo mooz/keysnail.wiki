@@ -146,6 +146,57 @@ h3. 使用例
 
 GreaseMonkey のように、特定のサイトに対する処理を行いたい場合に便利でしょう。
 
+h2. PluginLoaded
+
+h3. 呼ばれるタイミング
+
+全プラグインのロードが終わった際に呼ばれます。
+
+h3. 引数
+
+このフックは特に引数を渡しません。
+
+h3. 使用例
+
+このフックはプラグイン内でから他のプラグインの値を利用したり、上書きする際に有用です。
+
+KeySnail は次のような順番でプラグインをロードします。
+
+# 名前が _ で始まるプラグイン (ライブラリ)
+# 初期化ファイル (.keysnail.js)
+# 各プラグインを名前順にロード
+
+その為、フェーズ 3 の「各プラグイン」内で他のプラグインの値を利用したり上書きしようとすると、対象となるプラグインがそのプラグインより先にロードされている保証がないため (もちろん名前を変更することで順番を操作することは可能ですが) うまくいきません。
+
+ここで PluginLoaded フックの出番です。このフックへ登録された関数は、先ほどのリストでいうと次のような位置で呼ばれます。
+
+# 名前が _ で始まるプラグイン (ライブラリ)
+# 初期化ファイル (.keysnail.js)
+# 各プラグインを名前順にロード
+# <b>PluginLoaded に登録された関数の実行</b>
+
+PluginLoaded に登録された関数が呼ばれる時点では各プラグインのロードが終わっているため、安心してプラグインの値を使用したり変更したりすることが出来るというわけです。
+
+例えば Caret hint プラグインでは HoK プラグインの拡張ヒントモードアクションの値を上書きする為に、このフックへ関数を登録しています。
+
+<pre>
+hook.addToHook('PluginLoaded', function () {
+    if (!plugins.hok)
+        return;
+
+    var actions = [
+        [headMode, M({ja: "キャレットを要素の先頭へ移動", en: "Move caret to the head of the selected element"}),
+         function (e) moveCaret(e, true, false)],
+        [tailMode, M({ja: "キャレットを要素の末尾へ移動", en: "Move caret to the tail of the selected element"}),
+         function (e) moveCaret(e, false, false)],
+        [selectHeadMode, M({ja: "要素を選択してキャレットを先頭へ移動", en: "Select element and move caret to the head"}),
+         function (e) moveCaret(e, false, true)],
+        [selectTailMode, M({ja: "要素を選択してキャレットを末尾へ移動", en: "Select element and move caret to the tail"}),
+         function (e) moveCaret(e, false, true)]
+    ];
+// 以下省略
+</pre>
+
 <script type="text/javascript" src="http://i.yimg.jp/images/analytics/js/ywa.js"></script>
 <script type="text/javascript">
 var YWATracker = YWA.getTracker("1000175150938");
