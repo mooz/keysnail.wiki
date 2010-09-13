@@ -8,14 +8,11 @@
 <p style="font-size:135%;font-weight:bold;font-style:italic;">For Vim users, there is Vimperator. For Emacs users, there is KeySnail.</p>
 
 <div style="margin-left:1em;font-size:140%;font-weight:bold;">
-    <img src="http://github.com/mooz/keysnail/raw/master/wiki/icons/download.png" alt="Download icon" style="vertical-align:middle;"/>
-    <a href="https://addons.mozilla.org/en-US/firefox/addon/13118" style="vertical-align:middle;">Go KeySail page in Add-ons for Firefox</a>
+    <img src="http://github.com/mooz/keysnail/raw/master/wiki/icons/download.png" title="Right click and select save as" alt="Download icon" style="vertical-align:middle;"/>
+    <a href="http://github.com/mooz/keysnail/raw/master/keysnail.xpi" style="vertical-align:middle;">Latest KeySnail (Right click and select "save target as ...")</a>
 </div>
 
-<div style="margin-left:1em;font-size:140%;font-weight:bold;">
-    <img src="http://github.com/mooz/keysnail/raw/master/wiki/icons/download.png" title="Right click and select save as" alt="Download icon" style="vertical-align:middle;"/>
-    <a href="http://github.com/mooz/keysnail/raw/master/keysnail.xpi" style="vertical-align:middle;">KeySnail latest xpi (beta version)</a>
-</div>
+<a href="https://addons.mozilla.org/en-US/firefox/addon/13118" style="vertical-align:middle;">Go KeySail page in Add-ons for Firefox</a>
 
 h2. What's this?
 
