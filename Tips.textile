@@ -111,3 +111,8 @@ The original command.recenter() does not work (at least in my environment -- Mac
 This is fixed and a little advanced version of command.recenter()
 
 "new recenter":http://gist.github.com/587491
+
+h2. search like Emacs
+
+This function enables to search next by C-s and stop searching by Enter
+"search like Emacs":http://gist.github.com/600940
