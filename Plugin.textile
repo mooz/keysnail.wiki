@@ -234,6 +234,18 @@ Right click on the plugin name and select **"Install this plugin"**.
             <a href="http://github.com/mooz">mooz</a>
         </td>
     </tr>
+    <tr>
+        <td>
+            <img src="http://github.com/mooz/keysnail/raw/master/plugins/icon/set-mac.icon.png"/>
+        </td>
+        <td>
+            <a href="http://github.com/mooz/keysnail/raw/master/plugins/set-mac.ks.js">Set Mac</a>
+        </td>
+        <td>Set mark with Ctrl-Space in Mac.</td>
+        <td>
+            <a href="http://github.com/mooz">mooz</a>
+        </td>
+    </tr>
 </table>
 
 h2. Want more plugins?
@@ -258,13 +270,3 @@ By installing github helper plugin, you can install KeySnail plugin **easily** f
 "Right click and select 'Install this plugin'":http://github.com/mooz/keysnail/raw/master/plugins/github-plugin.ks.js
 
 !http://github.com/mooz/keysnail/raw/master/wiki/image/7-dialogwillappear.png(Dialog will appear)!
-
-<script type="text/javascript" src="http://i.yimg.jp/images/analytics/js/ywa.js"></script>
-<script type="text/javascript">
-var YWATracker = YWA.getTracker("1000175150938");
-YWATracker.addExcludeProtocol("file:");
-YWATracker.submit();
-</script>
-<noscript>
-<div><img src="http://by.analytics.yahoo.co.jp/p.pl?a=1000175150938&amp;js=no" width="1" height="1" alt="" /></div>
-</noscript>
