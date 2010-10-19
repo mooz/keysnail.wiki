@@ -18,14 +18,10 @@ h2. Install
 <table>
     <tr>
         <td>
-            <a href="http://github.com/mooz/keysnail/raw/master/keysnail.xpi"
-               title="For Firefox"
-               >KeySnail for Firefox</a>
+            <a href="http://github.com/mooz/keysnail/raw/master/keysnail.xpi" title="For Firefox" >KeySnail for Firefox</a>
         </td>
         <td>
-            <a href="http://github.com/mooz/keyslug/raw/master/keysnail.xpi"
-               title="For Thunderbird"
-               >KeySnail for Thunderbird (beta)</a>
+            <a href="http://github.com/mooz/keyslug/raw/master/keysnail.xpi" title="For Thunderbird">KeySnail for Thunderbird (beta)</a>
         </td>
     </tr>
 </table>
