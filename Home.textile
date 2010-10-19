@@ -1,10 +1,10 @@
-<ul style="border-bottom:1px solid #e6e6e6;text-align:right;margin-bottom:30px !important;">
-    <li style="font-size:125%;margin-left:15px;list-style-type:none;display:inline;"><a href="./">Home</a></li>
-    <li style="font-size:125%;margin-left:15px;list-style-type:none;display:inline;"><a href="./tips">Tips<a></li>
-    <li style="font-size:125%;margin-left:15px;list-style-type:none;display:inline;"><a href="./customizing">Customizing</a></li>
-    <li style="font-size:125%;margin-left:15px;list-style-type:none;display:inline;"><a href="./hook">About hook</a></li>
-    <li style="font-size:125%;margin-left:15px;list-style-type:none;display:inline;"><a href="./plugin">Get plugins</a></li>
-    <li style="font-size:125%;margin-left:15px;list-style-type:none;display:inline;"><a href="./writing-plugins">Writing plugins</a></li>
+<ul>
+    <li><a href="http://github.com/mooz/keysnail/wiki/">Home</a></li>
+    <li><a href="http://github.com/mooz/keysnail/wiki/tips">Tips<a></li>
+    <li><a href="http://github.com/mooz/keysnail/wiki/customizing">Customizing</a></li>
+    <li><a href="http://github.com/mooz/keysnail/wiki/hook">About hook</a></li>
+    <li><a href="http://github.com/mooz/keysnail/wiki/plugin">Get plugins</a></li>
+    <li><a href="http://github.com/mooz/keysnail/wiki/writing-plugins">Writing plugins</a></li>
 </ul>
 
 <img src="http://github.com/mooz/keysnail/raw/master/logo.png" alt="KeySnail" title="KeySnail" style="vertical-align:middle;"/>
@@ -13,43 +13,19 @@
 
 h2. Install
 
-<p><b>Right click</b> on the link below and select @Save Link As...@. Note that <b>you can't download the xpi file by the left clicking in the github.</b></p>
+<p><b>Right click</b> on the following link and select @Save Link As...@. Note that <b>you can't download the xpi file by left clicking.</b></p>
 
 <table>
     <tr>
         <td>
-<a href="http://github.com/mooz/keysnail/raw/master/keysnail.xpi"
-   title="For Firefox"
-   style="-moz-border-radius  : 5px;
-          padding             : 10px;
-          padding-left        : 46px;
-          min-height          : 34px;
-          color               : white;
-          margin-left         : 1em;
-          font-size           : 120%;
-          background-image    : url('http://github.com/mooz/keysnail/raw/master/wiki/icons/firefox.png');
-          background-repeat   : no-repeat;
-          background-position : 6px 50%;
-          font-weight         : bold;
-          -moz-box-shadow     : 0 0 0.6em #74b13b;
-          background-color    : #6AB524;">KeySnail for Firefox</a>
+            <a href="http://github.com/mooz/keysnail/raw/master/keysnail.xpi"
+               title="For Firefox"
+               >KeySnail for Firefox</a>
         </td>
         <td>
-<a href="http://github.com/mooz/keyslug/raw/master/keysnail.xpi"
-   title="For Thunderbird"
-   style="-moz-border-radius  : 5px;
-          padding             : 10px;
-          padding-left        : 46px;
-          min-height          : 34px;
-          color               : white;
-          margin-left         : 1em;
-          font-size           : 120%;
-          background-image    : url('http://github.com/mooz/keysnail/raw/master/wiki/icons/thunderbird.png');
-          background-repeat   : no-repeat;
-          background-position : 6px 50%;
-          font-weight         : bold;
-          -moz-box-shadow     : 0 0 0.6em #74b13b;
-          background-color    : #6AB524;">KeySnail for Thunderbird (beta)</a>
+            <a href="http://github.com/mooz/keyslug/raw/master/keysnail.xpi"
+               title="For Thunderbird"
+               >KeySnail for Thunderbird (beta)</a>
         </td>
     </tr>
 </table>
@@ -65,10 +41,7 @@ $ firefox keysnail.xpi
 
 h2. What's this?
 
-<div style="margin:1em;font-size:140%;font-weight:bold;">
-    <img src="http://github.com/mooz/keysnail/raw/master/wiki/icons/check.png" alt="Check icon" style="vertical-align:middle;"/>
-    KeySnail allows you to bind functions to key sequences
-</div>
+h3. KeySnail allows you to bind functions to key sequences
 
 This extension provides **very flexible** way of customizing the keybindings.
 
@@ -78,10 +51,7 @@ You can define or choose the **arbitrary function** written in JavaScript, and b
 
 Yes, this extension allows you to bind functions to the **key sequence** not just the shortcut key.
 
-<div style="margin:1em;font-size:140%;font-weight:bold;">
-    <img src="http://github.com/mooz/keysnail/raw/master/wiki/icons/check.png" alt="Check icon" style="vertical-align:middle;"/>
-    KeySnail provides many functions which emulates Emacs behavior
-</div>
+h3. KeySnail provides many functions which emulates Emacs behavior
 
 For Emacs junkies, KeySnail provides a lot of commands and functions which emulate the Emacs behavior.
 
@@ -102,23 +72,7 @@ Part of features are listed below.
 * **M-x**
 ** By pressing M-x (Or other keys you like), you can call various commands which you registered in your .keysnail.js file or provided by plugins.
 
-<div style="margin:1em;font-size:140%;font-weight:bold;">
-    <img src="http://github.com/mooz/keysnail/raw/master/wiki/icons/check.png" alt="Check icon" style="vertical-align:middle;"/>
-    KeySnail is the environment
-</div>
-
-<object width="640" height="480">
-    <param name="allowfullscreen" value="true" />
-    <param name="allowscriptaccess" value="always" />
-    <param name="movie" value="http://vimeo.com/moogaloop.swf?clip_id=8963855&amp;server=vimeo.com&amp;
-                               show_title=1&amp;show_byline=1&amp;show_portrait=0&amp;color=&amp;fullscreen=1" />
-    <embed src="http://vimeo.com/moogaloop.swf?clip_id=8963855&amp;server=vimeo.com&amp;show_title=1&amp;
-                show_byline=1&amp;show_portrait=0&amp;color=&amp;fullscreen=1"
-           type="application/x-shockwave-flash"
-           allowfullscreen="true" allowscriptaccess="always" width="640" height="480">
-    </embed>
-</object>
-<p><a href="http://vimeo.com/8963855">Demonstration of javascript evaluation Alt + : (M-:)</a></p>
+h3. KeySnail is the environment
 
 KeySnail has the **plugin system** which allows user to extends KeySnail with lot of features.
 
@@ -131,48 +85,17 @@ Plugins makes your Firefox and KeySnail life more special.
 * Mouse-less browsing with very powerful Hit a Hint plugin (**HoK**)
 * Prefer shortcut keys of Gmail, Google Reader, and other sites (**Site local keymap + Prefer LDRize**)
 
-<div style="margin:1em;font-size:140%;font-weight:bold;">
-    <img src="http://github.com/mooz/keysnail/raw/master/wiki/icons/plugins.png" alt="Plugins icon" style="vertical-align:middle;"/>
-    <a href="http://wiki.github.com/mooz/keysnail/plugin" style="vertical-align:middle;">Find plugins</a>
-</div>
+<a href="http://wiki.github.com/mooz/keysnail/plugin" style="vertical-align:middle;">Find plugins</a>
 
 If you are the Firefox **extension developer** or familiar with the **userChrome.js**, it's easy to start writing the KeySnail plugins.
 
 See [[Writing Plugins]] for details.
-
-<object width="640" height="480">
-    <param name="allowfullscreen" value="true" />
-    <param name="allowscriptaccess" value="always" />
-    <param name="movie" value="http://vimeo.com/moogaloop.swf?clip_id=8469559&amp;server=vimeo.com&amp;
-                               show_title=1&amp;show_byline=1&amp;show_portrait=0&amp;color=&amp;fullscreen=1" />
-    <embed src="http://vimeo.com/moogaloop.swf?clip_id=8469559&amp;server=vimeo.com&amp;show_title=1&amp;
-                show_byline=1&amp;show_portrait=0&amp;color=&amp;fullscreen=1"
-           type="application/x-shockwave-flash"
-           allowfullscreen="true" allowscriptaccess="always" width="640" height="480">
-    </embed>
-</object>
-<p><a href="http://vimeo.com/8469559">KeySnail - How to install plugins</a></p>
-
-<object width="640" height="480">
-    <param name="allowfullscreen" value="true" />
-    <param name="allowscriptaccess" value="always" />
-    <param name="movie" value="http://vimeo.com/moogaloop.swf?clip_id=8984339&amp;server=vimeo.com&amp;
-                               show_title=1&amp;show_byline=1&amp;show_portrait=0&amp;color=&amp;fullscreen=1" />
-    <embed src="http://vimeo.com/moogaloop.swf?clip_id=8984339&amp;server=vimeo.com&amp;show_title=1&amp;
-                show_byline=1&amp;show_portrait=0&amp;color=&amp;fullscreen=1"
-           type="application/x-shockwave-flash"
-           allowfullscreen="true" allowscriptaccess="always" width="640" height="480">
-    </embed>
-</object>
-<p><a href="http://vimeo.com/8963855">Demonstration of the directory explorer (completer.fetch.directory)</a></p>
 
 h2. Init file format
 
 KeySnail loads the .keysnail.js / _keysnail.js from user home directory (or a profile directory in Windows) and execute it. This directory can be changed in the  preference dialog.
 
 Init file is the complete JavaScript program. You can call JavaScript / Firefox API and moreover, other extensions function.
-
-<script src="http://gist.github.com/169146.js"></script>
 
 You can bind the function to the key sequence, using the functions listed below.
 
@@ -220,13 +143,3 @@ If you want to use prefix argument in your function and do not want to repeat it
 you can omit this argument.
 
 <a href="http://taytel.deviantart.com/">Icons by taytel</a>
-
-<script type="text/javascript" src="http://i.yimg.jp/images/analytics/js/ywa.js"></script>
-<script type="text/javascript">
-var YWATracker = YWA.getTracker("1000175150938");
-YWATracker.addExcludeProtocol("file:");
-YWATracker.submit();
-</script>
-<noscript>
-<div><img src="http://by.analytics.yahoo.co.jp/p.pl?a=1000175150938&amp;js=no" width="1" height="1" alt="" /></div>
-</noscript>
