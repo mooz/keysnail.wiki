@@ -1,0 +1,197 @@
+<ul style="border-bottom:1px solid #e6e6e6;text-align:right;margin-bottom:30px !important;">
+    <li style="font-size:125%;margin-left:15px;list-style-type:none;display:inline;"><a href="keysnail-japanese">トップ</a></li>
+    <li style="font-size:125%;margin-left:15px;list-style-type:none;display:inline;"><a href="keysnail-how-to-japanese">使い方</a></li>
+    <li style="font-size:125%;margin-left:15px;list-style-type:none;display:inline;"><a href="tips-japanese">Tips</a></li>
+    <li style="font-size:125%;margin-left:15px;list-style-type:none;display:inline;"><a href="customizing-japanese">カスタマイズ</a></li>
+    <li style="font-size:125%;margin-left:15px;list-style-type:none;display:inline;"><a href="hook-japanese">フック</a></li>
+    <li style="font-size:125%;margin-left:15px;list-style-type:none;display:inline;"><a href="plugin">プラグインを入手</a></li>
+    <li style="font-size:125%;margin-left:15px;list-style-type:none;display:inline;"><a href="writing-plugins-japanese">プラグインを書く</a></li>
+</ul>
+
+<img src="http://github.com/mooz/keysnail/raw/master/logo.png" alt="KeySnail" title="KeySnail" style="vertical-align:middle;"/>
+
+<p style="text-align:right;font-size:110%;font-weight:bold;font-style:italic;">For Vim users, there is Vimperator. For Emacs users, there is KeySnail.</p>
+
+h2. インストール
+
+<p>以下のリンクを<b>右クリック</b>後 @名前をつけてリンク先を保存@ を選択して下さい。<b>左クリックでは DL が行えません！</b></p>
+<p>(KeySnail インストール後であれば、プラグインを使い左クリックで DL を可能とすることができます。その方法は<a href="http://d.hatena.ne.jp/mooz/20091103/p1">こちら</a>を参照してください。)</p>
+<table>
+    <tr>
+        <td>
+<a href="http://github.com/mooz/keysnail/raw/master/keysnail.xpi"
+   title="For Firefox"
+   style="-moz-border-radius  : 5px;
+          padding             : 10px;
+          padding-left        : 46px;
+          min-height          : 34px;
+          color               : white;
+          margin-left         : 1em;
+          font-size           : 120%;
+          background-image    : url('http://github.com/mooz/keysnail/raw/master/wiki/icons/firefox.png');
+          background-repeat   : no-repeat;
+          background-position : 6px 50%;
+          font-weight         : bold;
+          -moz-box-shadow     : 0 0 0.6em #74b13b;
+          background-color    : #6AB524;">KeySnail for Firefox</a>
+        </td>
+        <td>
+<a href="http://github.com/mooz/keyslug/raw/master/keysnail.xpi"
+   title="For Thunderbird"
+   style="-moz-border-radius  : 5px;
+          padding             : 10px;
+          padding-left        : 46px;
+          min-height          : 34px;
+          color               : white;
+          margin-left         : 1em;
+          font-size           : 120%;
+          background-image    : url('http://github.com/mooz/keysnail/raw/master/wiki/icons/thunderbird.png');
+          background-repeat   : no-repeat;
+          background-position : 6px 50%;
+          font-weight         : bold;
+          -moz-box-shadow     : 0 0 0.6em #74b13b;
+          background-color    : #6AB524;">KeySnail for Thunderbird (beta)</a>
+        </td>
+    </tr>
+</table>
+<p>ダウンロードした keysnail.xpi を Firefox へドラッグアンドドロップすれば、インストールが行えます。</p>
+
+<p>コマンドラインからインストールを行いたい場合は、次のようにすれば良いでしょう。</p>
+
+<pre>
+$ wget http://github.com/mooz/keysnail/raw/master/keysnail.xpi
+$ firefox keysnail.xpi
+</pre>
+
+h2. News
+
+<ul>
+  <li><a href="http://keysnail.g.hatena.ne.jp/">KeySnail グループが誕生しました。ぜひご参加ください。</a></li>
+  <li><a href="http://keysnail.g.hatena.ne.jp/mooz/">各種アナウンスや Tips の紹介などはこちらにて行っていきます。</a></li>
+</ul>
+
+h2. これは何？
+
+<div style="margin:1em;font-size:140%;font-weight:bold;">
+    <img src="http://github.com/mooz/keysnail/raw/master/wiki/icons/check.png" alt="Check icon" style="vertical-align:middle;"/>
+    「任意の機能」を「任意のキーシーケンス」へ割り当て
+</div>
+
+KeySnail は **非常に柔軟な** キーカスタマイズ機能を Firefox へ追加します。
+
+あらかじめ用意されたコマンドだけでなく、 JavaScript を使ってオリジナルの関数を書き、それらを **自由なキーの組み合わせ** に割り当てることが可能です。
+
+<a href="http://github.com/mooz/keysnail/raw/master/wiki/images/preference-dialog.png">
+    <img src="http://github.com/mooz/keysnail/raw/master/wiki/images/preference-dialog.png" alt="Preference dialog" style="width:50%;height:50%;"/>
+</a>
+
+<object width="640" height="480">
+    <param name="allowfullscreen" value="true" />
+    <param name="allowscriptaccess" value="always" />
+    <param name="movie" value="http://vimeo.com/moogaloop.swf?clip_id=8963855&amp;server=vimeo.com&amp;
+                               show_title=1&amp;show_byline=1&amp;show_portrait=0&amp;color=&amp;fullscreen=1" />
+    <embed src="http://vimeo.com/moogaloop.swf?clip_id=8963855&amp;server=vimeo.com&amp;show_title=1&amp;
+                show_byline=1&amp;show_portrait=0&amp;color=&amp;fullscreen=1"
+           type="application/x-shockwave-flash"
+           allowfullscreen="true" allowscriptaccess="always" width="640" height="480">
+    </embed>
+</object>
+<p><a href="http://vimeo.com/8963855">Demonstration of javascript evaluation Alt + : (M-:)</a></p>
+
+単なるショートカットキーだけでなく **キーシーケンス** への関数割り当てができる。それがこの拡張機能の強みです。
+
+<div style="margin:1em;font-size:140%;font-weight:bold;">
+    <img src="http://github.com/mooz/keysnail/raw/master/wiki/icons/check.png" alt="Check icon" style="vertical-align:middle;"/>
+    Firefox を Emacs っぽく
+</div>
+
+Emacs 中毒の皆さん、お待たせしました。 KeySnail は Firefox を **適度に** Emacs っぽくするための機能をたくさん提供します。
+
+その内の一部をお見せしましょう。
+
+* **初期化ファイル** によるカスタマイズ.
+** Emacs ユーザなら .emacs ファイルをご存知ですよね. KeySnail では .keysnail.js を使って動作をカスタマイズすることが可能です.
+* **キーボードマクロ**
+** 面倒な作業は F3 で記録して、後は F4 何度も押すだけ (もちろんキーバインドは変更が可能です)
+* **キルリング**
+** Firefox に複数クリップボードを提供します.  C-y の後に M-y で繰り返しヤンク.  C-M-y で一覧表示. 
+* **前置引数システム**
+** C-u や M-- を使ってコマンドをもっとフレキシブルに.
+* プロンプトシステム
+** elisp で言う所の **completing-read** が KeySnail には備わっています
+* セレクタシステム
+** Emacs ユーザならおそらくご存知の **anything.el** ライクなインタフェースも提供されます
+* **M-x**
+** M-x (やお好みのキー) を入力して色々な関数を呼び出すことができちゃいます
+
+<div style="margin:1em;font-size:140%;font-weight:bold;">
+    <img src="http://github.com/mooz/keysnail/raw/master/wiki/icons/check.png" alt="Check icon" style="vertical-align:middle;"/>
+    KeySnail は環境です
+</div>
+
+キーカスタマイズだけでは物足りないですか？ ご安心を。 KeySnail には **強力なプラグインシステム** が用意されています。
+
+<a href="http://github.com/mooz/keysnail/raw/master/wiki/images/plugin-manager.png">
+    <img src="http://github.com/mooz/keysnail/raw/master/wiki/images/plugin-manager.png" alt="Plugin system" style="width:50%;height:50%;"/>
+</a>
+
+プラグインをインストールすることにより、次のようなことが可能となります。
+
+* KeySnail が Twitter クライアントに (**Yet Another Twitter Client KeySnail**)
+* テキストエリアを本当に Emacs で編集 (**K2Emacs**)
+* 強力な Hit a Hint プラグインを使って快適キーボードブラウジング (**HoK**)
+* Gmail や Google Reader, LDRize などのショートカットキーを優先 (**Site local keymap + Prefer LDRize**)
+* どうせならニコニコ動画もキーボードで操作 (**Controller for Niconico Douga**)
+
+この他にも便利なプラグインがたくさん用意されています。興味のある方は以下のリンクからプラグインを探してみましょう。
+
+<div style="margin:1em;font-size:140%;font-weight:bold;">
+    <img src="http://github.com/mooz/keysnail/raw/master/wiki/icons/plugins.png" alt="Plugins icon" style="vertical-align:middle;"/>
+    <a href="http://wiki.github.com/mooz/keysnail/plugin" style="vertical-align:middle;">プラグインを探す</a>
+</div>
+
+Firefox 拡張機能の開発者や、 userChrome.js に精通した方ならば、 KeySnail プラグインを書くのはとっても簡単です。
+
+プラグインの書き方は [[Writing Plugins (Japanese)]] を参照して下さい。 KeySnail の用意する豊富な API を使って、プラグインを書いてみましょう。
+
+<object width="640" height="480"><param name="allowfullscreen" value="true" /><param name="allowscriptaccess" value="always" /><param name="movie" value="http://vimeo.com/moogaloop.swf?clip_id=8469559&amp;server=vimeo.com&amp;show_title=1&amp;show_byline=1&amp;show_portrait=0&amp;color=&amp;fullscreen=1" /><embed src="http://vimeo.com/moogaloop.swf?clip_id=8469559&amp;server=vimeo.com&amp;show_title=1&amp;show_byline=1&amp;show_portrait=0&amp;color=&amp;fullscreen=1" type="application/x-shockwave-flash" allowfullscreen="true" allowscriptaccess="always" width="640" height="480"></embed></object><p><a href="http://vimeo.com/8469559">KeySnail - How to install plugins</a> from <a href="http://vimeo.com/mooz">mooz</a> on <a href="http://vimeo.com">Vimeo</a>.</p>
+
+<object width="640" height="480">
+    <param name="allowfullscreen" value="true" />
+    <param name="allowscriptaccess" value="always" />
+    <param name="movie" value="http://vimeo.com/moogaloop.swf?clip_id=8984339&amp;server=vimeo.com&amp;
+                               show_title=1&amp;show_byline=1&amp;show_portrait=0&amp;color=&amp;fullscreen=1" />
+    <embed src="http://vimeo.com/moogaloop.swf?clip_id=8984339&amp;server=vimeo.com&amp;show_title=1&amp;
+                show_byline=1&amp;show_portrait=0&amp;color=&amp;fullscreen=1"
+           type="application/x-shockwave-flash"
+           allowfullscreen="true" allowscriptaccess="always" width="640" height="480">
+    </embed>
+</object>
+<p><a href="http://vimeo.com/8963855">Demonstration of the directory explorer (completer.fetch.directory)<a></p>
+
+h2. 使い方
+
+以下に参考となりそうなページへのリンクを掲載します。
+
+<ul>
+<li><a href="http://d.hatena.ne.jp/mooz/20090921/p1">簡単な機能紹介</a></li>
+<li><a href="http://d.hatena.ne.jp/mooz/20091021/p1">プラグインシステムの使い方</a></li>
+</ul>
+
+より詳しい設定に関しては<a href="http://wiki.github.com/mooz/keysnail/customizing-japanese">このページ</a>を参考にしてください。
+
+フックシステムの詳細は<a href="http://wiki.github.com/mooz/keysnail/hook-japanese">このページ</a>に記載されています。
+
+h2. 謝辞
+
+<a href="http://taytel.deviantart.com/">Icons by taytel</a>
+
+<script type="text/javascript" src="http://i.yimg.jp/images/analytics/js/ywa.js"></script>
+<script type="text/javascript">
+var YWATracker = YWA.getTracker("1000175150938");
+YWATracker.addExcludeProtocol("file:");
+YWATracker.submit();
+</script>
+<noscript>
+<div><img src="http://by.analytics.yahoo.co.jp/p.pl?a=1000175150938&amp;js=no" width="1" height="1" alt="" /></div>
+</noscript>
