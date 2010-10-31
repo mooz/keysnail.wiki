@@ -95,16 +95,6 @@ h2. Select option in the HTML select element using keysnail's prompt.selector()
 
 <script src="http://gist.github.com/296588.js?file=html-select-anything.js"></script>
 
-<script type="text/javascript" src="http://i.yimg.jp/images/analytics/js/ywa.js"></script>
-<script type="text/javascript">
-var YWATracker = YWA.getTracker("1000175150938");
-YWATracker.addExcludeProtocol("file:");
-YWATracker.submit();
-</script>
-<noscript>
-<div><img src="http://by.analytics.yahoo.co.jp/p.pl?a=1000175150938&js=no" width="1" height="1" alt="" /></div>
-</noscript>
-
 h2. a renewal of command.recenter (in caret browse mode)
 
 The original command.recenter() does not work (at least in my environment -- Mac OS X leopard, firefox 3.6.10, KeySnail 1.6.9), because document.getBoxObjectFor is obsolete. 
@@ -116,3 +106,7 @@ h2. search like Emacs
 
 This function enables to search next by C-s and stop searching by Enter
 "search like Emacs":http://gist.github.com/600940
+
+h2. Key bindings with non English keyboard layout
+
+"Here is the settings for non English keyboard layout":http://github.com/mooz/keysnail/wiki/keybindings-with-non-english-keyboard-layout
