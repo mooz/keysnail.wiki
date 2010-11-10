@@ -110,3 +110,7 @@ This function enables to search next by C-s and stop searching by Enter
 h2. Key bindings with non English keyboard layout
 
 "Here is the settings for non English keyboard layout":http://github.com/mooz/keysnail/wiki/keybindings-with-non-english-keyboard-layout
+
+h2. Fake Return (Enter) key
+
+"fake return":https://gist.github.com/670779
