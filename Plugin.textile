@@ -11,7 +11,7 @@ h2. Recommended plugins
 
 Right click on the plugin name and select **"Install this plugin"**.
 
-!http://github.com/mooz/keysnail/raw/master/wiki/image/context-menu.png(Install from context menu)!
+!https://github.com/mooz/keysnail/raw/master/wiki/image/context-menu.png(Install from context menu)!
 
 <table>
     <tr>
@@ -22,104 +22,104 @@ Right click on the plugin name and select **"Install this plugin"**.
     </tr>
     <!-- mooz -->
     <tr>
-        <td><img src="http://github.com/mooz/keysnail/raw/master/plugins/icon/github-plugin.icon.png" /></td>
-        <td><a href="http://github.com/mooz/keysnail/raw/master/plugins/github-plugin.ks.js">Github helper</a></td>
+        <td><img src="https://github.com/mooz/keysnail/raw/master/plugins/icon/github-plugin.icon.png" /></td>
+        <td><a href="https://github.com/mooz/keysnail/raw/master/plugins/github-plugin.ks.js">Github helper</a></td>
         <td>Helps you to install plugin from github</td>
-        <td><a href="http://github.com/mooz">mooz</a></td>
+        <td><a href="https://github.com/mooz">mooz</a></td>
     </tr>
     <tr>
-        <td><img src="http://github.com/mooz/keysnail/raw/master/plugins/icon/yet-another-twitter-client-keysnail.icon.png" /></td>
-        <td><a href="http://github.com/mooz/keysnail/raw/master/plugins/yet-another-twitter-client-keysnail.ks.js">Yet Another Twitter Client KeySnail</a></td>
+        <td><img src="https://github.com/mooz/keysnail/raw/master/plugins/icon/yet-another-twitter-client-keysnail.icon.png" /></td>
+        <td><a href="https://github.com/mooz/keysnail/raw/master/plugins/yet-another-twitter-client-keysnail.ks.js">Yet Another Twitter Client KeySnail</a></td>
         <td>Make KeySnail behave like twitter client</td>
-        <td><a href="http://github.com/mooz">mooz</a></td>
+        <td><a href="https://github.com/mooz">mooz</a></td>
     </tr>
     <tr>
-        <td><img src="http://github.com/mooz/keysnail/raw/master/plugins/icon/clipboard-observer.icon.png" /></td>
-        <td><a href="http://github.com/mooz/keysnail/raw/master/plugins/clipboard-observer.ks.js">Clipboard observer</a></td>
+        <td><img src="https://github.com/mooz/keysnail/raw/master/plugins/icon/clipboard-observer.icon.png" /></td>
+        <td><a href="https://github.com/mooz/keysnail/raw/master/plugins/clipboard-observer.ks.js">Clipboard observer</a></td>
         <td>Observe clipboard, automatically open urls</td>
-        <td><a href="http://github.com/mooz">mooz</a></td>
+        <td><a href="https://github.com/mooz">mooz</a></td>
     </tr>
     <tr>
-        <td><img src="http://github.com/mooz/keysnail/raw/master/plugins/icon/hateb-keysnail-collabo.icon.png" /></td>
-        <td><a href="http://github.com/mooz/keysnail/raw/master/plugins/hateb-keysnail-collabo.ks.js">Hatebnail</a></td>
+        <td><img src="https://github.com/mooz/keysnail/raw/master/plugins/icon/hateb-keysnail-collabo.icon.png" /></td>
+        <td><a href="https://github.com/mooz/keysnail/raw/master/plugins/hateb-keysnail-collabo.ks.js">Hatebnail</a></td>
         <td>Manipulate hatena bookmark extension from KeySnail!</td>
-        <td><a href="http://github.com/mooz">mooz</a></td>
+        <td><a href="https://github.com/mooz">mooz</a></td>
     </tr>
     <tr>
-        <td><img src="http://github.com/mooz/keysnail/raw/master/plugins/icon/builtin-commands-ext.icon.png" /></td>
-        <td><a href="http://github.com/mooz/keysnail/raw/master/plugins/builtin-commands-ext.ks.js">Builtin command as Ext</a></td>
+        <td><img src="https://github.com/mooz/keysnail/raw/master/plugins/icon/builtin-commands-ext.icon.png" /></td>
+        <td><a href="https://github.com/mooz/keysnail/raw/master/plugins/builtin-commands-ext.ks.js">Builtin command as Ext</a></td>
         <td>Use builtin commands from M-x!</td>
-        <td><a href="http://github.com/mooz">mooz</a></td>
+        <td><a href="https://github.com/mooz">mooz</a></td>
     </tr>
     <tr>
-        <td><img src="http://github.com/mooz/keysnail/raw/master/plugins/icon/site-local-keymap.icon.png" /></td>
-        <td><a href="http://github.com/mooz/keysnail/raw/master/plugins/site-local-keymap.ks.js">Site local keymap</a></td>
+        <td><img src="https://github.com/mooz/keysnail/raw/master/plugins/icon/site-local-keymap.icon.png" /></td>
+        <td><a href="https://github.com/mooz/keysnail/raw/master/plugins/site-local-keymap.ks.js">Site local keymap</a></td>
         <td>Define keybindings by each site, prefer certain sites shortcut keys</td>
-        <td><a href="http://github.com/mooz">mooz</a></td>
+        <td><a href="https://github.com/mooz">mooz</a></td>
     </tr>
     <tr>
-        <td><img src="http://github.com/mooz/keysnail/raw/master/plugins/icon/unfuck-your-enemies.icon.png" /></td>
-        <td><a href="http://github.com/mooz/keysnail/raw/master/plugins/unfuck-your-enemies.ks.js">Unfu*k your enemies</a></td>
+        <td><img src="https://github.com/mooz/keysnail/raw/master/plugins/icon/unfuck-your-enemies.icon.png" /></td>
+        <td><a href="https://github.com/mooz/keysnail/raw/master/plugins/unfuck-your-enemies.ks.js">Unfu*k your enemies</a></td>
         <td>Override the content type. Death to false text/plain!</td>
-        <td><a href="http://github.com/mooz">mooz</a></td>
+        <td><a href="https://github.com/mooz">mooz</a></td>
     </tr>
     <tr>
-        <td><img src="http://github.com/mooz/keysnail/raw/master/plugins/icon/hok.icon.png" /></td>
-        <td><a href="http://github.com/mooz/keysnail/raw/master/plugins/hok.ks.js">HoK</a></td>
+        <td><img src="https://github.com/mooz/keysnail/raw/master/plugins/icon/hok.icon.png" /></td>
+        <td><a href="https://github.com/mooz/keysnail/raw/master/plugins/hok.ks.js">HoK</a></td>
         <td>Hit a hint for KeySnail</td>
-        <td><a href="http://github.com/mooz">mooz</a>, <a href="http://github.com/myuhe">myuhe</a></td>
+        <td><a href="https://github.com/mooz">mooz</a>, <a href="https://github.com/myuhe">myuhe</a></td>
     </tr>
     <tr>
-        <td><img src="http://github.com/mooz/keysnail/raw/master/plugins/icon/prefer-ldrize.icon.png"/></td>
-        <td><a href="http://github.com/mooz/keysnail/raw/master/plugins/prefer-ldrize.ks.js">Prefer LDRize</a></td>
+        <td><img src="https://github.com/mooz/keysnail/raw/master/plugins/icon/prefer-ldrize.icon.png"/></td>
+        <td><a href="https://github.com/mooz/keysnail/raw/master/plugins/prefer-ldrize.ks.js">Prefer LDRize</a></td>
         <td>Prefer LDRize keyboard shortcut</td>
-        <td><a href="http://github.com/mooz">mooz</a></td>
+        <td><a href="https://github.com/mooz">mooz</a></td>
     </tr>
     <!-- gongo -->
     <tr>
-        <td><img src="http://github.com/mooz/keysnail/raw/master/skin/classic/keysnail/script.png" /></td>
-        <td><a href="http://github.com/gongo/keysnail_plugin/raw/master/excite_translation.ks.js">Excite Translation client</a></td>
+        <td><img src="https://github.com/mooz/keysnail/raw/master/skin/classic/keysnail/script.png" /></td>
+        <td><a href="https://github.com/gongo/keysnail_plugin/raw/master/excite_translation.ks.js">Excite Translation client</a></td>
         <td>Translation (ja, en, etc...)</td>
-        <td><a href="http://github.com/gongo">gongo</a></td>
+        <td><a href="https://github.com/gongo">gongo</a></td>
     </tr>
     <tr>
-        <td><img src="http://github.com/mooz/keysnail/raw/master/skin/classic/keysnail/script.png" /></td>
-        <td><a href="http://github.com/gongo/keysnail_plugin/raw/master/weather_search.ks.js">Weather Information Client on KeySnail</a></td>
+        <td><img src="https://github.com/mooz/keysnail/raw/master/skin/classic/keysnail/script.png" /></td>
+        <td><a href="https://github.com/gongo/keysnail_plugin/raw/master/weather_search.ks.js">Weather Information Client on KeySnail</a></td>
         <td>Display weather infomation of Japan</td>
-        <td><a href="http://github.com/gongo">gongo</a></td>
+        <td><a href="https://github.com/gongo">gongo</a></td>
     </tr>
     <!-- myuhe -->
     <tr>
-        <td><img src="http://github.com/myuhe/KeySnail_Plugin/raw/master/K2Emacs.png" /></td>
-        <td><a href="http://github.com/myuhe/KeySnail_Plugin/raw/master/K2Emacs.ks.js">K2Emacs</a></td>
+        <td><img src="https://github.com/myuhe/KeySnail_Plugin/raw/master/K2Emacs.png" /></td>
+        <td><a href="https://github.com/myuhe/KeySnail_Plugin/raw/master/K2Emacs.ks.js">K2Emacs</a></td>
         <td>Edit textareas using an external editor</td>
-        <td><a href="http://github.com/myuhe">myuhe</a></td>
+        <td><a href="https://github.com/myuhe">myuhe</a></td>
     </tr>
     <!-- tkosaka -->
     <tr>
         <td>
-            <img src="http://github.com/mooz/keysnail/raw/master/skin/classic/keysnail/script.png"/>
+            <img src="https://github.com/mooz/keysnail/raw/master/skin/classic/keysnail/script.png"/>
         </td>
         <td>
-            <a href="http://github.com/tkosaka/keysnail-plugin/raw/master/nicontroller.ks.js">Controller for Niconico Douga</a>
+            <a href="https://github.com/tkosaka/keysnail-plugin/raw/master/nicontroller.ks.js">Controller for Niconico Douga</a>
         </td>
         <td>Control Niconico Douga via KeySnail</td>
         <td>
-            <a href="http://github.com/tkosaka">Tomohiko KOSAKA</a>
+            <a href="https://github.com/tkosaka">Tomohiko KOSAKA</a>
         </td>
     </tr>
     <tr>
-        <td><img src="http://github.com/mooz/keysnail/raw/master/plugins/icon/caret-hint.icon.png" /></td>
-        <td><a href="http://github.com/mooz/keysnail/raw/master/plugins/caret-hint.ks.js">Caret hint</a></td>
+        <td><img src="https://github.com/mooz/keysnail/raw/master/plugins/icon/caret-hint.icon.png" /></td>
+        <td><a href="https://github.com/mooz/keysnail/raw/master/plugins/caret-hint.ks.js">Caret hint</a></td>
         <td>Move caret by hitting hints</td>
-        <td><a href="http://github.com/mooz">mooz</a></td>
+        <td><a href="https://github.com/mooz">mooz</a></td>
     </tr>
     <tr>
         <td>
-            <img src="http://github.com/myuhe/KeySnail_Plugin/raw/master/Tanything.png"/>
+            <img src="https://github.com/myuhe/KeySnail_Plugin/raw/master/Tanything.png"/>
         </td>
         <td>
-            <a href="http://github.com/myuhe/KeySnail_Plugin/raw/master/Tanything.ks.js">Tanything</a>
+            <a href="https://github.com/myuhe/KeySnail_Plugin/raw/master/Tanything.ks.js">Tanything</a>
         </td>
         <td>Manipulate tabs using anything.el like interface</td>
         <td>
@@ -128,46 +128,46 @@ Right click on the plugin name and select **"Install this plugin"**.
     </tr>
     <tr>
         <td>
-            <img src="http://github.com/mooz/keysnail/raw/master/plugins/icon/_scrollet.icon.png"/>
+            <img src="https://github.com/mooz/keysnail/raw/master/plugins/icon/_scrollet.icon.png"/>
         </td>
         <td>
-            <a href="http://github.com/mooz/keysnail/raw/master/plugins/_scrollet.ks.js">Scrollet!</a>
+            <a href="https://github.com/mooz/keysnail/raw/master/plugins/_scrollet.ks.js">Scrollet!</a>
         </td>
         <td>Provides various scroll commands and mark system (similar to register in Emacs)</td>
         <td>
-            <a href="http://github.com/mooz">mooz</a>
+            <a href="https://github.com/mooz">mooz</a>
         </td>
     </tr>
     <tr>
         <td>
-            <img src="http://github.com/mooz/keysnail/raw/master/plugins/icon/bmany.icon.png"/>
+            <img src="https://github.com/mooz/keysnail/raw/master/plugins/icon/bmany.icon.png"/>
         </td>
         <td>
-            <a href="http://github.com/mooz/keysnail/raw/master/plugins/bmany.ks.js">bmany</a>
+            <a href="https://github.com/mooz/keysnail/raw/master/plugins/bmany.ks.js">bmany</a>
         </td>
         <td>Search bookmarks incrementally and go!</td>
         <td>
-            <a href="http://github.com/mooz">mooz</a>
+            <a href="https://github.com/mooz">mooz</a>
         </td>
     </tr>
     <tr>
         <td>
-            <img src="http://github.com/mooz/keysnail/raw/master/plugins/icon/metaplus.icon.png"/>
+            <img src="https://github.com/mooz/keysnail/raw/master/plugins/icon/metaplus.icon.png"/>
         </td>
         <td>
-            <a href="http://github.com/mooz/keysnail/raw/master/plugins/metaplus.ks.js">Metaplus</a>
+            <a href="https://github.com/mooz/keysnail/raw/master/plugins/metaplus.ks.js">Metaplus</a>
         </td>
         <td>Make ESC, C-[ and any key behave as Meta</td>
         <td>
-            <a href="http://github.com/mooz">mooz</a>
+            <a href="https://github.com/mooz">mooz</a>
         </td>
     </tr>
     <tr>
         <td>
-            <img src="http://github.com/myuhe/KeySnail_Plugin/raw/master/Keydledo.png"/>
+            <img src="https://github.com/myuhe/KeySnail_Plugin/raw/master/Keydledo.png"/>
         </td>
         <td>
-            <a href="http://github.com/myuhe/KeySnail_Plugin/raw/master/Keydledo.ks.js">Keydledo</a>
+            <a href="https://github.com/myuhe/KeySnail_Plugin/raw/master/Keydledo.ks.js">Keydledo</a>
         </td>
         <td>Keydledo - Toodledo client</td>
         <td>
@@ -176,10 +176,10 @@ Right click on the plugin name and select **"Install this plugin"**.
     </tr>
     <tr>
         <td>
-            <img src="http://github.com/myuhe/KeySnail_Plugin/raw/master/Xbookmark.png"/>
+            <img src="https://github.com/myuhe/KeySnail_Plugin/raw/master/Xbookmark.png"/>
         </td>
         <td>
-            <a href="http://github.com/myuhe/KeySnail_Plugin/raw/master/Xbookmark.ks.js">Xbookmark</a>
+            <a href="https://github.com/myuhe/KeySnail_Plugin/raw/master/Xbookmark.ks.js">Xbookmark</a>
         </td>
         <td> integrate SBM tool. Google bookmarks delicious and more!!</td>
         <td>
@@ -188,62 +188,62 @@ Right click on the plugin name and select **"Install this plugin"**.
     </tr>
     <tr>
         <td>
-            <img src="http://github.com/mooz/keysnail/raw/master/plugins/icon/kungfloo.icon.png"/>
+            <img src="https://github.com/mooz/keysnail/raw/master/plugins/icon/kungfloo.icon.png"/>
         </td>
         <td>
-            <a href="http://github.com/mooz/keysnail/raw/master/plugins/kungfloo.ks.js">kungfloo</a>
+            <a href="https://github.com/mooz/keysnail/raw/master/plugins/kungfloo.ks.js">kungfloo</a>
         </td>
         <td>Manipulate <a href="http://wiki.github.com/to/tombloo/home_en">Tombloo</a> with keyboard. Reblog it quickly.</td>
         <td>
-            <a href="http://github.com/mooz">mooz</a>
+            <a href="https://github.com/mooz">mooz</a>
         </td>
     </tr>
     <tr>
         <td>
-            <img src="http://github.com/mooz/keysnail/raw/master/plugins/icon/dmacro.icon.png"/>
+            <img src="https://github.com/mooz/keysnail/raw/master/plugins/icon/dmacro.icon.png"/>
         </td>
         <td>
-            <a href="http://github.com/mooz/keysnail/raw/master/plugins/dmacro.ks.js">Dynamic Macro</a>
+            <a href="https://github.com/mooz/keysnail/raw/master/plugins/dmacro.ks.js">Dynamic Macro</a>
         </td>
         <td>Here comes <a href="http://www.pitecan.com/DynamicMacro/">Dynamic Macro</a>. Detect duplicated deeds. Repeat it easily.</td>
         <td>
-            <a href="http://github.com/mooz">mooz</a>
+            <a href="https://github.com/mooz">mooz</a>
         </td>
     </tr>
     <tr>
         <td>
-            <img src="http://github.com/mooz/keysnail/raw/master/plugins/icon/kkk.icon.png"/>
+            <img src="https://github.com/mooz/keysnail/raw/master/plugins/icon/kkk.icon.png"/>
         </td>
         <td>
-            <a href="http://github.com/mooz/keysnail/raw/master/plugins/kkk.ks.js">KKK</a>
+            <a href="https://github.com/mooz/keysnail/raw/master/plugins/kkk.ks.js">KKK</a>
         </td>
         <td>Kill keydown and keyup event on certain sites.</td>
         <td>
-            <a href="http://github.com/mooz">mooz</a>
+            <a href="https://github.com/mooz">mooz</a>
         </td>
     </tr>
     <tr>
         <td>
-            <img src="http://github.com/mooz/keysnail/raw/master/plugins/icon/dark-theme.icon.png"/>
+            <img src="https://github.com/mooz/keysnail/raw/master/plugins/icon/dark-theme.icon.png"/>
         </td>
         <td>
-            <a href="http://github.com/mooz/keysnail/raw/master/plugins/_dark-theme.ks.js">Dark Theme for KeySnail</a>
+            <a href="https://github.com/mooz/keysnail/raw/master/plugins/_dark-theme.ks.js">Dark Theme for KeySnail</a>
         </td>
         <td>Dark Theme for KeySnail.</td>
         <td>
-            <a href="http://github.com/mooz">mooz</a>
+            <a href="https://github.com/mooz">mooz</a>
         </td>
     </tr>
     <tr>
         <td>
-            <img src="http://github.com/mooz/keysnail/raw/master/plugins/icon/set-mac.icon.png"/>
+            <img src="https://github.com/mooz/keysnail/raw/master/plugins/icon/set-mac.icon.png"/>
         </td>
         <td>
-            <a href="http://github.com/mooz/keysnail/raw/master/plugins/set-mac.ks.js">Set Mac</a>
+            <a href="https://github.com/mooz/keysnail/raw/master/plugins/set-mac.ks.js">Set Mac</a>
         </td>
         <td>Set mark with Ctrl-Space in Mac.</td>
         <td>
-            <a href="http://github.com/mooz">mooz</a>
+            <a href="https://github.com/mooz">mooz</a>
         </td>
     </tr>
 </table>
@@ -252,13 +252,13 @@ h2. Want more plugins?
 
 There are plugin repositories in the github.
 
-* "mooz's plugin repository":http://github.com/mooz/keysnail/tree/master/plugins/
+* "mooz's plugin repository":https://github.com/mooz/keysnail/tree/master/plugins/
 ** github helper, Twitter client, Clipboard observer, et al.
-* "gongo's plugin repository":http://github.com/gongo/keysnail_plugin
+* "gongo's plugin repository":https://github.com/gongo/keysnail_plugin
 ** Excite Translation client, Weather Information Client, et al.
-* "myuhe's plugin repository":http://github.com/myuhe/KeySnail_Plugin
+* "myuhe's plugin repository":https://github.com/myuhe/KeySnail_Plugin
 ** Original author of HoK.
-* "tkosaka's plugin repository":http://github.com/tkosaka/keysnail-plugin
+* "tkosaka's plugin repository":https://github.com/tkosaka/keysnail-plugin
 ** nicontroller.ks.js
 
 If you wrote plugins, please inform me and I will insert the link to this page.
@@ -267,6 +267,6 @@ h2. github helper
 
 By installing github helper plugin, you can install KeySnail plugin **easily** from github. Right click the link below and select **'Install this plugin'**.
 
-"Right click and select 'Install this plugin'":http://github.com/mooz/keysnail/raw/master/plugins/github-plugin.ks.js
+"Right click and select 'Install this plugin'":https://github.com/mooz/keysnail/raw/master/plugins/github-plugin.ks.js
 
-!http://github.com/mooz/keysnail/raw/master/wiki/image/7-dialogwillappear.png(Dialog will appear)!
+!https://github.com/mooz/keysnail/raw/master/wiki/image/7-dialogwillappear.png(Dialog will appear)!
