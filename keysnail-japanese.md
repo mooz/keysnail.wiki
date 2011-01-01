@@ -1,12 +1,12 @@
-+ [トップ](/keysnail-japanese/)
-+ [使い方](/keysnail-how-to-japanese/)
-+ [Tips](/tips-japanese/)
-+ [カスタマイズ](/customizing-japanese/)
-+ [フック](/hook-japanese/)
-+ [プラグインを入手](/plugin/)
-+ [プラグインを書く](/writing-plugins-japanese/)
++ [トップ](http://wiki.github.com/mooz/keysnail/keysnail-japanese/)
++ [使い方](http://wiki.github.com/mooz/keysnail/keysnail-how-to-japanese/)
++ [Tips](http://wiki.github.com/mooz/keysnail/tips-japanese/)
++ [カスタマイズ](http://wiki.github.com/mooz/keysnail/customizing-japanese/)
++ [フック](http://wiki.github.com/mooz/keysnail/hook-japanese/)
++ [プラグインを入手](http://wiki.github.com/mooz/keysnail/plugin/)
++ [プラグインを書く](http://wiki.github.com/mooz/keysnail/writing-plugins-japanese/)
 
-[[https://github.com/mooz/keysnail/raw/master/logo.png|align=center]]
+[[https://github.com/mooz/keysnail/raw/master/logo.png|align]]
 
 __For Vim users, there is Vimperator. For Emacs users, there is KeySnail.__
 
@@ -32,7 +32,7 @@ __For Vim users, there is Vimperator. For Emacs users, there is KeySnail.__
 
 コマンドラインからインストールを行いたい場合は、次のようにすれば良いでしょう。
 
-    $ wget http://github.com/mooz/keysnail/raw/master/keysnail.xpi
+    $ wget https://github.com/mooz/keysnail/raw/master/keysnail.xpi
     $ firefox keysnail.xpi
 
 ## News
@@ -93,7 +93,7 @@ __[プラグインを探す](https://wiki.github.com/mooz/keysnail/plugin)__
 
 Firefox 拡張機能の開発者や、 userChrome.js に精通した方ならば、 KeySnail プラグインを書くのはとっても簡単です。
 
-プラグインの書き方は [プラグインを書く](/writing-plugins-japanese/) を参照して下さい。 KeySnail の用意する豊富な API を使って、プラグインを書いてみましょう。
+プラグインの書き方は [プラグインを書く](http://wiki.github.com/mooz/keysnail/writing-plugins-japanese/) を参照して下さい。 KeySnail の用意する豊富な API を使って、プラグインを書いてみましょう。
 
 ## 使い方
 
