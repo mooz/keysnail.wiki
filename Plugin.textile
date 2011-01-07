@@ -246,6 +246,18 @@ Right click on the plugin name and select **"Install this plugin"**.
             <a href="https://github.com/mooz">mooz</a>
         </td>
     </tr>
+    <tr>
+      <td>
+        <img src="https://github.com/mooz/keysnail/raw/master/plugins/icon/noscript-cooperation.icon.png"/>
+      </td>
+      <td>
+        <a href="https://github.com/mooz/keysnail/raw/master/plugins/noscript-cooperation.ks.js">NoScript Cooperation</a>
+      </td>
+      <td>Manipulate NoScript with KeySnail</td>
+      <td>
+        <a href="http://mooz.github.com/">mooz</a>
+      </td>
+    </tr>
 </table>
 
 h2. Want more plugins?
