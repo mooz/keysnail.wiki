@@ -13,7 +13,7 @@
 
 h2. Install
 
-<p><b>Right click</b> on the following link and select @Save Link As...@. Note that <b>you can't download the xpi file by left clicking.</b></p>
+<p>Download @keysnail.xpi@ from the link below.</p>
 
 <table>
     <tr>
@@ -26,7 +26,7 @@ h2. Install
     </tr>
 </table>
 
-<p>After that, drag keysnail.xpi and drop it to the Firefox. Then you can install the KeySnail following instructions.</p>
+<p>After that, drag keysnail.xpi and drop it to the Firefox or Thunderbird. Then you can install the KeySnail following instructions.</p>
 
 <p>Or from the command line,</p>
 
