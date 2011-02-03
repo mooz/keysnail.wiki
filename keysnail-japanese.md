@@ -12,10 +12,10 @@ __For Vim users, there is Vimperator. For Emacs users, there is KeySnail.__
 
 ## インストール
 
-以下のリンクを__右クリック__後 `名前をつけてリンク先を保存` を選択して下さい。__左クリックでは DL が行えません！__
-(KeySnail インストール後であれば、プラグインを使い左クリックで DL を可能とすることができます。その方法は[コチラ](http://d.hatena.ne.jp/mooz/20091103/p1)を参照してください。)
+以下のリンクより，お使いの環境に応じた `keysnail.xpi` ファイルをダウンロードして下さい。
 
 <table>
+    <tr><th>Firefox</th><th>Thunderbird</th></tr>
     <tr>
         <td>
             <a href="https://github.com/mooz/keysnail/raw/master/keysnail.xpi"
@@ -28,7 +28,7 @@ __For Vim users, there is Vimperator. For Emacs users, there is KeySnail.__
     </tr>
 </table>
 
-ダウンロードした keysnail.xpi を Firefox へドラッグアンドドロップすれば、インストールが行えます。
+ダウンロードした `keysnail.xpi` を Firefox / Thunderbird へドラッグアンドドロップすれば、インストールが行えます。
 
 コマンドラインからインストールを行いたい場合は、次のようにすれば良いでしょう。
 
