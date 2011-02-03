@@ -11,7 +11,7 @@
 
 <p style="text-align:right;font-size:110%;font-weight:bold;font-style:italic;">For Vim users, there is Vimperator. For Emacs users, there is KeySnail.</p>
 
-h2. Install
+h2. Installation
 
 <p>Download @keysnail.xpi@ from the link below.</p>
 
