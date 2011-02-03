@@ -12,7 +12,7 @@ __For Vim users, there is Vimperator. For Emacs users, there is KeySnail.__
 
 ## インストール
 
-以下のリンクより，お使いの環境に応じた `keysnail.xpi` ファイルをダウンロードして下さい。
+以下のリンクより，お使いの環境に対応した `keysnail.xpi` ファイルをダウンロードして下さい。
 
 <table>
     <tr><th>Firefox</th><th>Thunderbird</th></tr>
