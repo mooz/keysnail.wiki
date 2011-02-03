@@ -236,7 +236,7 @@ Right click on the plugin name and select **"Install this plugin"**.
     </tr>
     <tr>
         <td>
-            <img src="https://github.com/mooz/keysnail/raw/master/plugins/icon/set-mac.icon.png"/>
+            <img src="https://github.com/mooz/keysnail/raw/master/skin/classic/keysnail/script.png"/>
         </td>
         <td>
             <a href="https://github.com/mooz/keysnail/raw/master/plugins/set-mac.ks.js">Set Mac</a>
@@ -248,7 +248,7 @@ Right click on the plugin name and select **"Install this plugin"**.
     </tr>
     <tr>
       <td>
-        <img src="https://github.com/mooz/keysnail/raw/master/plugins/icon/noscript-cooperation.icon.png"/>
+        <img src="https://github.com/mooz/keysnail/raw/master/skin/classic/keysnail/script.png"/>
       </td>
       <td>
         <a href="https://github.com/mooz/keysnail/raw/master/plugins/noscript-cooperation.ks.js">NoScript Cooperation</a>
