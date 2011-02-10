@@ -98,10 +98,10 @@ KeySnail がコントロールキー、メタキーと解釈するキーはデ�
 
 これらの関数は元々次のような定義となっています。
 
-key.isControlKey = function (aEvent) {
+<pre>key.isControlKey = function (aEvent) {
     return aEvent.ctrlKey || aEvent.commandKey;
 };
 
 key.isMetaKey = function (aEvent) {
     return aEvent.altKey || aEvent.metaKey;
-};
+};</pre>
