@@ -98,14 +98,10 @@ KeySnail がコントロールキー、メタキーと解釈するキーはデ�
 
 これらの関数は元々次のような定義となっています。
 
-<script src="http://gist.github.com/160290.js"></script>
+key.isControlKey = function (aEvent) {
+    return aEvent.ctrlKey || aEvent.commandKey;
+};
 
-<script type="text/javascript" src="http://i.yimg.jp/images/analytics/js/ywa.js"></script>
-<script type="text/javascript">
-var YWATracker = YWA.getTracker("1000175150938");
-YWATracker.addExcludeProtocol("file:");
-YWATracker.submit();
-</script>
-<noscript>
-<div><img src="http://by.analytics.yahoo.co.jp/p.pl?a=1000175150938&amp;js=no" width="1" height="1" alt="" /></div>
-</noscript>
+key.isMetaKey = function (aEvent) {
+    return aEvent.altKey || aEvent.metaKey;
+};
