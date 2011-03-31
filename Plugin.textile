@@ -263,11 +263,11 @@ Right click on the plugin name and select **"Install this plugin"**.
         <img src="https://github.com/mooz/keysnail/raw/master/skin/classic/keysnail/script.png"/>
       </td>
       <td>
-        <a href="https://github.com/mooz/keysnail/raw/master/plugins/noscript-cooperation.ks.js">NoScript Cooperation</a>
+        <a href="http://github.com/gifnksm/TabSnail/raw/master/tabsnail.ks.js">TabSnail</a>
       </td>
-      <td>Manipulate NoScript with KeySnail</td>
+      <td>Manipulate Tree Style Tab with KeySnail</td>
       <td>
-        <a href="http://mooz.github.com/">mooz</a>
+        <a href="http://d.hatena.ne.jp/gifnksm/">gifnksm</a>
       </td>
     </tr>
 <tr>
@@ -275,11 +275,11 @@ Right click on the plugin name and select **"Install this plugin"**.
         <img src="https://github.com/mooz/keysnail/raw/master/skin/classic/keysnail/script.png"/>
       </td>
       <td>
-        <a href="https://github.com/mooz/keysnail/raw/master/plugins/noscript-cooperation.ks.js">NoScript Cooperation</a>
+        <a href="http://github.com/shiba-yu36/keysnail-plugin/blob/master/tabgroup-elscreenlike.ks.js">tabgroup-elscreenlike</a>
       </td>
-      <td>Manipulate NoScript with KeySnail</td>
+      <td>Manipulate TabGroups Manager with KeySnail</td>
       <td>
-        <a href="http://mooz.github.com/">mooz</a>
+        <a href="http://d.hatena.ne.jp/shiba_yu36/">shiba_yu36</a>
       </td>
     </tr>
 <tr>
@@ -287,11 +287,11 @@ Right click on the plugin name and select **"Install this plugin"**.
         <img src="https://github.com/mooz/keysnail/raw/master/skin/classic/keysnail/script.png"/>
       </td>
       <td>
-        <a href="https://github.com/mooz/keysnail/raw/master/plugins/noscript-cooperation.ks.js">NoScript Cooperation</a>
+        <a href="https://github.com/satoudosu/KeySnail_Plugin/raw/master/dlbsnail.ks.js">dlbsnail</a>
       </td>
-      <td>Manipulate NoScript with KeySnail</td>
+      <td>Manipulate Download Statusbar with KeySnail</td>
       <td>
-        <a href="http://mooz.github.com/">mooz</a>
+        <a href="http://d.hatena.ne.jp/satoudosu/">satoudosu</a>
       </td>
     </tr>
 <tr>
@@ -299,11 +299,11 @@ Right click on the plugin name and select **"Install this plugin"**.
         <img src="https://github.com/mooz/keysnail/raw/master/skin/classic/keysnail/script.png"/>
       </td>
       <td>
-        <a href="https://github.com/mooz/keysnail/raw/master/plugins/noscript-cooperation.ks.js">NoScript Cooperation</a>
+        <a href="https://github.com/azu/KeySnail-Plugins/raw/master/JSReference/js-referrence.ks.js">JSReference</a>
       </td>
-      <td>Manipulate NoScript with KeySnail</td>
+      <td>Consult a JS Reference</td>
       <td>
-        <a href="http://mooz.github.com/">mooz</a>
+        <a href="https://github.com/azu">azu</a>
       </td>
     </tr>
 <tr>
@@ -311,13 +311,26 @@ Right click on the plugin name and select **"Install this plugin"**.
         <img src="https://github.com/mooz/keysnail/raw/master/skin/classic/keysnail/script.png"/>
       </td>
       <td>
-        <a href="https://github.com/mooz/keysnail/raw/master/plugins/noscript-cooperation.ks.js">NoScript Cooperation</a>
+        <a href="https://gist.github.com/raw/895953/39ecd3ea2dfb38c7320a21d9571113cfc6fc360b/history.ks.js">History from KeySnail</a>
       </td>
-      <td>Manipulate NoScript with KeySnail</td>
+      <td>Increment history data</td>
       <td>
-        <a href="http://mooz.github.com/">mooz</a>
+        <a href="http://sites.google.com/site/958site/">958</a>
       </td>
     </tr>
+<tr>
+      <td>
+        <img src="https://github.com/mooz/keysnail/raw/master/skin/classic/keysnail/script.png"/>
+      </td>
+      <td>
+        <a href="https://gist.github.com/raw/895703/2906607fd3f88f043ba5447b01097ed82bb8c382/RILnail.ks.js">RILnail</a>
+      </td>
+      <td>Manipulate Read It Later with KeySnail</td>
+      <td>
+        <a href="http://sites.google.com/site/958site/">958</a>
+      </td>
+    </tr>
+
 </table>
 
 h2. Want more plugins?
