@@ -313,7 +313,7 @@ Right click on the plugin name and select **"Install this plugin"**.
       <td>
         <a href="https://gist.github.com/raw/895953/39ecd3ea2dfb38c7320a21d9571113cfc6fc360b/history.ks.js">History from KeySnail</a>
       </td>
-      <td>Increment history data</td>
+      <td>Search history incremental</td>
       <td>
         <a href="http://sites.google.com/site/958site/">958</a>
       </td>
