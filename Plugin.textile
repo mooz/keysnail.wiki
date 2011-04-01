@@ -275,7 +275,7 @@ Right click on the plugin name and select **"Install this plugin"**.
         <img src="https://github.com/mooz/keysnail/raw/master/skin/classic/keysnail/script.png"/>
       </td>
       <td>
-        <a href="http://github.com/shiba-yu36/keysnail-plugin/blob/master/tabgroup-elscreenlike.ks.js">tabgroup-elscreenlike</a>
+        <a href="https://github.com/shiba-yu36/keysnail-plugin/raw/master/tabgroup-elscreenlike.ks.js</a>
       </td>
       <td>Manipulate TabGroups Manager with KeySnail</td>
       <td>
@@ -296,7 +296,7 @@ Right click on the plugin name and select **"Install this plugin"**.
     </tr>
 <tr>
       <td>
-        <img src="https://github.com/mooz/keysnail/raw/master/skin/classic/keysnail/script.png"/>
+        <img src="https://github.com/azu/KeySnail-Plugins/raw/master/JSReference/MyIcon.png"/>
       </td>
       <td>
         <a href="https://github.com/azu/KeySnail-Plugins/raw/master/JSReference/js-referrence.ks.js">JSReference</a>
@@ -311,7 +311,7 @@ Right click on the plugin name and select **"Install this plugin"**.
         <img src="https://github.com/mooz/keysnail/raw/master/skin/classic/keysnail/script.png"/>
       </td>
       <td>
-        <a href="https://gist.github.com/raw/895953/39ecd3ea2dfb38c7320a21d9571113cfc6fc360b/history.ks.js">History from KeySnail</a>
+        <a href="https://gist.github.com/raw/895953/history.ks.js">History from KeySnail</a>
       </td>
       <td>Search history incremental</td>
       <td>
@@ -323,7 +323,7 @@ Right click on the plugin name and select **"Install this plugin"**.
         <img src="https://github.com/mooz/keysnail/raw/master/skin/classic/keysnail/script.png"/>
       </td>
       <td>
-        <a href="https://gist.github.com/raw/895703/2906607fd3f88f043ba5447b01097ed82bb8c382/RILnail.ks.js">RILnail</a>
+        <a href="https://gist.github.com/raw/895703/RILnail.ks.js">RILnail</a>
       </td>
       <td>Manipulate Read It Later with KeySnail</td>
       <td>
