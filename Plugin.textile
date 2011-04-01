@@ -296,7 +296,7 @@ Right click on the plugin name and select **"Install this plugin"**.
     </tr>
 <tr>
       <td>
-        <img src="https://github.com/azu/KeySnail-Plugins/raw/master/JSReference/MyIcon.png"/>
+        <img src="https://github.com/azu/KeySnail-Plugins/raw/master/JSReference/MyIcon.png" width="32"/>
       </td>
       <td>
         <a href="https://github.com/azu/KeySnail-Plugins/raw/master/JSReference/js-referrence.ks.js">JSReference</a>
