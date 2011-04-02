@@ -366,3 +366,5 @@ underscore.jsについて
 userCSSを扱うstyle.toggle, style.register, style.unregisterについて。
 * "LDRize が便利過ぎて KeySnail が邪魔臭いとお嘆きのあなたに - mooz deceives you":http://d.hatena.ne.jp/mooz/20091109/p1
 サイト別でキーバインドを設定するsite-local-keymapについて
+* "mozIJSSubScriptLoader で読み込まれたスクリプト (KeySnail, Vimperator プラグイン等) を Venkman でデバッグ - mooz deceives you":http://d.hatena.ne.jp/mooz/20100409/p1
+Venkmanを使ってのプラグインデバッグ
