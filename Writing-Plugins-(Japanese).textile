@@ -364,4 +364,5 @@ shell.add の解説
 underscore.jsについて
 * "style モジュールを使って userCSS を適用 - mooz deceives you":http://d.hatena.ne.jp/mooz/20091215/p1
 userCSSを扱うstyle.toggle, style.register, style.unregisterについて。
-
+* "LDRize が便利過ぎて KeySnail が邪魔臭いとお嘆きのあなたに - mooz deceives you":http://d.hatena.ne.jp/mooz/20091109/p1
+サイト別でキーバインドを設定するsite-local-keymapについて
