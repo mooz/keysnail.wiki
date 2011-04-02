@@ -349,12 +349,19 @@ CDATA セクションに、プラグインのヘルプを Wiki 記法ライク�
     - mailtoとhttp、httpsスキームのURLはリンクになります
 </pre>
 
-<script type="text/javascript" src="http://i.yimg.jp/images/analytics/js/ywa.js"></script>
-<script type="text/javascript">
-var YWATracker = YWA.getTracker("1000175150938");
-YWATracker.addExcludeProtocol("file:");
-YWATracker.submit();
-</script>
-<noscript>
-<div><img src="http://by.analytics.yahoo.co.jp/p.pl?a=1000175150938&amp;js=no" width="1" height="1" alt="" /></div>
-</noscript>
+h2. プラグイン開発の参考リンク
+* "prompt.selector を使おう　～はてなブックマーク拡張と KeySnail の連携～ - mooz deceives you":http://d.hatena.ne.jp/mooz/20091004/p1
+prompt.selectorの解説
+* "Emacs ユーザにおすすめのアドオン KeySnail - mooz deceives you":http://d.hatena.ne.jp/mooz/20090921/p1
+prompt.read と prompt.selectorについて
+* "食堂はじめました - きすねた(ん) - keysnailグループ":http://keysnail.g.hatena.ne.jp/mooz/20100220/1267328272
+persist.preserve(aObj, aName) と persist.restore(aName) 、hook API
+* "KeySnail 0.5.2 をリリースしました - mooz deceives you":http://d.hatena.ne.jp/mooz/20090810/p1
+userscript.require() と userscript.addLoadPath()、pref.js(about:config)の操作するutil.setPrefs()
+* "shell.add を使いコマンドを追加するために - きすねた(ん) - keysnailグループ":http://keysnail.g.hatena.ne.jp/mooz/20100316/1268758474
+shell.add の解説
+* "KeySnail 1.8.5 - 相対パス指定, underscore.js, 補完強化 - きすねた(ん) - keysnailグループ":http://keysnail.g.hatena.ne.jp/mooz/20110321/1300729753
+underscore.jsについて
+* "style モジュールを使って userCSS を適用 - mooz deceives you":http://d.hatena.ne.jp/mooz/20091215/p1
+userCSSを扱うstyle.toggle, style.register, style.unregisterについて。
+
