@@ -355,7 +355,7 @@ prompt.selectorの解説
 * "Emacs ユーザにおすすめのアドオン KeySnail - mooz deceives you":http://d.hatena.ne.jp/mooz/20090921/p1
 prompt.read と prompt.selectorについて
 * "食堂はじめました - きすねた(ん) - keysnailグループ":http://keysnail.g.hatena.ne.jp/mooz/20100220/1267328272
-persist.preserve(aObj, aName) と persist.restore(aName) 、hook API
+データの読み書きするpersist.preserve(aObj, aName) と persist.restore(aName) 、hook API
 * "KeySnail 0.5.2 をリリースしました - mooz deceives you":http://d.hatena.ne.jp/mooz/20090810/p1
 userscript.require() と userscript.addLoadPath()、pref.js(about:config)の操作するutil.setPrefs()
 * "shell.add を使いコマンドを追加するために - きすねた(ん) - keysnailグループ":http://keysnail.g.hatena.ne.jp/mooz/20100316/1268758474
