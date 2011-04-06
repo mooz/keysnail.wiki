@@ -284,7 +284,7 @@ Right click on the plugin name and select **"Install this plugin"**.
     </tr>
 <tr>
       <td>
-        <img src="https://github.com/mooz/keysnail/raw/master/skin/classic/keysnail/script.png"/>
+        <img src="https://github.com/satoudosu/KeySnail_Plugin/raw/master/dlbsnail.png" width="32"/>
       </td>
       <td>
         <a href="https://github.com/satoudosu/KeySnail_Plugin/raw/master/dlbsnail.ks.js">dlbsnail</a>
@@ -308,7 +308,7 @@ Right click on the plugin name and select **"Install this plugin"**.
     </tr>
 <tr>
       <td>
-        <img src="https://github.com/mooz/keysnail/raw/master/skin/classic/keysnail/script.png"/>
+        <img src="https://sites.google.com/site/958site/Home/files/history.ks.png"/>
       </td>
       <td>
         <a href="https://gist.github.com/raw/895953/history.ks.js">History from KeySnail</a>
@@ -320,7 +320,7 @@ Right click on the plugin name and select **"Install this plugin"**.
     </tr>
 <tr>
       <td>
-        <img src="https://github.com/mooz/keysnail/raw/master/skin/classic/keysnail/script.png"/>
+        <img src="https://sites.google.com/site/958site/Home/files/RILnail.ks.png"/>
       </td>
       <td>
         <a href="https://gist.github.com/raw/895703/RILnail.ks.js">RILnail</a>
@@ -330,7 +330,18 @@ Right click on the plugin name and select **"Install this plugin"**.
         <a href="http://sites.google.com/site/958site/">958</a>
       </td>
     </tr>
-
+    <tr>
+      <td>
+        <img src="https://sites.google.com/site/958site/Home/files/find.ks.png"/>
+      </td>
+      <td>
+        <a href="https://gist.github.com/raw/905297/find.ks.js">Find</a>
+      </td>
+      <td>Find from KeySnail</td>
+      <td>
+        <a href="">958</a>
+      </td>
+    </tr>
 </table>
 
 h2. Want more plugins?
