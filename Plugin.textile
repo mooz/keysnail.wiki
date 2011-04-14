@@ -342,6 +342,18 @@ Right click on the plugin name and select **"Install this plugin"**.
         <a href="">958</a>
       </td>
     </tr>
+    <tr>
+      <td>
+        <img src="https://sites.google.com/site/958site/Home/files/LDRCnail.ks.png"/>
+      </td>
+      <td>
+        <a href="https://gist.github.com/raw/917255/ldrc.ks.js">LDRCnail</a>
+      </td>
+      <td>Cooperates with LDRize and Minibuffer.</td>
+      <td>
+        <a href="">958</a>
+      </td>
+    </tr>
 </table>
 
 h2. Want more plugins?
