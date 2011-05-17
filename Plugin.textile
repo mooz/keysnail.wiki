@@ -327,7 +327,7 @@ Right click on the plugin name and select **"Install this plugin"**.
       </td>
       <td>Manipulate Read It Later with KeySnail</td>
       <td>
-        <a href="http://sites.google.com/site/958site/">958</a>
+        <a href="https://github.com/958">958</a>
       </td>
     </tr>
     <tr>
@@ -339,7 +339,7 @@ Right click on the plugin name and select **"Install this plugin"**.
       </td>
       <td>Find from KeySnail</td>
       <td>
-        <a href="">958</a>
+        <a href="https://github.com/958">958</a>
       </td>
     </tr>
     <tr>
@@ -351,9 +351,141 @@ Right click on the plugin name and select **"Install this plugin"**.
       </td>
       <td>Cooperates with LDRize and Minibuffer.</td>
       <td>
-        <a href="">958</a>
+        <a href="https://github.com/958">958</a>
       </td>
     </tr>
+    <tr>
+      <td>
+        <img src="http://github.com/basyura/content-focus/raw/master/icon.png" width="32"/>
+      </td>
+      <td>
+        <a href="https://github.com/basyura/content-focus/raw/master/content_focus.ks.js">content focus</a>
+      </td>
+      <td>focus to content with onload event</td>
+      <td>
+        <a href="https://github.com/basyura">basyura</a>
+      </td>
+    </tr>
+    <tr>
+      <td>
+        <img src="https://github.com/azu/KeySnail-Plugins/raw/master/LinkDownloads/MyIcon.png" width="32"/>
+      </td>
+      <td>
+        <a href="https://github.com/azu/KeySnail-Plugins/raw/master/LinkDownloads/link-downloads.ks.js">LinkDownloads</a>
+      </td>
+      <td>Download from links.</td>
+      <td>
+        <a href="https://github.com/azu">azu</a>
+      </td>
+    </tr>
+    <tr>
+      <td>
+        <img src="https://github.com/azu/KeySnail-Plugins/raw/master/displayLastModified/MyIcon.png" width="32">
+      </td>
+      <td>
+        <a href="https://github.com/azu/KeySnail-Plugins/raw/master/displayLastModified/displayLastModified.ks.js">displayLastModified</a>
+      </td>
+      <td>Diplay the last modified date</td>
+      <td>
+        <a href="https://github.com/azu">azu</a>
+      </td>
+    </tr>
+    <tr>
+      <td>
+        <img src="https://github.com/mooz/keysnail/raw/master/skin/classic/keysnail/script.png"/>
+      </td>
+      <td>
+        <a href="https://github.com/maeda-/Heaven-s-Door/raw/master/scala-doc.ks.js">Heavens Door for Scala</a>
+      </td>
+      <td>Search ScalaDoc and open the code with editor</td>
+      <td>
+        <a href="https://github.com/maeda-">maeda-</a>
+      </td>
+    </tr>
+    <tr>
+      <td>
+        <img src="https://github.com/mooz/keysnail/raw/master/skin/classic/keysnail/script.png"/>
+      </td>
+      <td>
+        <a href="https://github.com/maeda-/Heaven-s-Door/raw/master/dotnet-doc.ks.js">Heavens Door for .NET</a>
+      </td>
+      <td>Search .NET document and open the code with editor</td>
+      <td>
+        <a href="https://github.com/maeda-">maeda-</a>
+      </td>
+    </tr>
+    <tr>
+      <td>
+        <img src="https://github.com/mooz/keysnail/raw/master/skin/classic/keysnail/script.png"/>
+      </td>
+      <td>
+        <a href="https://github.com/maeda-/Heaven-s-Door/raw/master/java-doc.ks.js">Heavens Door for Java</a>
+      </td>
+      <td>Search JavaDoc and open the code with editor</td>
+      <td>
+        <a href="https://github.com/maeda-">maeda-</a>
+      </td>
+    </tr>
+    <tr>
+      <td>
+        <img src="https://github.com/mooz/keysnail/raw/master/skin/classic/keysnail/script.png"/>
+      </td>
+      <td>
+        <a href="https://gist.github.com/raw/945710/f77c25adf539ba5685e91f158b14fc8aa1f7d3a7/refcontrol.ks.js">refcontrol</a>
+      </td>
+      <td>control referrer</td>
+      <td>
+        <a href="https://github.com/958">958</a>
+      </td>
+    </tr>
+    <tr>
+      <td>
+        <img src="https://github.com/mooz/keysnail/raw/master/skin/classic/keysnail/script.png"/>
+      </td>
+      <td>
+        <a href="https://gist.github.com/raw/945713/78a1ed048aa5c2c38b1e13c3a9407981e14d6961/firebug.ks.js">Firebugnail</a>
+      </td>
+      <td>Manipulate Firebug with KeySnail</td>
+      <td>
+        <a href="https://github.com/958">958</a>
+      </td>
+    <tr>
+      <td>
+        <img src="https://github.com/mooz/keysnail/raw/master/skin/classic/keysnail/script.png"/>
+      </td>
+      <td>
+        <a href="https://gist.github.com/raw/945715/b61b05ad7bab5a47e6b062158a542ae9ce00fd50/div_scroller.ks.js">Div Scroller</a>
+      </td>
+      <td>scroll to the div element</td>
+      <td>
+        <a href="https://github.com/958">958</a>
+      </td>
+    </tr>
+    <tr>
+      <td>
+        <img src="https://github.com/mooz/keysnail/raw/master/skin/classic/keysnail/script.png"/>
+      </td>
+      <td>
+        <a href="https://gist.github.com/raw/945732/853774bdb8ddc9a37e1c1d58fffb45b8aaa95cee/gwhistory.ks.js">Google Web History from KeySnail</a>
+      </td>
+      <td>Google Web History from KeySnail</td>
+      <td>
+        <a href="https://github.com/958">958</a>
+      </td>
+    </tr>
+    <tr>
+      <td>
+        <img src="https://sites.google.com/site/958site/Home/files/google-tasks.ks.png"/>
+      </td>
+      <td>
+        <a href="https://gist.github.com/raw/970125/cdb565dc9beab8840bb184f9f02bc2b93dc63b00/google-tasks.ks.js">Google Tasks</a>
+      </td>
+      <td>Google Tasks from KeySnail</td>
+      <td>
+        <a href="https://github.com/958">958</a>
+      </td>
+    </tr>
+    
 </table>
 
 h2. Want more plugins?
