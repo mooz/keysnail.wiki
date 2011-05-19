@@ -431,7 +431,7 @@ Right click on the plugin name and select **"Install this plugin"**.
         <img src="https://github.com/mooz/keysnail/raw/master/skin/classic/keysnail/script.png"/>
       </td>
       <td>
-        <a href="https://gist.github.com/raw/945710/f77c25adf539ba5685e91f158b14fc8aa1f7d3a7/refcontrol.ks.js">refcontrol</a>
+        <a href="https://gist.github.com/raw/945710/refcontrol.ks.js">refcontrol</a>
       </td>
       <td>control referrer</td>
       <td>
@@ -443,7 +443,7 @@ Right click on the plugin name and select **"Install this plugin"**.
         <img src="https://github.com/mooz/keysnail/raw/master/skin/classic/keysnail/script.png"/>
       </td>
       <td>
-        <a href="https://gist.github.com/raw/945713/78a1ed048aa5c2c38b1e13c3a9407981e14d6961/firebug.ks.js">Firebugnail</a>
+        <a href="https://gist.github.com/raw/945713/firebug.ks.js">Firebugnail</a>
       </td>
       <td>Manipulate Firebug with KeySnail</td>
       <td>
@@ -454,7 +454,7 @@ Right click on the plugin name and select **"Install this plugin"**.
         <img src="https://github.com/mooz/keysnail/raw/master/skin/classic/keysnail/script.png"/>
       </td>
       <td>
-        <a href="https://gist.github.com/raw/945715/b61b05ad7bab5a47e6b062158a542ae9ce00fd50/div_scroller.ks.js">Div Scroller</a>
+        <a href="https://gist.github.com/raw/945715/div_scroller.ks.js">Div Scroller</a>
       </td>
       <td>scroll to the div element</td>
       <td>
@@ -466,7 +466,7 @@ Right click on the plugin name and select **"Install this plugin"**.
         <img src="https://github.com/mooz/keysnail/raw/master/skin/classic/keysnail/script.png"/>
       </td>
       <td>
-        <a href="https://gist.github.com/raw/945732/853774bdb8ddc9a37e1c1d58fffb45b8aaa95cee/gwhistory.ks.js">Google Web History from KeySnail</a>
+        <a href="https://gist.github.com/raw/945732/gwhistory.ks.js">Google Web History from KeySnail</a>
       </td>
       <td>Google Web History from KeySnail</td>
       <td>
@@ -478,7 +478,7 @@ Right click on the plugin name and select **"Install this plugin"**.
         <img src="https://sites.google.com/site/958site/Home/files/google-tasks.ks.png"/>
       </td>
       <td>
-        <a href="https://gist.github.com/raw/970125/cdb565dc9beab8840bb184f9f02bc2b93dc63b00/google-tasks.ks.js">Google Tasks</a>
+        <a href="https://gist.github.com/raw/970125/google-tasks.ks.js">Google Tasks</a>
       </td>
       <td>Google Tasks from KeySnail</td>
       <td>
