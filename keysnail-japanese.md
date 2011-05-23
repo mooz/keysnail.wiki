@@ -37,7 +37,7 @@ __For Vim users, there is Vimperator. For Emacs users, there is KeySnail.__
 
 ## News
 
-+ [KeySnail グループが誕生しました。ぜひご参加ください。](/http://keysnail.g.hatena.ne.jp//)
++ [KeySnail グループが誕生しました。ぜひご参加ください。](http://keysnail.g.hatena.ne.jp/)
 + [各種アナウンスや Tips の紹介などはこちらにて行っていきます。](http://keysnail.g.hatena.ne.jp/mooz/)
 
 ## これは何？
