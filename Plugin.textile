@@ -499,7 +499,7 @@ Right click on the plugin name and select **"Install this plugin"**.
     </tr>
     <tr>
       <td>
-        <img src="https://raw.github.com/10sr/keysnail-plugin/master/shiitake.png"/>
+        <img src="https://raw.github.com/10sr/keysnail-plugin/master/shiitake.png" width="32" height="32"/>
       </td>
       <td>
         <a href="https://raw.github.com/10sr/keysnail-plugin/master/shiitake.ks.js">Shiitake stop</a>
