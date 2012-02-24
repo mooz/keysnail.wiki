@@ -494,7 +494,7 @@ Right click on the plugin name and select **"Install this plugin"**.
       </td>
       <td>Go up to https://github.com/mooz/keysnail/wiki or https://github.com</td>
       <td>
-        <a href="https://10sr.jottit.com">10sr</a>
+        <a href="https://github.com/10sr">10sr</a>
       </td>
     </tr>
     <tr>
@@ -504,9 +504,21 @@ Right click on the plugin name and select **"Install this plugin"**.
       <td>
         <a href="https://raw.github.com/10sr/keysnail-plugin/master/shiitake.ks.js">Shiitake stop</a>
       </td>
-      <td><a href="http://www.google.co.jp/#sclient=psy-ab&hl=ja&source=hp&q=%E3%81%97%E3%81%84%E3%81%9F%E3%81%91%E3%81%AB%E8%A6%8B%E3%81%88%E3%81%A6%E5%9B%B0%E3%82%8B&pbx=1&oq=%E3%81%97%E3%81%84%E3%81%9F%E3%81%91%E3%81%AB%E8%A6%8B%E3%81%88%E3%81%A6%E5%9B%B0%E3%82%8B&aq=f&aqi=&aql=&gs_sm=e&gs_upl=0l0l3l220929l0l0l0l0l0l0l0l0ll0l0&fp=1&biw=1201&bih=607&bav=on.2,or.r_gc.r_pw.r_cp.,cf.osb&cad=b">しいたけに見えて困る - Google 検索</a></td>
+      <td><a href="https://www.google.com/search?q=%E3%81%97%E3%81%84%E3%81%9F%E3%81%91%E3%81%AB%E8%A6%8B%E3%81%88%E3%81%A6%E5%9B%B0%E3%82%8B">しいたけに見えて困る - Google 検索</a></td>
       <td>
-        <a href="https://10sr.jottit.com">10sr</a>
+        <a href="https://github.com/10sr">10sr</a>
+      </td>
+    </tr>
+    <tr>
+      <td>
+        <img src="https://github.com/mooz/keysnail/raw/master/skin/classic/keysnail/script.png"/>
+      </td>
+      <td>
+        <a href="https://raw.github.com/10sr/keysnail-plugin/master/radikox.ks.js">radikox</a>
+      </td>
+      <td>Control <a href="https://addons.mozilla.org/ja/firefox/addon/radikox/">radikox</a> firefox extension from keysnail</td>
+      <td>
+        <a href="https://github.com/10sr">10sr</a>
       </td>
     </tr>
     
