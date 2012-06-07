@@ -521,6 +521,19 @@ Right click on the plugin name and select **"Install this plugin"**.
         <a href="https://github.com/10sr">10sr</a>
       </td>
     </tr>
+
+    <tr>
+      <td>
+        <img src="https://github.com/mooz/keysnail/raw/master/skin/classic/keysnail/script.png"/>
+      </td>
+      <td>
+        <a href="https://raw.github.com/mooz/keysnail/master/plugins/query-replace.ks.js">query-replace</a>
+      </td>
+      <td>Emulate query-replace of the Emacs in textarea</td>
+      <td>
+        <a href="https://github.com/mooz">mooz</a>
+      </td>
+    </tr>
     
 </table>
 
