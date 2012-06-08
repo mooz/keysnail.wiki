@@ -529,7 +529,7 @@ Right click on the plugin name and select **"Install this plugin"**.
       <td>
         <a href="https://raw.github.com/mooz/keysnail/master/plugins/query-replace.ks.js">query-replace</a>
       </td>
-      <td>Emulate query-replace of the Emacs in textarea</td>
+      <td>Emulate query-replace behavior of Emacs in a textarea</td>
       <td>
         <a href="https://github.com/mooz">mooz</a>
       </td>
