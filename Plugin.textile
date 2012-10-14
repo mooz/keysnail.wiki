@@ -13,7 +13,7 @@ Right click on the plugin name and select **"Install this plugin"**.
 
 !https://github.com/mooz/keysnail/raw/master/wiki/image/context-menu.png(Install from context menu)!
 
-<table>
+<table id="plugins">
     <tr>
         <th>Icon</th>
         <th>Name</th>
