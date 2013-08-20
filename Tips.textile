@@ -56,17 +56,9 @@ h2. Display and recover recently closed tabs
 
 "Display and recover recently closed tabs":http://d.hatena.ne.jp/mooz/20091123/p1
 
-h2. Bing search
-
-"bing search":http://gist.github.com/284582
-
 h2. Display and select session histories
 
 "Display and select session histories":http://malblue.tumblr.com/post/349001250/tips-japanese-keysnail-github
-
-h2. Tweet without Yet Another Twitter Client KeySnail
-
-"Tweet without Yet Another Twitter Client KeySnail":http://10sr.posterous.com/keysnailtweet
 
 h2. Search with suggest
 
