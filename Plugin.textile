@@ -547,7 +547,20 @@ Right click on the plugin name and select **"Install this plugin"**.
         <a href="https://github.com/mooz">mooz</a>
       </td>
     </tr>
-    
+
+    <tr>
+      <td>
+        <img width="32px" src="http://github.com/gardejo/js-keysnail-plugins/raw/master/s3dlbsnail.png"/>
+      </td>
+      <td>
+        <a href="http://github.com/gardejo/js-keysnail-plugins/raw/master/s3dlbsnail.ks.js">S3. Dlbsnail</a>
+      </td>
+      <td>Work with S3. Download Statusbar</td>
+      <td>
+        <a href="http://gardejo.org/">gardejo (MORIYA Masaki)</a>
+      </td>
+    </tr>
+
 </table>
 
 h2. Want more plugins?
