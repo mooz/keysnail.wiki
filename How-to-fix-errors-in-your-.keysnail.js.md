@@ -14,6 +14,8 @@ Here are several examples.
 
 ### Example 1
 
+Fix
+
 ```javascript
 // Original (invalid)
 function (ev, arg) {
@@ -37,6 +39,8 @@ function (ev, arg) {
 
 ### Example 2
 
+Fix
+
 ```javascript
 // Original (invalid)
 function (ev, arg) {
@@ -50,6 +54,8 @@ function (ev, arg) {
 }, false
 ```
 
+to
+
 ```javascript
 // Corrected version (valid)
 function (ev, arg) {
@@ -59,4 +65,46 @@ function (ev, arg) {
     }
     gBrowser.loadOneTab(url, null, null, null, false);
 }, false
+```
+
+### Example 3
+
+Fix
+
+```javascript
+    let (ct = command.getClipboardText())
+        (!command.kill.ring.length || ct != command.kill.ring[0]) && command.pushKillRing(ct);
+
+    prompt.selector(
+        {
+            message: "Paste:",
+            collection: command.kill.ring,
+            callback: function (i) { if (i >= 0) key.insertText(command.kill.ring[i]); }
+        }
+    );
+}
+```
+
+to
+
+```javascript
+
+// Corrected (valid)
+function (ev) {
+    if (!command.kill.ring.length)
+        return;
+
+    let ct = command.getClipboardText();
+    if (!command.kill.ring.length || ct != command.kill.ring[0]) {
+        command.pushKillRing(ct);
+    }
+
+    prompt.selector(
+        {
+            message: "Paste:",
+            collection: command.kill.ring,
+            callback: function (i) { if (i >= 0) key.insertText(command.kill.ring[i]); }
+        }
+    );
+}
 ```
