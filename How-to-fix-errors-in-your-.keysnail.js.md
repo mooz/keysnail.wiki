@@ -72,6 +72,11 @@ function (ev, arg) {
 Fix
 
 ```javascript
+// Original (invalid)
+function (ev) {
+    if (!command.kill.ring.length)
+        return;
+
     let (ct = command.getClipboardText())
         (!command.kill.ring.length || ct != command.kill.ring[0]) && command.pushKillRing(ct);
 
