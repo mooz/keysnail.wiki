@@ -78,7 +78,7 @@ Install the K2Emacs plugin from the [[plugin]] page
 Add the following to the %PRESERVE% area in ~/.keysnail.js :
 
 pre. key.setEditKey ('C-i', function (ev, arg) {
-    ext.exec ( "edit_text", arg);
+    ext.exec ( "edit_text", arg, ev);
 }, "Edit in external editor", true);
 
 pre. plugins.options [ "K2Emacs.editor"  ] = "/usr/bin/gvim -f";
