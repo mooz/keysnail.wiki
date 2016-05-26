@@ -543,6 +543,19 @@ Right click on the plugin name and select **"Install this plugin"**.
       </td>
     </tr>
 
+    <tr>
+      <td>
+        <img width="32px" src="https://github.com/mooz/keysnail/raw/master/skin/classic/keysnail/script.png"/>
+      </td>
+      <td>
+        <a href="http://github.com/kidd/keysnail-navigate-relations/raw/master/navigate-relations.ks.js">Navigate Relations</a>
+      </td>
+      <td>Move through previous,next and upper related pages with [[,]] and ^</td>
+      <td>
+        <a href="http://github.com/kidd/keysnail-navigate-relations">kidd (Raimon Grau)</a>
+      </td>
+    </tr>
+
 </table>
 
 h2. Want more plugins?
