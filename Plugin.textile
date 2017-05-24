@@ -555,7 +555,18 @@ Right click on the plugin name and select **"Install this plugin"**.
         <a href="http://github.com/kidd/keysnail-navigate-relations">kidd (Raimon Grau)</a>
       </td>
     </tr>
-
+    <tr>
+      <td>
+        <img width="32px" src="https://github.com/mooz/keysnail/raw/master/skin/classic/keysnail/script.png"/>
+      </td>
+      <td>
+        <a href="https://github.com/katsusuke/option-as-meta_KeySnail/raw/master/option-as-meta.ks.js">macOS option key as Meta</a>
+      </td>
+      <td>Use option key as meta key instead of command key</td>
+      <td>
+        <a href="https://github.com/katsusuke/">katsusuke</a>
+      </td>
+    </tr>
 </table>
 
 h2. Want more plugins?
